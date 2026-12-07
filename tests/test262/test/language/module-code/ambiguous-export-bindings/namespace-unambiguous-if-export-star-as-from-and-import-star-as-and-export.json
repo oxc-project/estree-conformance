@@ -52,15 +52,15 @@
       ],
       "source": {
         "type": "Literal",
-        "value": "./namespace-unambiguous-if-import-star-as-and-export.js",
-        "raw": "'./namespace-unambiguous-if-import-star-as-and-export.js'",
+        "value": "./namespace-unambiguous-if-export-star-as-from-and-import-star-as-and-export.js",
+        "raw": "'./namespace-unambiguous-if-export-star-as-from-and-import-star-as-and-export.js'",
         "start": 4063,
-        "end": 4120
+        "end": 4144
       },
       "phase": null,
       "attributes": [],
       "start": 4043,
-      "end": 4121
+      "end": 4145
     },
     {
       "type": "ExpressionStatement",
@@ -71,19 +71,19 @@
           "object": {
             "type": "Identifier",
             "name": "assert",
-            "start": 4123,
-            "end": 4129
+            "start": 4147,
+            "end": 4153
           },
           "property": {
             "type": "Identifier",
             "name": "sameValue",
-            "start": 4130,
-            "end": 4139
+            "start": 4154,
+            "end": 4163
           },
           "optional": false,
           "computed": false,
-          "start": 4123,
-          "end": 4139
+          "start": 4147,
+          "end": 4163
         },
         "arguments": [
           {
@@ -92,31 +92,31 @@
             "argument": {
               "type": "Identifier",
               "name": "foo",
-              "start": 4147,
-              "end": 4150
+              "start": 4171,
+              "end": 4174
             },
             "prefix": true,
-            "start": 4140,
-            "end": 4150
+            "start": 4164,
+            "end": 4174
           },
           {
             "type": "Literal",
             "value": "object",
             "raw": "'object'",
-            "start": 4152,
-            "end": 4160
+            "start": 4176,
+            "end": 4184
           }
         ],
         "optional": false,
-        "start": 4123,
-        "end": 4161
+        "start": 4147,
+        "end": 4185
       },
-      "start": 4123,
-      "end": 4162
+      "start": 4147,
+      "end": 4186
     }
   ],
   "sourceType": "module",
   "hashbang": null,
   "start": 0,
-  "end": 4163
+  "end": 4187
 }
