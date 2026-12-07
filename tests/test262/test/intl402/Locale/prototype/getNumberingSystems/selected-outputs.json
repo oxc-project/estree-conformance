@@ -1,0 +1,657 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 471,
+            "end": 477
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "compareArray",
+            "start": 478,
+            "end": 490
+          },
+          "optional": false,
+          "computed": false,
+          "start": 471,
+          "end": 490
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Intl",
+                    "start": 495,
+                    "end": 499
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "Locale",
+                    "start": 500,
+                    "end": 506
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 495,
+                  "end": 506
+                },
+                "arguments": [
+                  {
+                    "type": "Literal",
+                    "value": "en",
+                    "raw": "\"en\"",
+                    "start": 507,
+                    "end": 511
+                  }
+                ],
+                "start": 491,
+                "end": 512
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "getNumberingSystems",
+                "start": 513,
+                "end": 532
+              },
+              "optional": false,
+              "computed": false,
+              "start": 491,
+              "end": 532
+            },
+            "arguments": [],
+            "optional": false,
+            "start": 491,
+            "end": 534
+          },
+          {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": "latn",
+                "raw": "\"latn\"",
+                "start": 537,
+                "end": 543
+              }
+            ],
+            "start": 536,
+            "end": 544
+          },
+          {
+            "type": "Literal",
+            "value": "'en' locale only has 'latn' numbering",
+            "raw": "\"'en' locale only has 'latn' numbering\"",
+            "start": 546,
+            "end": 585
+          }
+        ],
+        "optional": false,
+        "start": 471,
+        "end": 586
+      },
+      "start": 471,
+      "end": 587
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "ar",
+            "start": 715,
+            "end": 717
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Intl",
+                    "start": 724,
+                    "end": 728
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "Locale",
+                    "start": 729,
+                    "end": 735
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 724,
+                  "end": 735
+                },
+                "arguments": [
+                  {
+                    "type": "Literal",
+                    "value": "ar",
+                    "raw": "\"ar\"",
+                    "start": 736,
+                    "end": 740
+                  }
+                ],
+                "start": 720,
+                "end": 741
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "getNumberingSystems",
+                "start": 742,
+                "end": 761
+              },
+              "optional": false,
+              "computed": false,
+              "start": 720,
+              "end": 761
+            },
+            "arguments": [],
+            "optional": false,
+            "start": 720,
+            "end": 763
+          },
+          "start": 715,
+          "end": 763
+        }
+      ],
+      "start": 709,
+      "end": 764
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 765,
+            "end": 771
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 772,
+            "end": 781
+          },
+          "optional": false,
+          "computed": false,
+          "start": 765,
+          "end": 781
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "ar",
+              "start": 782,
+              "end": 784
+            },
+            "property": {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "start": 785,
+              "end": 786
+            },
+            "optional": false,
+            "computed": true,
+            "start": 782,
+            "end": 787
+          },
+          {
+            "type": "Literal",
+            "value": "latn",
+            "raw": "\"latn\"",
+            "start": 789,
+            "end": 795
+          },
+          {
+            "type": "Literal",
+            "value": "default numbering system of 'ar' is 'latn'",
+            "raw": "\"default numbering system of 'ar' is 'latn'\"",
+            "start": 797,
+            "end": 841
+          }
+        ],
+        "optional": false,
+        "start": 765,
+        "end": 842
+      },
+      "start": 765,
+      "end": 843
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 844,
+          "end": 850
+        },
+        "arguments": [
+          {
+            "type": "BinaryExpression",
+            "left": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "ar",
+                  "start": 851,
+                  "end": 853
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "indexOf",
+                  "start": 854,
+                  "end": 861
+                },
+                "optional": false,
+                "computed": false,
+                "start": 851,
+                "end": 861
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "arab",
+                  "raw": "\"arab\"",
+                  "start": 862,
+                  "end": 868
+                }
+              ],
+              "optional": false,
+              "start": 851,
+              "end": 869
+            },
+            "operator": ">",
+            "right": {
+              "type": "UnaryExpression",
+              "operator": "-",
+              "argument": {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1",
+                "start": 873,
+                "end": 874
+              },
+              "prefix": true,
+              "start": 872,
+              "end": 874
+            },
+            "start": 851,
+            "end": 874
+          },
+          {
+            "type": "Literal",
+            "value": "'ar' has numbering system 'arab'",
+            "raw": "\"'ar' has numbering system 'arab'\"",
+            "start": 876,
+            "end": 910
+          }
+        ],
+        "optional": false,
+        "start": 844,
+        "end": 911
+      },
+      "start": 844,
+      "end": 912
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 1031,
+            "end": 1037
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "compareArray",
+            "start": 1038,
+            "end": 1050
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1031,
+          "end": 1050
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Intl",
+                    "start": 1055,
+                    "end": 1059
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "Locale",
+                    "start": 1060,
+                    "end": 1066
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 1055,
+                  "end": 1066
+                },
+                "arguments": [
+                  {
+                    "type": "Literal",
+                    "value": "ar-SA",
+                    "raw": "\"ar-SA\"",
+                    "start": 1067,
+                    "end": 1074
+                  }
+                ],
+                "start": 1051,
+                "end": 1075
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "getNumberingSystems",
+                "start": 1076,
+                "end": 1095
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1051,
+              "end": 1095
+            },
+            "arguments": [],
+            "optional": false,
+            "start": 1051,
+            "end": 1097
+          },
+          {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": "arab",
+                "raw": "\"arab\"",
+                "start": 1100,
+                "end": 1106
+              }
+            ],
+            "start": 1099,
+            "end": 1107
+          },
+          {
+            "type": "Literal",
+            "value": "'ar-SA' overrides default 'latn' with 'arab'",
+            "raw": "\"'ar-SA' overrides default 'latn' with 'arab'\"",
+            "start": 1109,
+            "end": 1155
+          }
+        ],
+        "optional": false,
+        "start": 1031,
+        "end": 1156
+      },
+      "start": 1031,
+      "end": 1157
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "hi",
+            "start": 1285,
+            "end": 1287
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Intl",
+                    "start": 1294,
+                    "end": 1298
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "Locale",
+                    "start": 1299,
+                    "end": 1305
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 1294,
+                  "end": 1305
+                },
+                "arguments": [
+                  {
+                    "type": "Literal",
+                    "value": "hi",
+                    "raw": "\"hi\"",
+                    "start": 1306,
+                    "end": 1310
+                  }
+                ],
+                "start": 1290,
+                "end": 1311
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "getNumberingSystems",
+                "start": 1312,
+                "end": 1331
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1290,
+              "end": 1331
+            },
+            "arguments": [],
+            "optional": false,
+            "start": 1290,
+            "end": 1333
+          },
+          "start": 1285,
+          "end": 1333
+        }
+      ],
+      "start": 1279,
+      "end": 1334
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 1335,
+            "end": 1341
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 1342,
+            "end": 1351
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1335,
+          "end": 1351
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "hi",
+              "start": 1352,
+              "end": 1354
+            },
+            "property": {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "start": 1355,
+              "end": 1356
+            },
+            "optional": false,
+            "computed": true,
+            "start": 1352,
+            "end": 1357
+          },
+          {
+            "type": "Literal",
+            "value": "latn",
+            "raw": "\"latn\"",
+            "start": 1359,
+            "end": 1365
+          },
+          {
+            "type": "Literal",
+            "value": "default numbering system of 'hi' is 'latn'",
+            "raw": "\"default numbering system of 'hi' is 'latn'\"",
+            "start": 1367,
+            "end": 1411
+          }
+        ],
+        "optional": false,
+        "start": 1335,
+        "end": 1412
+      },
+      "start": 1335,
+      "end": 1413
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 1414,
+          "end": 1420
+        },
+        "arguments": [
+          {
+            "type": "BinaryExpression",
+            "left": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "hi",
+                  "start": 1421,
+                  "end": 1423
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "indexOf",
+                  "start": 1424,
+                  "end": 1431
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1421,
+                "end": 1431
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "deva",
+                  "raw": "\"deva\"",
+                  "start": 1432,
+                  "end": 1438
+                }
+              ],
+              "optional": false,
+              "start": 1421,
+              "end": 1439
+            },
+            "operator": ">",
+            "right": {
+              "type": "UnaryExpression",
+              "operator": "-",
+              "argument": {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1",
+                "start": 1443,
+                "end": 1444
+              },
+              "prefix": true,
+              "start": 1442,
+              "end": 1444
+            },
+            "start": 1421,
+            "end": 1444
+          },
+          {
+            "type": "Literal",
+            "value": "'hi' has numbering system 'deva'",
+            "raw": "\"'hi' has numbering system 'deva'\"",
+            "start": 1446,
+            "end": 1480
+          }
+        ],
+        "optional": false,
+        "start": 1414,
+        "end": 1481
+      },
+      "start": 1414,
+      "end": 1482
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1483
+}

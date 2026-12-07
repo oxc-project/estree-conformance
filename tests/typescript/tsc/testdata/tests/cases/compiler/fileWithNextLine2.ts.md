@@ -15,30 +15,30 @@ __ESTREE_TEST__:AST:
             "name": "v",
             "optional": false,
             "typeAnnotation": null,
-            "start": 107,
-            "end": 108
+            "start": 156,
+            "end": 157
           },
           "init": {
             "type": "Literal",
             "value": 0,
             "raw": "0",
-            "start": 111,
-            "end": 112
+            "start": 160,
+            "end": 161
           },
           "definite": false,
-          "start": 107,
-          "end": 112
+          "start": 156,
+          "end": 161
         }
       ],
       "declare": false,
-      "start": 103,
-      "end": 113
+      "start": 152,
+      "end": 162
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 113
+  "end": 162
 }
 ```
 __ESTREE_TEST__:TOKENS:
@@ -47,32 +47,32 @@ __ESTREE_TEST__:TOKENS:
   {
     "type": "Keyword",
     "value": "var",
-    "start": 103,
-    "end": 106
+    "start": 152,
+    "end": 155
   },
   {
     "type": "Identifier",
     "value": "v",
-    "start": 107,
-    "end": 108
+    "start": 156,
+    "end": 157
   },
   {
     "type": "Punctuator",
     "value": "=",
-    "start": 109,
-    "end": 110
+    "start": 158,
+    "end": 159
   },
   {
     "type": "Numeric",
     "value": "0",
-    "start": 111,
-    "end": 112
+    "start": 160,
+    "end": 161
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 112,
-    "end": 113
+    "start": 161,
+    "end": 162
   }
 ]
 ```

@@ -9,17 +9,17 @@ __ESTREE_TEST__:AST:
         "type": "Literal",
         "value": 0,
         "raw": "0",
-        "start": 137,
-        "end": 138
+        "start": 161,
+        "end": 162
       },
-      "start": 130,
-      "end": 139
+      "start": 154,
+      "end": 163
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 140
+  "end": 164
 }
 ```
 __ESTREE_TEST__:TOKENS:
@@ -28,20 +28,20 @@ __ESTREE_TEST__:TOKENS:
   {
     "type": "Keyword",
     "value": "return",
-    "start": 130,
-    "end": 136
+    "start": 154,
+    "end": 160
   },
   {
     "type": "Numeric",
     "value": "0",
-    "start": 137,
-    "end": 138
+    "start": 161,
+    "end": 162
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 138,
-    "end": 139
+    "start": 162,
+    "end": 163
   }
 ]
 ```
