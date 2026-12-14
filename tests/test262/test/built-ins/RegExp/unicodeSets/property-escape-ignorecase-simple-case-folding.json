@@ -1,0 +1,689 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 312,
+            "end": 318
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 319,
+            "end": 328
+          },
+          "optional": false,
+          "computed": false,
+          "start": 312,
+          "end": 328
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/\\p{ASCII}/iv",
+                "regex": {
+                  "pattern": "\\p{ASCII}",
+                  "flags": "iv"
+                },
+                "start": 329,
+                "end": 342
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 343,
+                "end": 347
+              },
+              "optional": false,
+              "computed": false,
+              "start": 329,
+              "end": 347
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "ſ",
+                "raw": "\"ſ\"",
+                "start": 348,
+                "end": 351
+              }
+            ],
+            "optional": false,
+            "start": 329,
+            "end": 352
+          },
+          {
+            "type": "Literal",
+            "value": true,
+            "raw": "true",
+            "start": 354,
+            "end": 358
+          },
+          {
+            "type": "Literal",
+            "value": "U+017F LATIN SMALL LETTER LONG S folds to s",
+            "raw": "\"U+017F LATIN SMALL LETTER LONG S folds to s\"",
+            "start": 360,
+            "end": 405
+          }
+        ],
+        "optional": false,
+        "start": 312,
+        "end": 406
+      },
+      "start": 312,
+      "end": 407
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 408,
+            "end": 414
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 415,
+            "end": 424
+          },
+          "optional": false,
+          "computed": false,
+          "start": 408,
+          "end": 424
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/\\p{ASCII}/iv",
+                "regex": {
+                  "pattern": "\\p{ASCII}",
+                  "flags": "iv"
+                },
+                "start": 425,
+                "end": 438
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 439,
+                "end": 443
+              },
+              "optional": false,
+              "computed": false,
+              "start": 425,
+              "end": 443
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "K",
+                "raw": "\"K\"",
+                "start": 444,
+                "end": 447
+              }
+            ],
+            "optional": false,
+            "start": 425,
+            "end": 448
+          },
+          {
+            "type": "Literal",
+            "value": true,
+            "raw": "true",
+            "start": 450,
+            "end": 454
+          },
+          {
+            "type": "Literal",
+            "value": "U+212A KELVIN SIGN folds to k",
+            "raw": "\"U+212A KELVIN SIGN folds to k\"",
+            "start": 456,
+            "end": 487
+          }
+        ],
+        "optional": false,
+        "start": 408,
+        "end": 488
+      },
+      "start": 408,
+      "end": 489
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 490,
+            "end": 496
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 497,
+            "end": 506
+          },
+          "optional": false,
+          "computed": false,
+          "start": 490,
+          "end": 506
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/[\\p{ASCII}]/iv",
+                "regex": {
+                  "pattern": "[\\p{ASCII}]",
+                  "flags": "iv"
+                },
+                "start": 507,
+                "end": 522
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 523,
+                "end": 527
+              },
+              "optional": false,
+              "computed": false,
+              "start": 507,
+              "end": 527
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "ſ",
+                "raw": "\"ſ\"",
+                "start": 528,
+                "end": 531
+              }
+            ],
+            "optional": false,
+            "start": 507,
+            "end": 532
+          },
+          {
+            "type": "Literal",
+            "value": true,
+            "raw": "true",
+            "start": 534,
+            "end": 538
+          },
+          {
+            "type": "Literal",
+            "value": "U+017F in a class folds to s",
+            "raw": "\"U+017F in a class folds to s\"",
+            "start": 540,
+            "end": 570
+          }
+        ],
+        "optional": false,
+        "start": 490,
+        "end": 571
+      },
+      "start": 490,
+      "end": 572
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 573,
+            "end": 579
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 580,
+            "end": 589
+          },
+          "optional": false,
+          "computed": false,
+          "start": 573,
+          "end": 589
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/[\\p{ASCII}]/iv",
+                "regex": {
+                  "pattern": "[\\p{ASCII}]",
+                  "flags": "iv"
+                },
+                "start": 590,
+                "end": 605
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 606,
+                "end": 610
+              },
+              "optional": false,
+              "computed": false,
+              "start": 590,
+              "end": 610
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "K",
+                "raw": "\"K\"",
+                "start": 611,
+                "end": 614
+              }
+            ],
+            "optional": false,
+            "start": 590,
+            "end": 615
+          },
+          {
+            "type": "Literal",
+            "value": true,
+            "raw": "true",
+            "start": 617,
+            "end": 621
+          },
+          {
+            "type": "Literal",
+            "value": "U+212A in a class folds to k",
+            "raw": "\"U+212A in a class folds to k\"",
+            "start": 623,
+            "end": 653
+          }
+        ],
+        "optional": false,
+        "start": 573,
+        "end": 654
+      },
+      "start": 573,
+      "end": 655
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 656,
+            "end": 662
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 663,
+            "end": 672
+          },
+          "optional": false,
+          "computed": false,
+          "start": 656,
+          "end": 672
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/[\\p{Any}--\\p{ASCII}]/iv",
+                "regex": {
+                  "pattern": "[\\p{Any}--\\p{ASCII}]",
+                  "flags": "iv"
+                },
+                "start": 673,
+                "end": 697
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 698,
+                "end": 702
+              },
+              "optional": false,
+              "computed": false,
+              "start": 673,
+              "end": 702
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "ſ",
+                "raw": "\"ſ\"",
+                "start": 703,
+                "end": 706
+              }
+            ],
+            "optional": false,
+            "start": 673,
+            "end": 707
+          },
+          {
+            "type": "Literal",
+            "value": false,
+            "raw": "false",
+            "start": 709,
+            "end": 714
+          },
+          {
+            "type": "Literal",
+            "value": "U+017F folds to s and so is removed by removing ASCII",
+            "raw": "\"U+017F folds to s and so is removed by removing ASCII\"",
+            "start": 716,
+            "end": 771
+          }
+        ],
+        "optional": false,
+        "start": 656,
+        "end": 772
+      },
+      "start": 656,
+      "end": 773
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 774,
+            "end": 780
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 781,
+            "end": 790
+          },
+          "optional": false,
+          "computed": false,
+          "start": 774,
+          "end": 790
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/[\\p{gc=Lu}&&a]/iv",
+                "regex": {
+                  "pattern": "[\\p{gc=Lu}&&a]",
+                  "flags": "iv"
+                },
+                "start": 791,
+                "end": 809
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 810,
+                "end": 814
+              },
+              "optional": false,
+              "computed": false,
+              "start": 791,
+              "end": 814
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "a",
+                "raw": "\"a\"",
+                "start": 815,
+                "end": 818
+              }
+            ],
+            "optional": false,
+            "start": 791,
+            "end": 819
+          },
+          {
+            "type": "Literal",
+            "value": true,
+            "raw": "true",
+            "start": 821,
+            "end": 825
+          },
+          {
+            "type": "Literal",
+            "value": "\\p{gc=Lu} folds to include a and so has nonempty intersection with it",
+            "raw": "\"\\\\p{gc=Lu} folds to include a and so has nonempty intersection with it\"",
+            "start": 827,
+            "end": 899
+          }
+        ],
+        "optional": false,
+        "start": 774,
+        "end": 900
+      },
+      "start": 774,
+      "end": 901
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 903,
+            "end": 909
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 910,
+            "end": 919
+          },
+          "optional": false,
+          "computed": false,
+          "start": 903,
+          "end": 919
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/\\p{ASCII}/v",
+                "regex": {
+                  "pattern": "\\p{ASCII}",
+                  "flags": "v"
+                },
+                "start": 920,
+                "end": 932
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 933,
+                "end": 937
+              },
+              "optional": false,
+              "computed": false,
+              "start": 920,
+              "end": 937
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "ſ",
+                "raw": "\"ſ\"",
+                "start": 938,
+                "end": 941
+              }
+            ],
+            "optional": false,
+            "start": 920,
+            "end": 942
+          },
+          {
+            "type": "Literal",
+            "value": false,
+            "raw": "false",
+            "start": 944,
+            "end": 949
+          },
+          {
+            "type": "Literal",
+            "value": "U+017F is not ASCII without the i flag",
+            "raw": "\"U+017F is not ASCII without the i flag\"",
+            "start": 951,
+            "end": 991
+          }
+        ],
+        "optional": false,
+        "start": 903,
+        "end": 992
+      },
+      "start": 903,
+      "end": 993
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 994,
+            "end": 1000
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 1001,
+            "end": 1010
+          },
+          "optional": false,
+          "computed": false,
+          "start": 994,
+          "end": 1010
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/\\p{ASCII}/v",
+                "regex": {
+                  "pattern": "\\p{ASCII}",
+                  "flags": "v"
+                },
+                "start": 1011,
+                "end": 1023
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 1024,
+                "end": 1028
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1011,
+              "end": 1028
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "K",
+                "raw": "\"K\"",
+                "start": 1029,
+                "end": 1032
+              }
+            ],
+            "optional": false,
+            "start": 1011,
+            "end": 1033
+          },
+          {
+            "type": "Literal",
+            "value": false,
+            "raw": "false",
+            "start": 1035,
+            "end": 1040
+          },
+          {
+            "type": "Literal",
+            "value": "U+212A is not ASCII without the i flag",
+            "raw": "\"U+212A is not ASCII without the i flag\"",
+            "start": 1042,
+            "end": 1082
+          }
+        ],
+        "optional": false,
+        "start": 994,
+        "end": 1083
+      },
+      "start": 994,
+      "end": 1084
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1085
+}

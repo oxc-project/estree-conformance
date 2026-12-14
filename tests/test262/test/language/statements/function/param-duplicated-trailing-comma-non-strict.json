@@ -1,0 +1,43 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "FunctionDeclaration",
+      "id": {
+        "type": "Identifier",
+        "name": "foo",
+        "start": 722,
+        "end": 725
+      },
+      "generator": false,
+      "async": false,
+      "params": [
+        {
+          "type": "Identifier",
+          "name": "a",
+          "start": 726,
+          "end": 727
+        },
+        {
+          "type": "Identifier",
+          "name": "a",
+          "start": 729,
+          "end": 730
+        }
+      ],
+      "body": {
+        "type": "BlockStatement",
+        "body": [],
+        "start": 733,
+        "end": 735
+      },
+      "expression": false,
+      "start": 713,
+      "end": 735
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 736
+}

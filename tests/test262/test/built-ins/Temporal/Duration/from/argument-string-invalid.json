@@ -302,17 +302,24 @@
                 "raw": "\"\"",
                 "start": 813,
                 "end": 815
+              },
+              {
+                "type": "Literal",
+                "value": "P1M2M",
+                "raw": "\"P1M2M\"",
+                "start": 819,
+                "end": 826
               }
             ],
             "start": 248,
-            "end": 818
+            "end": 829
           },
           "start": 240,
-          "end": 818
+          "end": 829
         }
       ],
       "start": 234,
-      "end": 819
+      "end": 830
     },
     {
       "type": "ForOfStatement",
@@ -326,22 +333,22 @@
             "id": {
               "type": "Identifier",
               "name": "input",
-              "start": 832,
-              "end": 837
+              "start": 843,
+              "end": 848
             },
             "init": null,
-            "start": 832,
-            "end": 837
+            "start": 843,
+            "end": 848
           }
         ],
-        "start": 826,
-        "end": 837
+        "start": 837,
+        "end": 848
       },
       "right": {
         "type": "Identifier",
         "name": "tests",
-        "start": 841,
-        "end": 846
+        "start": 852,
+        "end": 857
       },
       "body": {
         "type": "BlockStatement",
@@ -355,26 +362,26 @@
                 "object": {
                   "type": "Identifier",
                   "name": "assert",
-                  "start": 852,
-                  "end": 858
+                  "start": 863,
+                  "end": 869
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "throws",
-                  "start": 859,
-                  "end": 865
+                  "start": 870,
+                  "end": 876
                 },
                 "optional": false,
                 "computed": false,
-                "start": 852,
-                "end": 865
+                "start": 863,
+                "end": 876
               },
               "arguments": [
                 {
                   "type": "Identifier",
                   "name": "RangeError",
-                  "start": 866,
-                  "end": 876
+                  "start": 877,
+                  "end": 887
                 },
                 {
                   "type": "ArrowFunctionExpression",
@@ -390,66 +397,66 @@
                         "object": {
                           "type": "Identifier",
                           "name": "Temporal",
-                          "start": 884,
-                          "end": 892
+                          "start": 895,
+                          "end": 903
                         },
                         "property": {
                           "type": "Identifier",
                           "name": "Duration",
-                          "start": 893,
-                          "end": 901
+                          "start": 904,
+                          "end": 912
                         },
                         "optional": false,
                         "computed": false,
-                        "start": 884,
-                        "end": 901
+                        "start": 895,
+                        "end": 912
                       },
                       "property": {
                         "type": "Identifier",
                         "name": "from",
-                        "start": 902,
-                        "end": 906
+                        "start": 913,
+                        "end": 917
                       },
                       "optional": false,
                       "computed": false,
-                      "start": 884,
-                      "end": 906
+                      "start": 895,
+                      "end": 917
                     },
                     "arguments": [
                       {
                         "type": "Identifier",
                         "name": "input",
-                        "start": 907,
-                        "end": 912
+                        "start": 918,
+                        "end": 923
                       }
                     ],
                     "optional": false,
-                    "start": 884,
-                    "end": 913
+                    "start": 895,
+                    "end": 924
                   },
                   "id": null,
                   "generator": false,
-                  "start": 878,
-                  "end": 913
+                  "start": 889,
+                  "end": 924
                 }
               ],
               "optional": false,
-              "start": 852,
-              "end": 914
+              "start": 863,
+              "end": 925
             },
-            "start": 852,
-            "end": 915
+            "start": 863,
+            "end": 926
           }
         ],
-        "start": 848,
-        "end": 917
+        "start": 859,
+        "end": 928
       },
-      "start": 821,
-      "end": 917
+      "start": 832,
+      "end": 928
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 918
+  "end": 929
 }

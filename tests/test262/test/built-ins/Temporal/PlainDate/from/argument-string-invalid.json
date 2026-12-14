@@ -274,17 +274,31 @@
                 "raw": "\"202001-01\"",
                 "start": 1378,
                 "end": 1389
+              },
+              {
+                "type": "Literal",
+                "value": "2025-01-01[?]",
+                "raw": "\"2025-01-01[?]\"",
+                "start": 1461,
+                "end": 1476
+              },
+              {
+                "type": "Literal",
+                "value": "2025-01-01[Bad/IANA/00]",
+                "raw": "\"2025-01-01[Bad/IANA/00]\"",
+                "start": 1480,
+                "end": 1505
               }
             ],
             "start": 377,
-            "end": 1392
+            "end": 1508
           },
           "start": 360,
-          "end": 1392
+          "end": 1508
         }
       ],
       "start": 354,
-      "end": 1393
+      "end": 1509
     },
     {
       "type": "ForOfStatement",
@@ -298,22 +312,22 @@
             "id": {
               "type": "Identifier",
               "name": "arg",
-              "start": 1405,
-              "end": 1408
+              "start": 1521,
+              "end": 1524
             },
             "init": null,
-            "start": 1405,
-            "end": 1408
+            "start": 1521,
+            "end": 1524
           }
         ],
-        "start": 1399,
-        "end": 1408
+        "start": 1515,
+        "end": 1524
       },
       "right": {
         "type": "Identifier",
         "name": "invalidStrings",
-        "start": 1412,
-        "end": 1426
+        "start": 1528,
+        "end": 1542
       },
       "body": {
         "type": "BlockStatement",
@@ -327,26 +341,26 @@
                 "object": {
                   "type": "Identifier",
                   "name": "assert",
-                  "start": 1432,
-                  "end": 1438
+                  "start": 1548,
+                  "end": 1554
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "throws",
-                  "start": 1439,
-                  "end": 1445
+                  "start": 1555,
+                  "end": 1561
                 },
                 "optional": false,
                 "computed": false,
-                "start": 1432,
-                "end": 1445
+                "start": 1548,
+                "end": 1561
               },
               "arguments": [
                 {
                   "type": "Identifier",
                   "name": "RangeError",
-                  "start": 1451,
-                  "end": 1461
+                  "start": 1567,
+                  "end": 1577
                 },
                 {
                   "type": "ArrowFunctionExpression",
@@ -362,47 +376,47 @@
                         "object": {
                           "type": "Identifier",
                           "name": "Temporal",
-                          "start": 1473,
-                          "end": 1481
+                          "start": 1589,
+                          "end": 1597
                         },
                         "property": {
                           "type": "Identifier",
                           "name": "PlainDate",
-                          "start": 1482,
-                          "end": 1491
+                          "start": 1598,
+                          "end": 1607
                         },
                         "optional": false,
                         "computed": false,
-                        "start": 1473,
-                        "end": 1491
+                        "start": 1589,
+                        "end": 1607
                       },
                       "property": {
                         "type": "Identifier",
                         "name": "from",
-                        "start": 1492,
-                        "end": 1496
+                        "start": 1608,
+                        "end": 1612
                       },
                       "optional": false,
                       "computed": false,
-                      "start": 1473,
-                      "end": 1496
+                      "start": 1589,
+                      "end": 1612
                     },
                     "arguments": [
                       {
                         "type": "Identifier",
                         "name": "arg",
-                        "start": 1497,
-                        "end": 1500
+                        "start": 1613,
+                        "end": 1616
                       }
                     ],
                     "optional": false,
-                    "start": 1473,
-                    "end": 1501
+                    "start": 1589,
+                    "end": 1617
                   },
                   "id": null,
                   "generator": false,
-                  "start": 1467,
-                  "end": 1501
+                  "start": 1583,
+                  "end": 1617
                 },
                 {
                   "type": "TemplateLiteral",
@@ -414,8 +428,8 @@
                         "cooked": "\""
                       },
                       "tail": false,
-                      "start": 1508,
-                      "end": 1509
+                      "start": 1624,
+                      "end": 1625
                     },
                     {
                       "type": "TemplateElement",
@@ -424,39 +438,39 @@
                         "cooked": "\" should not be a valid ISO string for a PlainDate"
                       },
                       "tail": true,
-                      "start": 1515,
-                      "end": 1565
+                      "start": 1631,
+                      "end": 1681
                     }
                   ],
                   "expressions": [
                     {
                       "type": "Identifier",
                       "name": "arg",
-                      "start": 1511,
-                      "end": 1514
+                      "start": 1627,
+                      "end": 1630
                     }
                   ],
-                  "start": 1507,
-                  "end": 1566
+                  "start": 1623,
+                  "end": 1682
                 }
               ],
               "optional": false,
-              "start": 1432,
-              "end": 1570
+              "start": 1548,
+              "end": 1686
             },
-            "start": 1432,
-            "end": 1571
+            "start": 1548,
+            "end": 1687
           }
         ],
-        "start": 1428,
-        "end": 1573
+        "start": 1544,
+        "end": 1689
       },
-      "start": 1394,
-      "end": 1573
+      "start": 1510,
+      "end": 1689
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 1574
+  "end": 1690
 }

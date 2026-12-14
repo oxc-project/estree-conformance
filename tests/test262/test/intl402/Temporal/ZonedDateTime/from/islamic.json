@@ -10,22 +10,22 @@
           "id": {
             "type": "Identifier",
             "name": "calendar",
-            "start": 288,
-            "end": 296
+            "start": 278,
+            "end": 286
           },
           "init": {
             "type": "Literal",
             "value": "islamic",
             "raw": "\"islamic\"",
-            "start": 299,
-            "end": 308
+            "start": 289,
+            "end": 298
           },
-          "start": 288,
-          "end": 308
+          "start": 278,
+          "end": 298
         }
       ],
-      "start": 282,
-      "end": 309
+      "start": 272,
+      "end": 299
     },
     {
       "type": "ExpressionStatement",
@@ -36,26 +36,26 @@
           "object": {
             "type": "Identifier",
             "name": "assert",
-            "start": 311,
-            "end": 317
+            "start": 301,
+            "end": 307
           },
           "property": {
             "type": "Identifier",
             "name": "throws",
-            "start": 318,
-            "end": 324
+            "start": 308,
+            "end": 314
           },
           "optional": false,
           "computed": false,
-          "start": 311,
-          "end": 324
+          "start": 301,
+          "end": 314
         },
         "arguments": [
           {
             "type": "Identifier",
             "name": "RangeError",
-            "start": 325,
-            "end": 335
+            "start": 315,
+            "end": 325
           },
           {
             "type": "ArrowFunctionExpression",
@@ -71,30 +71,30 @@
                   "object": {
                     "type": "Identifier",
                     "name": "Temporal",
-                    "start": 345,
-                    "end": 353
+                    "start": 335,
+                    "end": 343
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "ZonedDateTime",
-                    "start": 354,
-                    "end": 367
+                    "start": 344,
+                    "end": 357
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 345,
-                  "end": 367
+                  "start": 335,
+                  "end": 357
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "from",
-                  "start": 368,
-                  "end": 372
+                  "start": 358,
+                  "end": 362
                 },
                 "optional": false,
                 "computed": false,
-                "start": 345,
-                "end": 372
+                "start": 335,
+                "end": 362
               },
               "arguments": [
                 {
@@ -106,21 +106,21 @@
                       "key": {
                         "type": "Identifier",
                         "name": "year",
-                        "start": 374,
-                        "end": 378
+                        "start": 364,
+                        "end": 368
                       },
                       "value": {
                         "type": "Literal",
                         "value": 1500,
                         "raw": "1500",
-                        "start": 380,
-                        "end": 384
+                        "start": 370,
+                        "end": 374
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 374,
-                      "end": 384
+                      "start": 364,
+                      "end": 374
                     },
                     {
                       "type": "Property",
@@ -128,21 +128,21 @@
                       "key": {
                         "type": "Identifier",
                         "name": "month",
-                        "start": 386,
-                        "end": 391
+                        "start": 376,
+                        "end": 381
                       },
                       "value": {
                         "type": "Literal",
                         "value": 1,
                         "raw": "1",
-                        "start": 393,
-                        "end": 394
+                        "start": 383,
+                        "end": 384
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 386,
-                      "end": 394
+                      "start": 376,
+                      "end": 384
                     },
                     {
                       "type": "Property",
@@ -150,21 +150,21 @@
                       "key": {
                         "type": "Identifier",
                         "name": "day",
-                        "start": 396,
-                        "end": 399
+                        "start": 386,
+                        "end": 389
                       },
                       "value": {
                         "type": "Literal",
                         "value": 1,
                         "raw": "1",
-                        "start": 401,
-                        "end": 402
+                        "start": 391,
+                        "end": 392
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 396,
-                      "end": 402
+                      "start": 386,
+                      "end": 392
                     },
                     {
                       "type": "Property",
@@ -172,53 +172,155 @@
                       "key": {
                         "type": "Identifier",
                         "name": "calendar",
-                        "start": 404,
-                        "end": 412
+                        "start": 394,
+                        "end": 402
                       },
                       "value": {
                         "type": "Identifier",
                         "name": "calendar",
-                        "start": 404,
-                        "end": 412
+                        "start": 394,
+                        "end": 402
                       },
                       "method": false,
                       "shorthand": true,
                       "computed": false,
-                      "start": 404,
-                      "end": 412
+                      "start": 394,
+                      "end": 402
                     }
                   ],
-                  "start": 373,
-                  "end": 413
+                  "start": 363,
+                  "end": 403
                 }
               ],
               "optional": false,
-              "start": 345,
-              "end": 414
+              "start": 335,
+              "end": 404
             },
             "id": null,
             "generator": false,
-            "start": 337,
-            "end": 414
+            "start": 327,
+            "end": 404
           },
           {
             "type": "Literal",
             "value": "fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal",
             "raw": "\"fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal\"",
-            "start": 418,
-            "end": 518
+            "start": 408,
+            "end": 508
           }
         ],
         "optional": false,
-        "start": 311,
-        "end": 520
+        "start": 301,
+        "end": 510
       },
-      "start": 311,
-      "end": 521
+      "start": 301,
+      "end": 511
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 512,
+            "end": 518
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 519,
+            "end": 525
+          },
+          "optional": false,
+          "computed": false,
+          "start": 512,
+          "end": 525
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 526,
+            "end": 536
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 546,
+                    "end": 554
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "ZonedDateTime",
+                    "start": 555,
+                    "end": 568
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 546,
+                  "end": 568
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "from",
+                  "start": 569,
+                  "end": 573
+                },
+                "optional": false,
+                "computed": false,
+                "start": 546,
+                "end": 573
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "1500-01-01T00:00:00Z[UTC][u-ca=islamic]",
+                  "raw": "\"1500-01-01T00:00:00Z[UTC][u-ca=islamic]\"",
+                  "start": 574,
+                  "end": 615
+                }
+              ],
+              "optional": false,
+              "start": 546,
+              "end": 616
+            },
+            "id": null,
+            "generator": false,
+            "start": 538,
+            "end": 616
+          },
+          {
+            "type": "Literal",
+            "value": "fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal",
+            "raw": "\"fallback for calendar ID 'islamic' only supported in Intl.DateTimeFormat constructor, not Temporal\"",
+            "start": 620,
+            "end": 720
+          }
+        ],
+        "optional": false,
+        "start": 512,
+        "end": 722
+      },
+      "start": 512,
+      "end": 723
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 522
+  "end": 724
 }

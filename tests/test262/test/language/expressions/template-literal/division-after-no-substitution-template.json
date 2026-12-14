@@ -1,0 +1,721 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "a",
+            "start": 263,
+            "end": 264
+          },
+          "init": {
+            "type": "BinaryExpression",
+            "left": {
+              "type": "TemplateLiteral",
+              "quasis": [
+                {
+                  "type": "TemplateElement",
+                  "value": {
+                    "raw": "8",
+                    "cooked": "8"
+                  },
+                  "tail": true,
+                  "start": 268,
+                  "end": 269
+                }
+              ],
+              "expressions": [],
+              "start": 267,
+              "end": 270
+            },
+            "operator": "/",
+            "right": {
+              "type": "Literal",
+              "value": 2,
+              "raw": "2",
+              "start": 273,
+              "end": 274
+            },
+            "start": 267,
+            "end": 274
+          },
+          "start": 263,
+          "end": 274
+        }
+      ],
+      "start": 259,
+      "end": 275
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 276,
+            "end": 282
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 283,
+            "end": 292
+          },
+          "optional": false,
+          "computed": false,
+          "start": 276,
+          "end": 292
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "a",
+            "start": 293,
+            "end": 294
+          },
+          {
+            "type": "Literal",
+            "value": 4,
+            "raw": "4",
+            "start": 296,
+            "end": 297
+          },
+          {
+            "type": "Literal",
+            "value": "`8` / 2",
+            "raw": "\"`8` / 2\"",
+            "start": 299,
+            "end": 308
+          }
+        ],
+        "optional": false,
+        "start": 276,
+        "end": 309
+      },
+      "start": 276,
+      "end": 310
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "b",
+            "start": 316,
+            "end": 317
+          },
+          "init": {
+            "type": "BinaryExpression",
+            "left": {
+              "type": "BinaryExpression",
+              "left": {
+                "type": "TemplateLiteral",
+                "quasis": [
+                  {
+                    "type": "TemplateElement",
+                    "value": {
+                      "raw": "8",
+                      "cooked": "8"
+                    },
+                    "tail": true,
+                    "start": 321,
+                    "end": 322
+                  }
+                ],
+                "expressions": [],
+                "start": 320,
+                "end": 323
+              },
+              "operator": "/",
+              "right": {
+                "type": "Literal",
+                "value": 2,
+                "raw": "2",
+                "start": 325,
+                "end": 326
+              },
+              "start": 320,
+              "end": 326
+            },
+            "operator": "/",
+            "right": {
+              "type": "Literal",
+              "value": 2,
+              "raw": "2",
+              "start": 328,
+              "end": 329
+            },
+            "start": 320,
+            "end": 329
+          },
+          "start": 316,
+          "end": 329
+        }
+      ],
+      "start": 312,
+      "end": 330
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 331,
+            "end": 337
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 338,
+            "end": 347
+          },
+          "optional": false,
+          "computed": false,
+          "start": 331,
+          "end": 347
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "b",
+            "start": 348,
+            "end": 349
+          },
+          {
+            "type": "Literal",
+            "value": 2,
+            "raw": "2",
+            "start": 351,
+            "end": 352
+          },
+          {
+            "type": "Literal",
+            "value": "`8` /2/ 2",
+            "raw": "\"`8` /2/ 2\"",
+            "start": 354,
+            "end": 365
+          }
+        ],
+        "optional": false,
+        "start": 331,
+        "end": 366
+      },
+      "start": 331,
+      "end": 367
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "c",
+            "start": 373,
+            "end": 374
+          },
+          "init": {
+            "type": "ParenthesizedExpression",
+            "expression": {
+              "type": "BinaryExpression",
+              "left": {
+                "type": "TemplateLiteral",
+                "quasis": [
+                  {
+                    "type": "TemplateElement",
+                    "value": {
+                      "raw": "8",
+                      "cooked": "8"
+                    },
+                    "tail": true,
+                    "start": 379,
+                    "end": 380
+                  }
+                ],
+                "expressions": [],
+                "start": 378,
+                "end": 381
+              },
+              "operator": "/",
+              "right": {
+                "type": "Literal",
+                "value": 2,
+                "raw": "2",
+                "start": 384,
+                "end": 385
+              },
+              "start": 378,
+              "end": 385
+            },
+            "start": 377,
+            "end": 386
+          },
+          "start": 373,
+          "end": 386
+        }
+      ],
+      "start": 369,
+      "end": 387
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 388,
+            "end": 394
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 395,
+            "end": 404
+          },
+          "optional": false,
+          "computed": false,
+          "start": 388,
+          "end": 404
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "c",
+            "start": 405,
+            "end": 406
+          },
+          {
+            "type": "Literal",
+            "value": 4,
+            "raw": "4",
+            "start": 408,
+            "end": 409
+          },
+          {
+            "type": "Literal",
+            "value": "(`8` / 2)",
+            "raw": "\"(`8` / 2)\"",
+            "start": 411,
+            "end": 422
+          }
+        ],
+        "optional": false,
+        "start": 388,
+        "end": 423
+      },
+      "start": 388,
+      "end": 424
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "d",
+            "start": 430,
+            "end": 431
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "BinaryExpression",
+                "left": {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "8",
+                        "cooked": "8"
+                      },
+                      "tail": true,
+                      "start": 436,
+                      "end": 437
+                    }
+                  ],
+                  "expressions": [],
+                  "start": 435,
+                  "end": 438
+                },
+                "operator": "/",
+                "right": {
+                  "type": "Literal",
+                  "value": 2,
+                  "raw": "2",
+                  "start": 441,
+                  "end": 442
+                },
+                "start": 435,
+                "end": 442
+              },
+              {
+                "type": "BinaryExpression",
+                "left": {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "9",
+                        "cooked": "9"
+                      },
+                      "tail": true,
+                      "start": 445,
+                      "end": 446
+                    }
+                  ],
+                  "expressions": [],
+                  "start": 444,
+                  "end": 447
+                },
+                "operator": "/",
+                "right": {
+                  "type": "Literal",
+                  "value": 3,
+                  "raw": "3",
+                  "start": 450,
+                  "end": 451
+                },
+                "start": 444,
+                "end": 451
+              }
+            ],
+            "start": 434,
+            "end": 452
+          },
+          "start": 430,
+          "end": 452
+        }
+      ],
+      "start": 426,
+      "end": 453
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 454,
+            "end": 460
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 461,
+            "end": 470
+          },
+          "optional": false,
+          "computed": false,
+          "start": 454,
+          "end": 470
+        },
+        "arguments": [
+          {
+            "type": "BinaryExpression",
+            "left": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "d",
+                "start": 471,
+                "end": 472
+              },
+              "property": {
+                "type": "Literal",
+                "value": 0,
+                "raw": "0",
+                "start": 473,
+                "end": 474
+              },
+              "optional": false,
+              "computed": true,
+              "start": 471,
+              "end": 475
+            },
+            "operator": "+",
+            "right": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "d",
+                "start": 478,
+                "end": 479
+              },
+              "property": {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1",
+                "start": 480,
+                "end": 481
+              },
+              "optional": false,
+              "computed": true,
+              "start": 478,
+              "end": 482
+            },
+            "start": 471,
+            "end": 482
+          },
+          {
+            "type": "Literal",
+            "value": 7,
+            "raw": "7",
+            "start": 484,
+            "end": 485
+          },
+          {
+            "type": "Literal",
+            "value": "[`8` / 2, `9` / 3]",
+            "raw": "\"[`8` / 2, `9` / 3]\"",
+            "start": 487,
+            "end": 507
+          }
+        ],
+        "optional": false,
+        "start": 454,
+        "end": 508
+      },
+      "start": 454,
+      "end": 509
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "e",
+            "start": 515,
+            "end": 516
+          },
+          "init": {
+            "type": "ParenthesizedExpression",
+            "expression": {
+              "type": "BinaryExpression",
+              "left": {
+                "type": "TemplateLiteral",
+                "quasis": [
+                  {
+                    "type": "TemplateElement",
+                    "value": {
+                      "raw": "t",
+                      "cooked": "t"
+                    },
+                    "tail": true,
+                    "start": 521,
+                    "end": 522
+                  }
+                ],
+                "expressions": [],
+                "start": 520,
+                "end": 523
+              },
+              "operator": "/",
+              "right": {
+                "type": "Literal",
+                "value": 2,
+                "raw": "2",
+                "start": 526,
+                "end": 527
+              },
+              "start": 520,
+              "end": 527
+            },
+            "start": 519,
+            "end": 528
+          },
+          "start": 515,
+          "end": 528
+        }
+      ],
+      "start": 511,
+      "end": 529
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 530,
+            "end": 536
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 537,
+            "end": 546
+          },
+          "optional": false,
+          "computed": false,
+          "start": 530,
+          "end": 546
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "e",
+            "start": 547,
+            "end": 548
+          },
+          {
+            "type": "Identifier",
+            "name": "NaN",
+            "start": 550,
+            "end": 553
+          },
+          {
+            "type": "Literal",
+            "value": "(`t` / 2)",
+            "raw": "\"(`t` / 2)\"",
+            "start": 555,
+            "end": 566
+          }
+        ],
+        "optional": false,
+        "start": 530,
+        "end": 567
+      },
+      "start": 530,
+      "end": 568
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "f",
+            "start": 574,
+            "end": 575
+          },
+          "init": {
+            "type": "BinaryExpression",
+            "left": {
+              "type": "TemplateLiteral",
+              "quasis": [
+                {
+                  "type": "TemplateElement",
+                  "value": {
+                    "raw": "8",
+                    "cooked": "8"
+                  },
+                  "tail": true,
+                  "start": 579,
+                  "end": 580
+                }
+              ],
+              "expressions": [],
+              "start": 578,
+              "end": 581
+            },
+            "operator": "/",
+            "right": {
+              "type": "Literal",
+              "value": 2,
+              "raw": "2",
+              "start": 584,
+              "end": 585
+            },
+            "start": 578,
+            "end": 585
+          },
+          "start": 574,
+          "end": 585
+        }
+      ],
+      "start": 570,
+      "end": 586
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 587,
+            "end": 593
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 594,
+            "end": 603
+          },
+          "optional": false,
+          "computed": false,
+          "start": 587,
+          "end": 603
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "f",
+            "start": 604,
+            "end": 605
+          },
+          {
+            "type": "Literal",
+            "value": 4,
+            "raw": "4",
+            "start": 607,
+            "end": 608
+          },
+          {
+            "type": "Literal",
+            "value": "`8` <LF> / 2",
+            "raw": "\"`8` <LF> / 2\"",
+            "start": 610,
+            "end": 624
+          }
+        ],
+        "optional": false,
+        "start": 587,
+        "end": 625
+      },
+      "start": 587,
+      "end": 626
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 627
+}

@@ -386,829 +386,1003 @@
   {
     "type": "Identifier",
     "value": "assert",
-    "start": 1063,
-    "end": 1069
+    "start": 1075,
+    "end": 1081
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1069,
-    "end": 1070
+    "start": 1081,
+    "end": 1082
   },
   {
     "type": "Identifier",
     "value": "throws",
-    "start": 1070,
-    "end": 1076
+    "start": 1082,
+    "end": 1088
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1076,
-    "end": 1077
+    "start": 1088,
+    "end": 1089
   },
   {
     "type": "Identifier",
     "value": "TypeError",
-    "start": 1080,
-    "end": 1089
+    "start": 1092,
+    "end": 1101
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1089,
-    "end": 1090
+    "start": 1101,
+    "end": 1102
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1093,
-    "end": 1094
+    "start": 1105,
+    "end": 1106
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1094,
-    "end": 1095
-  },
-  {
-    "type": "Punctuator",
-    "value": "=>",
-    "start": 1096,
-    "end": 1098
-  },
-  {
-    "type": "Identifier",
-    "value": "Temporal",
-    "start": 1099,
+    "start": 1106,
     "end": 1107
   },
   {
     "type": "Punctuator",
+    "value": "=>",
+    "start": 1108,
+    "end": 1110
+  },
+  {
+    "type": "Identifier",
+    "value": "Temporal",
+    "start": 1111,
+    "end": 1119
+  },
+  {
+    "type": "Punctuator",
     "value": ".",
-    "start": 1107,
-    "end": 1108
+    "start": 1119,
+    "end": 1120
   },
   {
     "type": "Identifier",
     "value": "PlainDate",
-    "start": 1108,
-    "end": 1117
-  },
-  {
-    "type": "Punctuator",
-    "value": ".",
-    "start": 1117,
-    "end": 1118
-  },
-  {
-    "type": "Identifier",
-    "value": "from",
-    "start": 1118,
-    "end": 1122
-  },
-  {
-    "type": "Punctuator",
-    "value": "(",
-    "start": 1122,
-    "end": 1123
-  },
-  {
-    "type": "Punctuator",
-    "value": "{",
-    "start": 1123,
-    "end": 1124
-  },
-  {
-    "type": "Identifier",
-    "value": "year",
-    "start": 1125,
+    "start": 1120,
     "end": 1129
   },
   {
     "type": "Punctuator",
-    "value": ":",
+    "value": ".",
     "start": 1129,
     "end": 1130
   },
   {
-    "type": "Numeric",
-    "value": "2021",
-    "start": 1131,
+    "type": "Identifier",
+    "value": "from",
+    "start": 1130,
+    "end": 1134
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1134,
     "end": 1135
   },
   {
     "type": "Punctuator",
-    "value": ",",
+    "value": "{",
     "start": 1135,
     "end": 1136
   },
   {
     "type": "Identifier",
-    "value": "monthCode",
-    "start": 1137,
-    "end": 1146
-  },
-  {
-    "type": "Punctuator",
-    "value": ":",
-    "start": 1146,
-    "end": 1147
-  },
-  {
-    "type": "String",
-    "value": "\"M99L\"",
-    "start": 1148,
-    "end": 1154
-  },
-  {
-    "type": "Punctuator",
-    "value": "}",
-    "start": 1155,
-    "end": 1156
-  },
-  {
-    "type": "Punctuator",
-    "value": ")",
-    "start": 1156,
-    "end": 1157
-  },
-  {
-    "type": "Punctuator",
-    "value": ",",
-    "start": 1157,
-    "end": 1158
-  },
-  {
-    "type": "String",
-    "value": "\"Missing day throws TypeError before invalid monthCode throws RangeError\"",
-    "start": 1161,
-    "end": 1234
-  },
-  {
-    "type": "Punctuator",
-    "value": ")",
-    "start": 1235,
-    "end": 1236
-  },
-  {
-    "type": "Punctuator",
-    "value": ";",
-    "start": 1236,
-    "end": 1237
-  },
-  {
-    "type": "Identifier",
-    "value": "assert",
-    "start": 1313,
-    "end": 1319
-  },
-  {
-    "type": "Punctuator",
-    "value": ".",
-    "start": 1319,
-    "end": 1320
-  },
-  {
-    "type": "Identifier",
-    "value": "throws",
-    "start": 1320,
-    "end": 1326
-  },
-  {
-    "type": "Punctuator",
-    "value": "(",
-    "start": 1326,
-    "end": 1327
-  },
-  {
-    "type": "Identifier",
-    "value": "RangeError",
-    "start": 1330,
-    "end": 1340
-  },
-  {
-    "type": "Punctuator",
-    "value": ",",
-    "start": 1340,
-    "end": 1341
-  },
-  {
-    "type": "Punctuator",
-    "value": "(",
-    "start": 1344,
-    "end": 1345
-  },
-  {
-    "type": "Punctuator",
-    "value": ")",
-    "start": 1345,
-    "end": 1346
-  },
-  {
-    "type": "Punctuator",
-    "value": "=>",
-    "start": 1347,
-    "end": 1349
-  },
-  {
-    "type": "Identifier",
-    "value": "Temporal",
-    "start": 1350,
-    "end": 1358
-  },
-  {
-    "type": "Punctuator",
-    "value": ".",
-    "start": 1358,
-    "end": 1359
-  },
-  {
-    "type": "Identifier",
-    "value": "PlainDate",
-    "start": 1359,
-    "end": 1368
-  },
-  {
-    "type": "Punctuator",
-    "value": ".",
-    "start": 1368,
-    "end": 1369
-  },
-  {
-    "type": "Identifier",
-    "value": "from",
-    "start": 1369,
-    "end": 1373
-  },
-  {
-    "type": "Punctuator",
-    "value": "(",
-    "start": 1373,
-    "end": 1374
-  },
-  {
-    "type": "Punctuator",
-    "value": "{",
-    "start": 1374,
-    "end": 1375
-  },
-  {
-    "type": "Identifier",
     "value": "year",
-    "start": 1376,
-    "end": 1380
+    "start": 1137,
+    "end": 1141
   },
   {
     "type": "Punctuator",
     "value": ":",
-    "start": 1380,
-    "end": 1381
+    "start": 1141,
+    "end": 1142
   },
   {
     "type": "Numeric",
-    "value": "2021",
-    "start": 1382,
-    "end": 1386
+    "value": "1000000000",
+    "start": 1143,
+    "end": 1153
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1386,
-    "end": 1387
-  },
-  {
-    "type": "Identifier",
-    "value": "monthCode",
-    "start": 1388,
-    "end": 1397
-  },
-  {
-    "type": "Punctuator",
-    "value": ":",
-    "start": 1397,
-    "end": 1398
-  },
-  {
-    "type": "String",
-    "value": "\"M99L\"",
-    "start": 1399,
-    "end": 1405
-  },
-  {
-    "type": "Punctuator",
-    "value": ",",
-    "start": 1405,
-    "end": 1406
+    "start": 1153,
+    "end": 1154
   },
   {
     "type": "Identifier",
     "value": "day",
-    "start": 1407,
-    "end": 1410
+    "start": 1155,
+    "end": 1158
   },
   {
     "type": "Punctuator",
     "value": ":",
-    "start": 1410,
-    "end": 1411
+    "start": 1158,
+    "end": 1159
   },
   {
     "type": "Numeric",
     "value": "1",
-    "start": 1412,
-    "end": 1413
+    "start": 1160,
+    "end": 1161
   },
   {
     "type": "Punctuator",
     "value": "}",
-    "start": 1414,
-    "end": 1415
+    "start": 1162,
+    "end": 1163
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1415,
-    "end": 1416
+    "start": 1163,
+    "end": 1164
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1416,
-    "end": 1417
+    "start": 1164,
+    "end": 1165
   },
   {
     "type": "String",
-    "value": "\"Invalid monthCode throws RangeError when all types are valid\"",
-    "start": 1420,
-    "end": 1482
+    "value": "\"Missing month throws TypeError before out-of-range year throws RangeError\"",
+    "start": 1168,
+    "end": 1243
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1483,
-    "end": 1484
+    "start": 1244,
+    "end": 1245
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 1484,
-    "end": 1485
+    "start": 1245,
+    "end": 1246
   },
   {
     "type": "Identifier",
     "value": "assert",
-    "start": 1487,
-    "end": 1493
+    "start": 1334,
+    "end": 1340
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1493,
-    "end": 1494
+    "start": 1340,
+    "end": 1341
   },
   {
     "type": "Identifier",
     "value": "throws",
-    "start": 1494,
-    "end": 1500
+    "start": 1341,
+    "end": 1347
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1500,
-    "end": 1501
+    "start": 1347,
+    "end": 1348
   },
   {
     "type": "Identifier",
-    "value": "RangeError",
-    "start": 1504,
-    "end": 1514
+    "value": "TypeError",
+    "start": 1351,
+    "end": 1360
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1514,
-    "end": 1515
+    "start": 1360,
+    "end": 1361
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1518,
-    "end": 1519
+    "start": 1364,
+    "end": 1365
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1519,
-    "end": 1520
+    "start": 1365,
+    "end": 1366
   },
   {
     "type": "Punctuator",
     "value": "=>",
-    "start": 1521,
-    "end": 1523
+    "start": 1367,
+    "end": 1369
   },
   {
     "type": "Identifier",
     "value": "Temporal",
-    "start": 1524,
-    "end": 1532
+    "start": 1370,
+    "end": 1378
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1532,
-    "end": 1533
+    "start": 1378,
+    "end": 1379
   },
   {
     "type": "Identifier",
     "value": "PlainDate",
-    "start": 1533,
-    "end": 1542
+    "start": 1379,
+    "end": 1388
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1542,
-    "end": 1543
+    "start": 1388,
+    "end": 1389
   },
   {
     "type": "Identifier",
     "value": "from",
-    "start": 1543,
-    "end": 1547
+    "start": 1389,
+    "end": 1393
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1547,
-    "end": 1548
+    "start": 1393,
+    "end": 1394
   },
   {
     "type": "Punctuator",
     "value": "{",
-    "start": 1548,
-    "end": 1549
+    "start": 1394,
+    "end": 1395
   },
   {
     "type": "Identifier",
     "value": "year",
-    "start": 1550,
-    "end": 1554
+    "start": 1396,
+    "end": 1400
   },
   {
     "type": "Punctuator",
     "value": ":",
-    "start": 1554,
-    "end": 1555
+    "start": 1400,
+    "end": 1401
   },
   {
     "type": "Numeric",
     "value": "2021",
-    "start": 1556,
-    "end": 1560
+    "start": 1402,
+    "end": 1406
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1560,
-    "end": 1561
-  },
-  {
-    "type": "Identifier",
-    "value": "month",
-    "start": 1562,
-    "end": 1567
-  },
-  {
-    "type": "Punctuator",
-    "value": ":",
-    "start": 1567,
-    "end": 1568
-  },
-  {
-    "type": "Numeric",
-    "value": "11",
-    "start": 1569,
-    "end": 1571
-  },
-  {
-    "type": "Punctuator",
-    "value": ",",
-    "start": 1571,
-    "end": 1572
+    "start": 1406,
+    "end": 1407
   },
   {
     "type": "Identifier",
     "value": "monthCode",
-    "start": 1573,
-    "end": 1582
+    "start": 1408,
+    "end": 1417
   },
   {
     "type": "Punctuator",
     "value": ":",
-    "start": 1582,
-    "end": 1583
+    "start": 1417,
+    "end": 1418
   },
   {
     "type": "String",
-    "value": "\"M12\"",
-    "start": 1584,
-    "end": 1589
-  },
-  {
-    "type": "Punctuator",
-    "value": ",",
-    "start": 1589,
-    "end": 1590
-  },
-  {
-    "type": "Identifier",
-    "value": "day",
-    "start": 1591,
-    "end": 1594
-  },
-  {
-    "type": "Punctuator",
-    "value": ":",
-    "start": 1594,
-    "end": 1595
-  },
-  {
-    "type": "Numeric",
-    "value": "18",
-    "start": 1596,
-    "end": 1598
+    "value": "\"M99L\"",
+    "start": 1419,
+    "end": 1425
   },
   {
     "type": "Punctuator",
     "value": "}",
-    "start": 1599,
-    "end": 1600
+    "start": 1426,
+    "end": 1427
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1600,
-    "end": 1601
+    "start": 1427,
+    "end": 1428
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1601,
-    "end": 1602
+    "start": 1428,
+    "end": 1429
   },
   {
     "type": "String",
-    "value": "\"Conflicting month/monthCode throws RangeError when all types are valid\"",
-    "start": 1605,
-    "end": 1677
+    "value": "\"Missing day throws TypeError before invalid monthCode throws RangeError\"",
+    "start": 1432,
+    "end": 1505
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1678,
-    "end": 1679
+    "start": 1506,
+    "end": 1507
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 1679,
-    "end": 1680
+    "start": 1507,
+    "end": 1508
   },
   {
     "type": "Identifier",
     "value": "assert",
-    "start": 1682,
-    "end": 1688
+    "start": 1584,
+    "end": 1590
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1688,
-    "end": 1689
+    "start": 1590,
+    "end": 1591
   },
   {
     "type": "Identifier",
     "value": "throws",
-    "start": 1689,
-    "end": 1695
+    "start": 1591,
+    "end": 1597
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1695,
-    "end": 1696
+    "start": 1597,
+    "end": 1598
   },
   {
     "type": "Identifier",
     "value": "RangeError",
-    "start": 1699,
-    "end": 1709
+    "start": 1601,
+    "end": 1611
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1709,
-    "end": 1710
+    "start": 1611,
+    "end": 1612
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1713,
-    "end": 1714
+    "start": 1615,
+    "end": 1616
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1714,
-    "end": 1715
+    "start": 1616,
+    "end": 1617
   },
   {
     "type": "Punctuator",
     "value": "=>",
-    "start": 1716,
-    "end": 1718
+    "start": 1618,
+    "end": 1620
   },
   {
     "type": "Identifier",
     "value": "Temporal",
-    "start": 1719,
-    "end": 1727
+    "start": 1621,
+    "end": 1629
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1727,
-    "end": 1728
+    "start": 1629,
+    "end": 1630
   },
   {
     "type": "Identifier",
     "value": "PlainDate",
-    "start": 1728,
-    "end": 1737
+    "start": 1630,
+    "end": 1639
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1737,
-    "end": 1738
+    "start": 1639,
+    "end": 1640
   },
   {
     "type": "Identifier",
     "value": "from",
-    "start": 1738,
-    "end": 1742
+    "start": 1640,
+    "end": 1644
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1742,
-    "end": 1743
+    "start": 1644,
+    "end": 1645
   },
   {
     "type": "Punctuator",
     "value": "{",
-    "start": 1743,
-    "end": 1744
+    "start": 1645,
+    "end": 1646
   },
   {
     "type": "Identifier",
     "value": "year",
-    "start": 1745,
-    "end": 1749
+    "start": 1647,
+    "end": 1651
   },
   {
     "type": "Punctuator",
     "value": ":",
-    "start": 1749,
-    "end": 1750
+    "start": 1651,
+    "end": 1652
   },
   {
     "type": "Numeric",
     "value": "2021",
-    "start": 1751,
-    "end": 1755
+    "start": 1653,
+    "end": 1657
   },
   {
     "type": "Punctuator",
     "value": ",",
+    "start": 1657,
+    "end": 1658
+  },
+  {
+    "type": "Identifier",
+    "value": "monthCode",
+    "start": 1659,
+    "end": 1668
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 1668,
+    "end": 1669
+  },
+  {
+    "type": "String",
+    "value": "\"M99L\"",
+    "start": 1670,
+    "end": 1676
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1676,
+    "end": 1677
+  },
+  {
+    "type": "Identifier",
+    "value": "day",
+    "start": 1678,
+    "end": 1681
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 1681,
+    "end": 1682
+  },
+  {
+    "type": "Numeric",
+    "value": "1",
+    "start": 1683,
+    "end": 1684
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 1685,
+    "end": 1686
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1686,
+    "end": 1687
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1687,
+    "end": 1688
+  },
+  {
+    "type": "String",
+    "value": "\"Invalid monthCode throws RangeError when all types are valid\"",
+    "start": 1691,
+    "end": 1753
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1754,
+    "end": 1755
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
     "start": 1755,
     "end": 1756
   },
   {
     "type": "Identifier",
-    "value": "month",
-    "start": 1757,
-    "end": 1762
+    "value": "assert",
+    "start": 1758,
+    "end": 1764
   },
   {
     "type": "Punctuator",
-    "value": ":",
-    "start": 1762,
-    "end": 1763
-  },
-  {
-    "type": "Numeric",
-    "value": "1",
+    "value": ".",
     "start": 1764,
     "end": 1765
   },
   {
-    "type": "Punctuator",
-    "value": ",",
-    "start": 1765,
-    "end": 1766
-  },
-  {
     "type": "Identifier",
-    "value": "day",
-    "start": 1767,
-    "end": 1770
-  },
-  {
-    "type": "Punctuator",
-    "value": ":",
-    "start": 1770,
+    "value": "throws",
+    "start": 1765,
     "end": 1771
   },
   {
-    "type": "Numeric",
-    "value": "32",
-    "start": 1772,
-    "end": 1774
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1771,
+    "end": 1772
   },
   {
-    "type": "Punctuator",
-    "value": "}",
+    "type": "Identifier",
+    "value": "RangeError",
     "start": 1775,
-    "end": 1776
+    "end": 1785
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1776,
-    "end": 1777
+    "start": 1785,
+    "end": 1786
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1789,
+    "end": 1790
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1790,
+    "end": 1791
+  },
+  {
+    "type": "Punctuator",
+    "value": "=>",
+    "start": 1792,
+    "end": 1794
+  },
+  {
+    "type": "Identifier",
+    "value": "Temporal",
+    "start": 1795,
+    "end": 1803
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1803,
+    "end": 1804
+  },
+  {
+    "type": "Identifier",
+    "value": "PlainDate",
+    "start": 1804,
+    "end": 1813
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1813,
+    "end": 1814
+  },
+  {
+    "type": "Identifier",
+    "value": "from",
+    "start": 1814,
+    "end": 1818
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1818,
+    "end": 1819
   },
   {
     "type": "Punctuator",
     "value": "{",
-    "start": 1778,
-    "end": 1779
+    "start": 1819,
+    "end": 1820
   },
   {
     "type": "Identifier",
-    "value": "overflow",
-    "start": 1780,
-    "end": 1788
+    "value": "year",
+    "start": 1821,
+    "end": 1825
   },
   {
     "type": "Punctuator",
     "value": ":",
-    "start": 1788,
-    "end": 1789
+    "start": 1825,
+    "end": 1826
   },
   {
-    "type": "String",
-    "value": "\"reject\"",
-    "start": 1790,
-    "end": 1798
-  },
-  {
-    "type": "Punctuator",
-    "value": "}",
-    "start": 1799,
-    "end": 1800
-  },
-  {
-    "type": "Punctuator",
-    "value": ")",
-    "start": 1800,
-    "end": 1801
+    "type": "Numeric",
+    "value": "2021",
+    "start": 1827,
+    "end": 1831
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1801,
-    "end": 1802
+    "start": 1831,
+    "end": 1832
+  },
+  {
+    "type": "Identifier",
+    "value": "month",
+    "start": 1833,
+    "end": 1838
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 1838,
+    "end": 1839
+  },
+  {
+    "type": "Numeric",
+    "value": "11",
+    "start": 1840,
+    "end": 1842
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1842,
+    "end": 1843
+  },
+  {
+    "type": "Identifier",
+    "value": "monthCode",
+    "start": 1844,
+    "end": 1853
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 1853,
+    "end": 1854
   },
   {
     "type": "String",
-    "value": "\"Out-of-range day throws RangeError when all types are valid\"",
-    "start": 1805,
+    "value": "\"M12\"",
+    "start": 1855,
+    "end": 1860
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1860,
+    "end": 1861
+  },
+  {
+    "type": "Identifier",
+    "value": "day",
+    "start": 1862,
+    "end": 1865
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 1865,
     "end": 1866
+  },
+  {
+    "type": "Numeric",
+    "value": "18",
+    "start": 1867,
+    "end": 1869
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 1870,
+    "end": 1871
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1867,
-    "end": 1868
+    "start": 1871,
+    "end": 1872
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1872,
+    "end": 1873
+  },
+  {
+    "type": "String",
+    "value": "\"Conflicting month/monthCode throws RangeError when all types are valid\"",
+    "start": 1876,
+    "end": 1948
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1949,
+    "end": 1950
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 1868,
-    "end": 1869
+    "start": 1950,
+    "end": 1951
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 1953,
+    "end": 1959
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1959,
+    "end": 1960
+  },
+  {
+    "type": "Identifier",
+    "value": "throws",
+    "start": 1960,
+    "end": 1966
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1966,
+    "end": 1967
+  },
+  {
+    "type": "Identifier",
+    "value": "RangeError",
+    "start": 1970,
+    "end": 1980
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1980,
+    "end": 1981
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1984,
+    "end": 1985
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1985,
+    "end": 1986
+  },
+  {
+    "type": "Punctuator",
+    "value": "=>",
+    "start": 1987,
+    "end": 1989
+  },
+  {
+    "type": "Identifier",
+    "value": "Temporal",
+    "start": 1990,
+    "end": 1998
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1998,
+    "end": 1999
+  },
+  {
+    "type": "Identifier",
+    "value": "PlainDate",
+    "start": 1999,
+    "end": 2008
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2008,
+    "end": 2009
+  },
+  {
+    "type": "Identifier",
+    "value": "from",
+    "start": 2009,
+    "end": 2013
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2013,
+    "end": 2014
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 2014,
+    "end": 2015
+  },
+  {
+    "type": "Identifier",
+    "value": "year",
+    "start": 2016,
+    "end": 2020
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 2020,
+    "end": 2021
+  },
+  {
+    "type": "Numeric",
+    "value": "2021",
+    "start": 2022,
+    "end": 2026
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2026,
+    "end": 2027
+  },
+  {
+    "type": "Identifier",
+    "value": "month",
+    "start": 2028,
+    "end": 2033
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 2033,
+    "end": 2034
+  },
+  {
+    "type": "Numeric",
+    "value": "1",
+    "start": 2035,
+    "end": 2036
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2036,
+    "end": 2037
+  },
+  {
+    "type": "Identifier",
+    "value": "day",
+    "start": 2038,
+    "end": 2041
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 2041,
+    "end": 2042
+  },
+  {
+    "type": "Numeric",
+    "value": "32",
+    "start": 2043,
+    "end": 2045
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 2046,
+    "end": 2047
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2047,
+    "end": 2048
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 2049,
+    "end": 2050
+  },
+  {
+    "type": "Identifier",
+    "value": "overflow",
+    "start": 2051,
+    "end": 2059
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 2059,
+    "end": 2060
+  },
+  {
+    "type": "String",
+    "value": "\"reject\"",
+    "start": 2061,
+    "end": 2069
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 2070,
+    "end": 2071
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2071,
+    "end": 2072
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2072,
+    "end": 2073
+  },
+  {
+    "type": "String",
+    "value": "\"Out-of-range day throws RangeError when all types are valid\"",
+    "start": 2076,
+    "end": 2137
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2138,
+    "end": 2139
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2139,
+    "end": 2140
   }
 ]

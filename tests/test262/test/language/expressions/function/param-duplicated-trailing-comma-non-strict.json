@@ -1,0 +1,48 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "ParenthesizedExpression",
+        "expression": {
+          "type": "FunctionExpression",
+          "id": null,
+          "generator": false,
+          "async": false,
+          "params": [
+            {
+              "type": "Identifier",
+              "name": "a",
+              "start": 723,
+              "end": 724
+            },
+            {
+              "type": "Identifier",
+              "name": "a",
+              "start": 726,
+              "end": 727
+            }
+          ],
+          "body": {
+            "type": "BlockStatement",
+            "body": [],
+            "start": 730,
+            "end": 732
+          },
+          "expression": false,
+          "start": 713,
+          "end": 732
+        },
+        "start": 712,
+        "end": 733
+      },
+      "start": 712,
+      "end": 734
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 735
+}
