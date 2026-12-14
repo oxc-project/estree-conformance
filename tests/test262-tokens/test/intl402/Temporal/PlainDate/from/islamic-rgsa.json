@@ -2,91 +2,103 @@
   {
     "type": "Keyword",
     "value": "const",
-    "start": 283,
-    "end": 288
+    "start": 273,
+    "end": 278
   },
   {
     "type": "Identifier",
     "value": "calendar",
-    "start": 289,
-    "end": 297
+    "start": 279,
+    "end": 287
   },
   {
     "type": "Punctuator",
     "value": "=",
-    "start": 298,
-    "end": 299
+    "start": 288,
+    "end": 289
   },
   {
     "type": "String",
     "value": "\"islamic-rgsa\"",
-    "start": 300,
-    "end": 314
+    "start": 290,
+    "end": 304
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 314,
-    "end": 315
+    "start": 304,
+    "end": 305
   },
   {
     "type": "Identifier",
     "value": "assert",
-    "start": 317,
-    "end": 323
+    "start": 307,
+    "end": 313
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 323,
-    "end": 324
+    "start": 313,
+    "end": 314
   },
   {
     "type": "Identifier",
     "value": "throws",
-    "start": 324,
-    "end": 330
+    "start": 314,
+    "end": 320
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 330,
-    "end": 331
+    "start": 320,
+    "end": 321
   },
   {
     "type": "Identifier",
     "value": "RangeError",
-    "start": 331,
-    "end": 341
+    "start": 321,
+    "end": 331
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 341,
-    "end": 342
+    "start": 331,
+    "end": 332
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 343,
-    "end": 344
+    "start": 333,
+    "end": 334
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 344,
-    "end": 345
+    "start": 334,
+    "end": 335
   },
   {
     "type": "Punctuator",
     "value": "=>",
-    "start": 346,
-    "end": 348
+    "start": 336,
+    "end": 338
   },
   {
     "type": "Identifier",
     "value": "Temporal",
-    "start": 351,
+    "start": 341,
+    "end": 349
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 349,
+    "end": 350
+  },
+  {
+    "type": "Identifier",
+    "value": "PlainDate",
+    "start": 350,
     "end": 359
   },
   {
@@ -97,50 +109,62 @@
   },
   {
     "type": "Identifier",
-    "value": "PlainDate",
-    "start": 360,
-    "end": 369
-  },
-  {
-    "type": "Punctuator",
-    "value": ".",
-    "start": 369,
-    "end": 370
-  },
-  {
-    "type": "Identifier",
     "value": "from",
-    "start": 370,
-    "end": 374
+    "start": 360,
+    "end": 364
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 374,
-    "end": 375
+    "start": 364,
+    "end": 365
   },
   {
     "type": "Punctuator",
     "value": "{",
-    "start": 375,
-    "end": 376
+    "start": 365,
+    "end": 366
   },
   {
     "type": "Identifier",
     "value": "year",
-    "start": 376,
-    "end": 380
+    "start": 366,
+    "end": 370
   },
   {
     "type": "Punctuator",
     "value": ":",
-    "start": 380,
-    "end": 381
+    "start": 370,
+    "end": 371
   },
   {
     "type": "Numeric",
     "value": "1500",
-    "start": 382,
+    "start": 372,
+    "end": 376
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 376,
+    "end": 377
+  },
+  {
+    "type": "Identifier",
+    "value": "month",
+    "start": 378,
+    "end": 383
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 383,
+    "end": 384
+  },
+  {
+    "type": "Numeric",
+    "value": "1",
+    "start": 385,
     "end": 386
   },
   {
@@ -151,92 +175,194 @@
   },
   {
     "type": "Identifier",
-    "value": "month",
+    "value": "day",
     "start": 388,
-    "end": 393
+    "end": 391
   },
   {
     "type": "Punctuator",
     "value": ":",
+    "start": 391,
+    "end": 392
+  },
+  {
+    "type": "Numeric",
+    "value": "1",
     "start": 393,
     "end": 394
   },
   {
-    "type": "Numeric",
-    "value": "1",
-    "start": 395,
-    "end": 396
-  },
-  {
     "type": "Punctuator",
     "value": ",",
-    "start": 396,
-    "end": 397
-  },
-  {
-    "type": "Identifier",
-    "value": "day",
-    "start": 398,
-    "end": 401
-  },
-  {
-    "type": "Punctuator",
-    "value": ":",
-    "start": 401,
-    "end": 402
-  },
-  {
-    "type": "Numeric",
-    "value": "1",
-    "start": 403,
-    "end": 404
-  },
-  {
-    "type": "Punctuator",
-    "value": ",",
-    "start": 404,
-    "end": 405
+    "start": 394,
+    "end": 395
   },
   {
     "type": "Identifier",
     "value": "calendar",
-    "start": 406,
-    "end": 414
+    "start": 396,
+    "end": 404
   },
   {
     "type": "Punctuator",
     "value": "}",
-    "start": 414,
-    "end": 415
+    "start": 404,
+    "end": 405
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 415,
-    "end": 416
+    "start": 405,
+    "end": 406
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 416,
-    "end": 417
+    "start": 406,
+    "end": 407
   },
   {
     "type": "String",
     "value": "\"fallback for calendar ID 'islamic-rgsa' only supported in Intl.DateTimeFormat constructor, not Temporal\"",
-    "start": 420,
-    "end": 525
+    "start": 410,
+    "end": 515
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 526,
-    "end": 527
+    "start": 516,
+    "end": 517
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 527,
-    "end": 528
+    "start": 517,
+    "end": 518
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 519,
+    "end": 525
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 525,
+    "end": 526
+  },
+  {
+    "type": "Identifier",
+    "value": "throws",
+    "start": 526,
+    "end": 532
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 532,
+    "end": 533
+  },
+  {
+    "type": "Identifier",
+    "value": "RangeError",
+    "start": 533,
+    "end": 543
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 543,
+    "end": 544
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 545,
+    "end": 546
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 546,
+    "end": 547
+  },
+  {
+    "type": "Punctuator",
+    "value": "=>",
+    "start": 548,
+    "end": 550
+  },
+  {
+    "type": "Identifier",
+    "value": "Temporal",
+    "start": 553,
+    "end": 561
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 561,
+    "end": 562
+  },
+  {
+    "type": "Identifier",
+    "value": "PlainDate",
+    "start": 562,
+    "end": 571
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 571,
+    "end": 572
+  },
+  {
+    "type": "Identifier",
+    "value": "from",
+    "start": 572,
+    "end": 576
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 576,
+    "end": 577
+  },
+  {
+    "type": "String",
+    "value": "\"1500-01-01[u-ca=islamic-rgsa]\"",
+    "start": 577,
+    "end": 608
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 608,
+    "end": 609
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 609,
+    "end": 610
+  },
+  {
+    "type": "String",
+    "value": "\"fallback for calendar ID 'islamic-rgsa' only supported in Intl.DateTimeFormat constructor, not Temporal\"",
+    "start": 613,
+    "end": 718
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 719,
+    "end": 720
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 720,
+    "end": 721
   }
 ]

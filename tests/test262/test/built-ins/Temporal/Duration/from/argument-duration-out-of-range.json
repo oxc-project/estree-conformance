@@ -1545,17 +1545,311 @@
                 ],
                 "start": 3057,
                 "end": 3176
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "P18446744073709551615Y",
+                    "raw": "\"P18446744073709551615Y\"",
+                    "start": 3219,
+                    "end": 3243
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with years = 2^64 - 1",
+                    "raw": "\"string with years = 2^64 - 1\"",
+                    "start": 3245,
+                    "end": 3275
+                  }
+                ],
+                "start": 3218,
+                "end": 3276
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "P18446744073709551615M",
+                    "raw": "\"P18446744073709551615M\"",
+                    "start": 3281,
+                    "end": 3305
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with months = 2^64 - 1",
+                    "raw": "\"string with months = 2^64 - 1\"",
+                    "start": 3307,
+                    "end": 3338
+                  }
+                ],
+                "start": 3280,
+                "end": 3339
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "P18446744073709551615W",
+                    "raw": "\"P18446744073709551615W\"",
+                    "start": 3344,
+                    "end": 3368
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with weeks = 2^64 - 1",
+                    "raw": "\"string with weeks = 2^64 - 1\"",
+                    "start": 3370,
+                    "end": 3400
+                  }
+                ],
+                "start": 3343,
+                "end": 3401
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "P18446744073709551615D",
+                    "raw": "\"P18446744073709551615D\"",
+                    "start": 3406,
+                    "end": 3430
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with days = 2^64 - 1",
+                    "raw": "\"string with days = 2^64 - 1\"",
+                    "start": 3432,
+                    "end": 3461
+                  }
+                ],
+                "start": 3405,
+                "end": 3462
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "PT18446744073709551615H",
+                    "raw": "\"PT18446744073709551615H\"",
+                    "start": 3467,
+                    "end": 3492
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with hours = 2^64 - 1",
+                    "raw": "\"string with hours = 2^64 - 1\"",
+                    "start": 3494,
+                    "end": 3524
+                  }
+                ],
+                "start": 3466,
+                "end": 3525
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "PT18446744073709551615M",
+                    "raw": "\"PT18446744073709551615M\"",
+                    "start": 3530,
+                    "end": 3555
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with minutes = 2^64 - 1",
+                    "raw": "\"string with minutes = 2^64 - 1\"",
+                    "start": 3557,
+                    "end": 3589
+                  }
+                ],
+                "start": 3529,
+                "end": 3590
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "PT18446744073709551615S",
+                    "raw": "\"PT18446744073709551615S\"",
+                    "start": 3595,
+                    "end": 3620
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with seconds = 2^64 - 1",
+                    "raw": "\"string with seconds = 2^64 - 1\"",
+                    "start": 3622,
+                    "end": 3654
+                  }
+                ],
+                "start": 3594,
+                "end": 3655
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "-P18446744073709551615Y",
+                    "raw": "\"-P18446744073709551615Y\"",
+                    "start": 3660,
+                    "end": 3685
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with years = -(2^64 - 1)",
+                    "raw": "\"string with years = -(2^64 - 1)\"",
+                    "start": 3687,
+                    "end": 3720
+                  }
+                ],
+                "start": 3659,
+                "end": 3721
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "-P18446744073709551615M",
+                    "raw": "\"-P18446744073709551615M\"",
+                    "start": 3726,
+                    "end": 3751
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with months = -(2^64 - 1)",
+                    "raw": "\"string with months = -(2^64 - 1)\"",
+                    "start": 3753,
+                    "end": 3787
+                  }
+                ],
+                "start": 3725,
+                "end": 3788
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "-P18446744073709551615W",
+                    "raw": "\"-P18446744073709551615W\"",
+                    "start": 3793,
+                    "end": 3818
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with weeks = -(2^64 - 1)",
+                    "raw": "\"string with weeks = -(2^64 - 1)\"",
+                    "start": 3820,
+                    "end": 3853
+                  }
+                ],
+                "start": 3792,
+                "end": 3854
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "-P18446744073709551615D",
+                    "raw": "\"-P18446744073709551615D\"",
+                    "start": 3859,
+                    "end": 3884
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with days = -(2^64 - 1)",
+                    "raw": "\"string with days = -(2^64 - 1)\"",
+                    "start": 3886,
+                    "end": 3918
+                  }
+                ],
+                "start": 3858,
+                "end": 3919
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "-PT18446744073709551615H",
+                    "raw": "\"-PT18446744073709551615H\"",
+                    "start": 3924,
+                    "end": 3950
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with hours = -(2^64 - 1)",
+                    "raw": "\"string with hours = -(2^64 - 1)\"",
+                    "start": 3952,
+                    "end": 3985
+                  }
+                ],
+                "start": 3923,
+                "end": 3986
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "-PT18446744073709551615M",
+                    "raw": "\"-PT18446744073709551615M\"",
+                    "start": 3991,
+                    "end": 4017
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with minutes = -(2^64 - 1)",
+                    "raw": "\"string with minutes = -(2^64 - 1)\"",
+                    "start": 4019,
+                    "end": 4054
+                  }
+                ],
+                "start": 3990,
+                "end": 4055
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "-PT18446744073709551615S",
+                    "raw": "\"-PT18446744073709551615S\"",
+                    "start": 4060,
+                    "end": 4086
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "string with seconds = -(2^64 - 1)",
+                    "raw": "\"string with seconds = -(2^64 - 1)\"",
+                    "start": 4088,
+                    "end": 4123
+                  }
+                ],
+                "start": 4059,
+                "end": 4124
               }
             ],
             "start": 266,
-            "end": 3179
+            "end": 4127
           },
           "start": 258,
-          "end": 3179
+          "end": 4127
         }
       ],
       "start": 252,
-      "end": 3180
+      "end": 4128
     },
     {
       "type": "ForOfStatement",
@@ -1572,32 +1866,32 @@
                 {
                   "type": "Identifier",
                   "name": "arg",
-                  "start": 3194,
-                  "end": 3197
+                  "start": 4142,
+                  "end": 4145
                 },
                 {
                   "type": "Identifier",
                   "name": "descr",
-                  "start": 3199,
-                  "end": 3204
+                  "start": 4147,
+                  "end": 4152
                 }
               ],
-              "start": 3193,
-              "end": 3205
+              "start": 4141,
+              "end": 4153
             },
             "init": null,
-            "start": 3193,
-            "end": 3205
+            "start": 4141,
+            "end": 4153
           }
         ],
-        "start": 3187,
-        "end": 3205
+        "start": 4135,
+        "end": 4153
       },
       "right": {
         "type": "Identifier",
         "name": "cases",
-        "start": 3209,
-        "end": 3214
+        "start": 4157,
+        "end": 4162
       },
       "body": {
         "type": "BlockStatement",
@@ -1611,26 +1905,26 @@
                 "object": {
                   "type": "Identifier",
                   "name": "assert",
-                  "start": 3220,
-                  "end": 3226
+                  "start": 4168,
+                  "end": 4174
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "throws",
-                  "start": 3227,
-                  "end": 3233
+                  "start": 4175,
+                  "end": 4181
                 },
                 "optional": false,
                 "computed": false,
-                "start": 3220,
-                "end": 3233
+                "start": 4168,
+                "end": 4181
               },
               "arguments": [
                 {
                   "type": "Identifier",
                   "name": "RangeError",
-                  "start": 3234,
-                  "end": 3244
+                  "start": 4182,
+                  "end": 4192
                 },
                 {
                   "type": "ArrowFunctionExpression",
@@ -1646,47 +1940,47 @@
                         "object": {
                           "type": "Identifier",
                           "name": "Temporal",
-                          "start": 3252,
-                          "end": 3260
+                          "start": 4200,
+                          "end": 4208
                         },
                         "property": {
                           "type": "Identifier",
                           "name": "Duration",
-                          "start": 3261,
-                          "end": 3269
+                          "start": 4209,
+                          "end": 4217
                         },
                         "optional": false,
                         "computed": false,
-                        "start": 3252,
-                        "end": 3269
+                        "start": 4200,
+                        "end": 4217
                       },
                       "property": {
                         "type": "Identifier",
                         "name": "from",
-                        "start": 3270,
-                        "end": 3274
+                        "start": 4218,
+                        "end": 4222
                       },
                       "optional": false,
                       "computed": false,
-                      "start": 3252,
-                      "end": 3274
+                      "start": 4200,
+                      "end": 4222
                     },
                     "arguments": [
                       {
                         "type": "Identifier",
                         "name": "arg",
-                        "start": 3275,
-                        "end": 3278
+                        "start": 4223,
+                        "end": 4226
                       }
                     ],
                     "optional": false,
-                    "start": 3252,
-                    "end": 3279
+                    "start": 4200,
+                    "end": 4227
                   },
                   "id": null,
                   "generator": false,
-                  "start": 3246,
-                  "end": 3279
+                  "start": 4194,
+                  "end": 4227
                 },
                 {
                   "type": "TemplateLiteral",
@@ -1698,8 +1992,8 @@
                         "cooked": ""
                       },
                       "tail": false,
-                      "start": 3282,
-                      "end": 3282
+                      "start": 4230,
+                      "end": 4230
                     },
                     {
                       "type": "TemplateElement",
@@ -1708,39 +2002,39 @@
                         "cooked": " is out of range"
                       },
                       "tail": true,
-                      "start": 3290,
-                      "end": 3306
+                      "start": 4238,
+                      "end": 4254
                     }
                   ],
                   "expressions": [
                     {
                       "type": "Identifier",
                       "name": "descr",
-                      "start": 3284,
-                      "end": 3289
+                      "start": 4232,
+                      "end": 4237
                     }
                   ],
-                  "start": 3281,
-                  "end": 3307
+                  "start": 4229,
+                  "end": 4255
                 }
               ],
               "optional": false,
-              "start": 3220,
-              "end": 3308
+              "start": 4168,
+              "end": 4256
             },
-            "start": 3220,
-            "end": 3309
+            "start": 4168,
+            "end": 4257
           }
         ],
-        "start": 3216,
-        "end": 3311
+        "start": 4164,
+        "end": 4259
       },
-      "start": 3182,
-      "end": 3311
+      "start": 4130,
+      "end": 4259
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 3312
+  "end": 4260
 }

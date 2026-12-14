@@ -149,59 +149,48 @@
                         "end": 764
                       },
                       {
-                        "type": "MemberExpression",
-                        "object": {
-                          "type": "Identifier",
-                          "name": "result",
-                          "start": 766,
-                          "end": 772
-                        },
-                        "property": {
-                          "type": "Identifier",
-                          "name": "epochNanoseconds",
-                          "start": 773,
-                          "end": 789
-                        },
-                        "optional": false,
-                        "computed": false,
+                        "type": "Literal",
+                        "value": null,
+                        "raw": "1_000_000_000_987_654_321n",
+                        "bigint": "1000000000987654321",
                         "start": 766,
-                        "end": 789
+                        "end": 792
                       },
                       {
                         "type": "Literal",
                         "value": "epochNanoseconds result",
                         "raw": "\"epochNanoseconds result\"",
-                        "start": 791,
-                        "end": 816
+                        "start": 794,
+                        "end": 819
                       }
                     ],
                     "optional": false,
                     "start": 724,
-                    "end": 817
+                    "end": 820
                   },
                   "start": 724,
-                  "end": 818
+                  "end": 821
                 }
               ],
               "start": 670,
-              "end": 820
+              "end": 823
             },
             "id": null,
             "generator": false,
             "start": 656,
-            "end": 820
+            "end": 823
           }
         ],
         "optional": false,
         "start": 609,
-        "end": 821
+        "end": 824
       },
       "start": 609,
-      "end": 822
+      "end": 825
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 823
+  "end": 826
 }

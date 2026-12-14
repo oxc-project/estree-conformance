@@ -1,0 +1,173 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "date",
+            "start": 302,
+            "end": 306
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 313,
+                "end": 321
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "ZonedDateTime",
+                "start": 322,
+                "end": 335
+              },
+              "optional": false,
+              "computed": false,
+              "start": 313,
+              "end": 335
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": null,
+                "raw": "3661_987_654_321n",
+                "bigint": "3661987654321",
+                "start": 336,
+                "end": 353
+              },
+              {
+                "type": "Literal",
+                "value": "UTC",
+                "raw": "\"UTC\"",
+                "start": 355,
+                "end": 360
+              },
+              {
+                "type": "Literal",
+                "value": "gregory",
+                "raw": "\"gregory\"",
+                "start": 362,
+                "end": 371
+              }
+            ],
+            "start": 309,
+            "end": 372
+          },
+          "start": 302,
+          "end": 372
+        }
+      ],
+      "start": 296,
+      "end": 373
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "result",
+            "start": 380,
+            "end": 386
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "date",
+                "start": 389,
+                "end": 393
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "toJSON",
+                "start": 394,
+                "end": 400
+              },
+              "optional": false,
+              "computed": false,
+              "start": 389,
+              "end": 400
+            },
+            "arguments": [],
+            "optional": false,
+            "start": 389,
+            "end": 402
+          },
+          "start": 380,
+          "end": 402
+        }
+      ],
+      "start": 374,
+      "end": 403
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 404,
+            "end": 410
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 411,
+            "end": 420
+          },
+          "optional": false,
+          "computed": false,
+          "start": 404,
+          "end": 420
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "result",
+            "start": 421,
+            "end": 427
+          },
+          {
+            "type": "Literal",
+            "value": "1970-01-01T01:01:01.987654321+00:00[UTC][u-ca=gregory]",
+            "raw": "\"1970-01-01T01:01:01.987654321+00:00[UTC][u-ca=gregory]\"",
+            "start": 429,
+            "end": 485
+          },
+          {
+            "type": "Literal",
+            "value": "built-in Gregorian",
+            "raw": "\"built-in Gregorian\"",
+            "start": 487,
+            "end": 507
+          }
+        ],
+        "optional": false,
+        "start": 404,
+        "end": 508
+      },
+      "start": 404,
+      "end": 509
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 510
+}

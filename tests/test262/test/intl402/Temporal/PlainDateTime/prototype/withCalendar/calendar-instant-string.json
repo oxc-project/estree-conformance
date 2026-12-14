@@ -1,0 +1,526 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "instance",
+            "start": 288,
+            "end": 296
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "Temporal",
+                  "start": 299,
+                  "end": 307
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "PlainDateTime",
+                  "start": 308,
+                  "end": 321
+                },
+                "optional": false,
+                "computed": false,
+                "start": 299,
+                "end": 321
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "from",
+                "start": 322,
+                "end": 326
+              },
+              "optional": false,
+              "computed": false,
+              "start": 299,
+              "end": 326
+            },
+            "arguments": [
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "year",
+                      "start": 329,
+                      "end": 333
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 1976,
+                      "raw": "1976",
+                      "start": 335,
+                      "end": 339
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 329,
+                    "end": 339
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "month",
+                      "start": 341,
+                      "end": 346
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 11,
+                      "raw": "11",
+                      "start": 348,
+                      "end": 350
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 341,
+                    "end": 350
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "day",
+                      "start": 352,
+                      "end": 355
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 18,
+                      "raw": "18",
+                      "start": 357,
+                      "end": 359
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 352,
+                    "end": 359
+                  }
+                ],
+                "start": 327,
+                "end": 361
+              }
+            ],
+            "optional": false,
+            "start": 299,
+            "end": 362
+          },
+          "start": 288,
+          "end": 362
+        }
+      ],
+      "start": 282,
+      "end": 363
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "calendars",
+            "start": 371,
+            "end": 380
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": "buddhist",
+                "raw": "\"buddhist\"",
+                "start": 387,
+                "end": 397
+              },
+              {
+                "type": "Literal",
+                "value": "chinese",
+                "raw": "\"chinese\"",
+                "start": 401,
+                "end": 410
+              },
+              {
+                "type": "Literal",
+                "value": "coptic",
+                "raw": "\"coptic\"",
+                "start": 414,
+                "end": 422
+              },
+              {
+                "type": "Literal",
+                "value": "dangi",
+                "raw": "\"dangi\"",
+                "start": 426,
+                "end": 433
+              },
+              {
+                "type": "Literal",
+                "value": "ethioaa",
+                "raw": "\"ethioaa\"",
+                "start": 437,
+                "end": 446
+              },
+              {
+                "type": "Literal",
+                "value": "ethiopic",
+                "raw": "\"ethiopic\"",
+                "start": 450,
+                "end": 460
+              },
+              {
+                "type": "Literal",
+                "value": "gregory",
+                "raw": "\"gregory\"",
+                "start": 464,
+                "end": 473
+              },
+              {
+                "type": "Literal",
+                "value": "hebrew",
+                "raw": "\"hebrew\"",
+                "start": 477,
+                "end": 485
+              },
+              {
+                "type": "Literal",
+                "value": "indian",
+                "raw": "\"indian\"",
+                "start": 489,
+                "end": 497
+              },
+              {
+                "type": "Literal",
+                "value": "islamic-civil",
+                "raw": "\"islamic-civil\"",
+                "start": 501,
+                "end": 516
+              },
+              {
+                "type": "Literal",
+                "value": "islamic-tbla",
+                "raw": "\"islamic-tbla\"",
+                "start": 520,
+                "end": 534
+              },
+              {
+                "type": "Literal",
+                "value": "islamic-umalqura",
+                "raw": "\"islamic-umalqura\"",
+                "start": 538,
+                "end": 556
+              },
+              {
+                "type": "Literal",
+                "value": "japanese",
+                "raw": "\"japanese\"",
+                "start": 560,
+                "end": 570
+              },
+              {
+                "type": "Literal",
+                "value": "persian",
+                "raw": "\"persian\"",
+                "start": 574,
+                "end": 583
+              },
+              {
+                "type": "Literal",
+                "value": "roc",
+                "raw": "\"roc\"",
+                "start": 587,
+                "end": 592
+              }
+            ],
+            "start": 383,
+            "end": 595
+          },
+          "start": 371,
+          "end": 595
+        }
+      ],
+      "start": 365,
+      "end": 596
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "calendars",
+            "start": 598,
+            "end": 607
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "forEach",
+            "start": 608,
+            "end": 615
+          },
+          "optional": false,
+          "computed": false,
+          "start": 598,
+          "end": 615
+        },
+        "arguments": [
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": false,
+            "async": false,
+            "params": [
+              {
+                "type": "Identifier",
+                "name": "cal",
+                "start": 617,
+                "end": 620
+              }
+            ],
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "VariableDeclaration",
+                  "kind": "const",
+                  "declarations": [
+                    {
+                      "type": "VariableDeclarator",
+                      "id": {
+                        "type": "Identifier",
+                        "name": "str",
+                        "start": 635,
+                        "end": 638
+                      },
+                      "init": {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "2000-10-11T11:30Z[u-ca=",
+                              "cooked": "2000-10-11T11:30Z[u-ca="
+                            },
+                            "tail": false,
+                            "start": 642,
+                            "end": 665
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "]",
+                              "cooked": "]"
+                            },
+                            "tail": true,
+                            "start": 671,
+                            "end": 672
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "cal",
+                            "start": 667,
+                            "end": 670
+                          }
+                        ],
+                        "start": 641,
+                        "end": 673
+                      },
+                      "start": 635,
+                      "end": 673
+                    }
+                  ],
+                  "start": 629,
+                  "end": 674
+                },
+                {
+                  "type": "VariableDeclaration",
+                  "kind": "const",
+                  "declarations": [
+                    {
+                      "type": "VariableDeclarator",
+                      "id": {
+                        "type": "Identifier",
+                        "name": "result",
+                        "start": 683,
+                        "end": 689
+                      },
+                      "init": {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "instance",
+                            "start": 692,
+                            "end": 700
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "withCalendar",
+                            "start": 701,
+                            "end": 713
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 692,
+                          "end": 713
+                        },
+                        "arguments": [
+                          {
+                            "type": "Identifier",
+                            "name": "str",
+                            "start": 714,
+                            "end": 717
+                          }
+                        ],
+                        "optional": false,
+                        "start": 692,
+                        "end": 718
+                      },
+                      "start": 683,
+                      "end": 718
+                    }
+                  ],
+                  "start": 677,
+                  "end": 719
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 722,
+                        "end": 728
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 729,
+                        "end": 738
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 722,
+                      "end": 738
+                    },
+                    "arguments": [
+                      {
+                        "type": "MemberExpression",
+                        "object": {
+                          "type": "Identifier",
+                          "name": "result",
+                          "start": 739,
+                          "end": 745
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "calendarId",
+                          "start": 746,
+                          "end": 756
+                        },
+                        "optional": false,
+                        "computed": false,
+                        "start": 739,
+                        "end": 756
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "cal",
+                        "start": 758,
+                        "end": 761
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "Calendar created from string \"",
+                              "cooked": "Calendar created from string \""
+                            },
+                            "tail": false,
+                            "start": 764,
+                            "end": 794
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "\"",
+                              "cooked": "\""
+                            },
+                            "tail": true,
+                            "start": 800,
+                            "end": 801
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "str",
+                            "start": 796,
+                            "end": 799
+                          }
+                        ],
+                        "start": 763,
+                        "end": 802
+                      }
+                    ],
+                    "optional": false,
+                    "start": 722,
+                    "end": 803
+                  },
+                  "start": 722,
+                  "end": 804
+                }
+              ],
+              "start": 625,
+              "end": 806
+            },
+            "id": null,
+            "generator": false,
+            "start": 616,
+            "end": 806
+          }
+        ],
+        "optional": false,
+        "start": 598,
+        "end": 807
+      },
+      "start": 598,
+      "end": 808
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 809
+}

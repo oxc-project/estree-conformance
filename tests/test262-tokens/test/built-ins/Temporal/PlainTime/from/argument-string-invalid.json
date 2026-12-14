@@ -288,207 +288,243 @@
     "end": 907
   },
   {
+    "type": "String",
+    "value": "\"2025-01-01T00:00:00[?]\"",
+    "start": 978,
+    "end": 1002
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1002,
+    "end": 1003
+  },
+  {
+    "type": "String",
+    "value": "\"2025-01-01T00:00:00[Bad/IANA/00]\"",
+    "start": 1006,
+    "end": 1040
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1040,
+    "end": 1041
+  },
+  {
+    "type": "String",
+    "value": "\"T00:00:00[Bad/IANA/00]\"",
+    "start": 1044,
+    "end": 1068
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1068,
+    "end": 1069
+  },
+  {
     "type": "Punctuator",
     "value": "]",
-    "start": 908,
-    "end": 909
+    "start": 1070,
+    "end": 1071
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 909,
-    "end": 910
+    "start": 1071,
+    "end": 1072
   },
   {
     "type": "Keyword",
     "value": "for",
-    "start": 911,
-    "end": 914
+    "start": 1073,
+    "end": 1076
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 915,
-    "end": 916
+    "start": 1077,
+    "end": 1078
   },
   {
     "type": "Keyword",
     "value": "const",
-    "start": 916,
-    "end": 921
+    "start": 1078,
+    "end": 1083
   },
   {
     "type": "Identifier",
     "value": "arg",
-    "start": 922,
-    "end": 925
+    "start": 1084,
+    "end": 1087
   },
   {
     "type": "Identifier",
     "value": "of",
-    "start": 926,
-    "end": 928
+    "start": 1088,
+    "end": 1090
   },
   {
     "type": "Identifier",
     "value": "invalidStrings",
-    "start": 929,
-    "end": 943
+    "start": 1091,
+    "end": 1105
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 943,
-    "end": 944
+    "start": 1105,
+    "end": 1106
   },
   {
     "type": "Punctuator",
     "value": "{",
-    "start": 945,
-    "end": 946
+    "start": 1107,
+    "end": 1108
   },
   {
     "type": "Identifier",
     "value": "assert",
-    "start": 949,
-    "end": 955
+    "start": 1111,
+    "end": 1117
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 955,
-    "end": 956
+    "start": 1117,
+    "end": 1118
   },
   {
     "type": "Identifier",
     "value": "throws",
-    "start": 956,
-    "end": 962
+    "start": 1118,
+    "end": 1124
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 962,
-    "end": 963
+    "start": 1124,
+    "end": 1125
   },
   {
     "type": "Identifier",
     "value": "RangeError",
-    "start": 968,
-    "end": 978
+    "start": 1130,
+    "end": 1140
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 978,
-    "end": 979
+    "start": 1140,
+    "end": 1141
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 984,
-    "end": 985
+    "start": 1146,
+    "end": 1147
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 985,
-    "end": 986
+    "start": 1147,
+    "end": 1148
   },
   {
     "type": "Punctuator",
     "value": "=>",
-    "start": 987,
-    "end": 989
+    "start": 1149,
+    "end": 1151
   },
   {
     "type": "Identifier",
     "value": "Temporal",
-    "start": 990,
-    "end": 998
+    "start": 1152,
+    "end": 1160
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 998,
-    "end": 999
+    "start": 1160,
+    "end": 1161
   },
   {
     "type": "Identifier",
     "value": "PlainTime",
-    "start": 999,
-    "end": 1008
+    "start": 1161,
+    "end": 1170
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1008,
-    "end": 1009
+    "start": 1170,
+    "end": 1171
   },
   {
     "type": "Identifier",
     "value": "from",
-    "start": 1009,
-    "end": 1013
+    "start": 1171,
+    "end": 1175
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1013,
-    "end": 1014
+    "start": 1175,
+    "end": 1176
   },
   {
     "type": "Identifier",
     "value": "arg",
-    "start": 1014,
-    "end": 1017
+    "start": 1176,
+    "end": 1179
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1017,
-    "end": 1018
+    "start": 1179,
+    "end": 1180
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1018,
-    "end": 1019
+    "start": 1180,
+    "end": 1181
   },
   {
     "type": "Template",
     "value": "`\"${",
-    "start": 1024,
-    "end": 1028
+    "start": 1186,
+    "end": 1190
   },
   {
     "type": "Identifier",
     "value": "arg",
-    "start": 1028,
-    "end": 1031
+    "start": 1190,
+    "end": 1193
   },
   {
     "type": "Template",
     "value": "}\" should not be a valid ISO string for a PlainTime`",
-    "start": 1031,
-    "end": 1083
+    "start": 1193,
+    "end": 1245
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1086,
-    "end": 1087
+    "start": 1248,
+    "end": 1249
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 1087,
-    "end": 1088
+    "start": 1249,
+    "end": 1250
   },
   {
     "type": "Punctuator",
     "value": "}",
-    "start": 1089,
-    "end": 1090
+    "start": 1251,
+    "end": 1252
   }
 ]

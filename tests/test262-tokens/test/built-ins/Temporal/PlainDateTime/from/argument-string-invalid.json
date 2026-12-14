@@ -516,225 +516,273 @@
     "end": 1513
   },
   {
+    "type": "String",
+    "value": "\"2025-01-01[?]\"",
+    "start": 1584,
+    "end": 1599
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1599,
+    "end": 1600
+  },
+  {
+    "type": "String",
+    "value": "\"2025-01-01[Bad/IANA/00]\"",
+    "start": 1603,
+    "end": 1628
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1628,
+    "end": 1629
+  },
+  {
+    "type": "String",
+    "value": "\"2025-01-01T00:00:00[?]\"",
+    "start": 1632,
+    "end": 1656
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1656,
+    "end": 1657
+  },
+  {
+    "type": "String",
+    "value": "\"2025-01-01T00:00:00[Bad/IANA/00]\"",
+    "start": 1660,
+    "end": 1694
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1694,
+    "end": 1695
+  },
+  {
     "type": "Punctuator",
     "value": "]",
-    "start": 1514,
-    "end": 1515
+    "start": 1696,
+    "end": 1697
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 1515,
-    "end": 1516
+    "start": 1697,
+    "end": 1698
   },
   {
     "type": "Identifier",
     "value": "invalidStrings",
-    "start": 1518,
-    "end": 1532
+    "start": 1700,
+    "end": 1714
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1532,
-    "end": 1533
+    "start": 1714,
+    "end": 1715
   },
   {
     "type": "Identifier",
     "value": "forEach",
-    "start": 1533,
-    "end": 1540
+    "start": 1715,
+    "end": 1722
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1540,
-    "end": 1541
+    "start": 1722,
+    "end": 1723
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1541,
-    "end": 1542
+    "start": 1723,
+    "end": 1724
   },
   {
     "type": "Identifier",
     "value": "s",
-    "start": 1542,
-    "end": 1543
+    "start": 1724,
+    "end": 1725
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1543,
-    "end": 1544
+    "start": 1725,
+    "end": 1726
   },
   {
     "type": "Punctuator",
     "value": "=>",
-    "start": 1545,
-    "end": 1547
+    "start": 1727,
+    "end": 1729
   },
   {
     "type": "Punctuator",
     "value": "{",
-    "start": 1548,
-    "end": 1549
+    "start": 1730,
+    "end": 1731
   },
   {
     "type": "Identifier",
     "value": "assert",
-    "start": 1552,
-    "end": 1558
+    "start": 1734,
+    "end": 1740
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1558,
-    "end": 1559
+    "start": 1740,
+    "end": 1741
   },
   {
     "type": "Identifier",
     "value": "throws",
-    "start": 1559,
-    "end": 1565
+    "start": 1741,
+    "end": 1747
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1565,
-    "end": 1566
+    "start": 1747,
+    "end": 1748
   },
   {
     "type": "Identifier",
     "value": "RangeError",
-    "start": 1571,
-    "end": 1581
+    "start": 1753,
+    "end": 1763
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1581,
-    "end": 1582
+    "start": 1763,
+    "end": 1764
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1587,
-    "end": 1588
+    "start": 1769,
+    "end": 1770
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1588,
-    "end": 1589
+    "start": 1770,
+    "end": 1771
   },
   {
     "type": "Punctuator",
     "value": "=>",
-    "start": 1590,
-    "end": 1592
+    "start": 1772,
+    "end": 1774
   },
   {
     "type": "Identifier",
     "value": "Temporal",
-    "start": 1593,
-    "end": 1601
+    "start": 1775,
+    "end": 1783
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1601,
-    "end": 1602
+    "start": 1783,
+    "end": 1784
   },
   {
     "type": "Identifier",
     "value": "PlainDateTime",
-    "start": 1602,
-    "end": 1615
+    "start": 1784,
+    "end": 1797
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 1615,
-    "end": 1616
+    "start": 1797,
+    "end": 1798
   },
   {
     "type": "Identifier",
     "value": "from",
-    "start": 1616,
-    "end": 1620
+    "start": 1798,
+    "end": 1802
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 1620,
-    "end": 1621
+    "start": 1802,
+    "end": 1803
   },
   {
     "type": "Identifier",
     "value": "s",
-    "start": 1621,
-    "end": 1622
+    "start": 1803,
+    "end": 1804
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1622,
-    "end": 1623
+    "start": 1804,
+    "end": 1805
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 1623,
-    "end": 1624
+    "start": 1805,
+    "end": 1806
   },
   {
     "type": "Template",
     "value": "`invalid date-time string (${",
-    "start": 1629,
-    "end": 1658
+    "start": 1811,
+    "end": 1840
   },
   {
     "type": "Identifier",
     "value": "s",
-    "start": 1658,
-    "end": 1659
+    "start": 1840,
+    "end": 1841
   },
   {
     "type": "Template",
     "value": "})`",
-    "start": 1659,
-    "end": 1662
+    "start": 1841,
+    "end": 1844
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1665,
-    "end": 1666
+    "start": 1847,
+    "end": 1848
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 1666,
-    "end": 1667
+    "start": 1848,
+    "end": 1849
   },
   {
     "type": "Punctuator",
     "value": "}",
-    "start": 1668,
-    "end": 1669
+    "start": 1850,
+    "end": 1851
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 1669,
-    "end": 1670
+    "start": 1851,
+    "end": 1852
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 1670,
-    "end": 1671
+    "start": 1852,
+    "end": 1853
   }
 ]

@@ -1,0 +1,1040 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "tests",
+            "start": 362,
+            "end": 367
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "NewExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "Temporal",
+                        "start": 379,
+                        "end": 387
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "Duration",
+                        "start": 388,
+                        "end": 396
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 379,
+                      "end": 396
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 397,
+                        "end": 398
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 400,
+                        "end": 401
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 403,
+                        "end": 404
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 406,
+                        "end": 407
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "start": 409,
+                        "end": 410
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 120,
+                        "raw": "120",
+                        "start": 412,
+                        "end": 415
+                      }
+                    ],
+                    "start": 375,
+                    "end": 416
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "PT1H120M",
+                    "raw": "\"PT1H120M\"",
+                    "start": 418,
+                    "end": 428
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "PT1H120M0.000000000S",
+                    "raw": "\"PT1H120M0.000000000S\"",
+                    "start": 430,
+                    "end": 452
+                  }
+                ],
+                "start": 374,
+                "end": 453
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "NewExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "Temporal",
+                        "start": 462,
+                        "end": 470
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "Duration",
+                        "start": 471,
+                        "end": 479
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 462,
+                      "end": 479
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 480,
+                        "end": 481
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 483,
+                        "end": 484
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 486,
+                        "end": 487
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 489,
+                        "end": 490
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 492,
+                        "end": 493
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "start": 495,
+                        "end": 496
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 90,
+                        "raw": "90",
+                        "start": 498,
+                        "end": 500
+                      }
+                    ],
+                    "start": 458,
+                    "end": 501
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "PT1M90S",
+                    "raw": "\"PT1M90S\"",
+                    "start": 503,
+                    "end": 512
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "PT1M90.000000000S",
+                    "raw": "\"PT1M90.000000000S\"",
+                    "start": 514,
+                    "end": 533
+                  }
+                ],
+                "start": 457,
+                "end": 534
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "NewExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "Temporal",
+                        "start": 543,
+                        "end": 551
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "Duration",
+                        "start": 552,
+                        "end": 560
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 543,
+                      "end": 560
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 561,
+                        "end": 562
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 564,
+                        "end": 565
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 567,
+                        "end": 568
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 570,
+                        "end": 571
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 573,
+                        "end": 574
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "start": 576,
+                        "end": 577
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 59,
+                        "raw": "59",
+                        "start": 579,
+                        "end": 581
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 1000,
+                        "raw": "1000",
+                        "start": 583,
+                        "end": 587
+                      }
+                    ],
+                    "start": 539,
+                    "end": 588
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "PT1M60S",
+                    "raw": "\"PT1M60S\"",
+                    "start": 590,
+                    "end": 599
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "PT1M60.000000000S",
+                    "raw": "\"PT1M60.000000000S\"",
+                    "start": 601,
+                    "end": 620
+                  }
+                ],
+                "start": 538,
+                "end": 621
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "NewExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "Temporal",
+                        "start": 630,
+                        "end": 638
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "Duration",
+                        "start": 639,
+                        "end": 647
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 630,
+                      "end": 647
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 648,
+                        "end": 649
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 651,
+                        "end": 652
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 654,
+                        "end": 655
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "start": 657,
+                        "end": 658
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 24,
+                        "raw": "24",
+                        "start": 660,
+                        "end": 662
+                      }
+                    ],
+                    "start": 626,
+                    "end": 663
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "P1DT24H",
+                    "raw": "\"P1DT24H\"",
+                    "start": 665,
+                    "end": 674
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "P1DT24H0.000000000S",
+                    "raw": "\"P1DT24H0.000000000S\"",
+                    "start": 676,
+                    "end": 697
+                  }
+                ],
+                "start": 625,
+                "end": 698
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "NewExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "Temporal",
+                        "start": 707,
+                        "end": 715
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "Duration",
+                        "start": 716,
+                        "end": 724
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 707,
+                      "end": 724
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 725,
+                        "end": 726
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 728,
+                        "end": 729
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 731,
+                        "end": 732
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "start": 734,
+                        "end": 735
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 23,
+                        "raw": "23",
+                        "start": 737,
+                        "end": 739
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 59,
+                        "raw": "59",
+                        "start": 741,
+                        "end": 743
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 59,
+                        "raw": "59",
+                        "start": 745,
+                        "end": 747
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 999,
+                        "raw": "999",
+                        "start": 749,
+                        "end": 752
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 999,
+                        "raw": "999",
+                        "start": 754,
+                        "end": 757
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 1000,
+                        "raw": "1000",
+                        "start": 759,
+                        "end": 763
+                      }
+                    ],
+                    "start": 703,
+                    "end": 764
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "P1DT23H59M60S",
+                    "raw": "\"P1DT23H59M60S\"",
+                    "start": 766,
+                    "end": 781
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "P1DT23H59M60.000000000S",
+                    "raw": "\"P1DT23H59M60.000000000S\"",
+                    "start": 783,
+                    "end": 808
+                  }
+                ],
+                "start": 702,
+                "end": 809
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "NewExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "Temporal",
+                        "start": 818,
+                        "end": 826
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "Duration",
+                        "start": 827,
+                        "end": 835
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 818,
+                      "end": 835
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 836,
+                        "end": 837
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 839,
+                        "end": 840
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 842,
+                        "end": 843
+                      },
+                      {
+                        "type": "Literal",
+                        "value": 0,
+                        "raw": "0",
+                        "start": 845,
+                        "end": 846
+                      },
+                      {
+                        "type": "UnaryExpression",
+                        "operator": "-",
+                        "argument": {
+                          "type": "Literal",
+                          "value": 1,
+                          "raw": "1",
+                          "start": 849,
+                          "end": 850
+                        },
+                        "prefix": true,
+                        "start": 848,
+                        "end": 850
+                      },
+                      {
+                        "type": "UnaryExpression",
+                        "operator": "-",
+                        "argument": {
+                          "type": "Literal",
+                          "value": 120,
+                          "raw": "120",
+                          "start": 853,
+                          "end": 856
+                        },
+                        "prefix": true,
+                        "start": 852,
+                        "end": 856
+                      }
+                    ],
+                    "start": 814,
+                    "end": 857
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "-PT1H120M",
+                    "raw": "\"-PT1H120M\"",
+                    "start": 859,
+                    "end": 870
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "-PT1H120M0.000000000S",
+                    "raw": "\"-PT1H120M0.000000000S\"",
+                    "start": 872,
+                    "end": 895
+                  }
+                ],
+                "start": 813,
+                "end": 896
+              }
+            ],
+            "start": 370,
+            "end": 899
+          },
+          "start": 362,
+          "end": 899
+        }
+      ],
+      "start": 356,
+      "end": 900
+    },
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "ArrayPattern",
+              "elements": [
+                {
+                  "type": "Identifier",
+                  "name": "duration",
+                  "start": 914,
+                  "end": 922
+                },
+                {
+                  "type": "Identifier",
+                  "name": "unbalancedAuto",
+                  "start": 924,
+                  "end": 938
+                },
+                {
+                  "type": "Identifier",
+                  "name": "unbalancedFull",
+                  "start": 940,
+                  "end": 954
+                }
+              ],
+              "start": 913,
+              "end": 955
+            },
+            "init": null,
+            "start": 913,
+            "end": 955
+          }
+        ],
+        "start": 907,
+        "end": 955
+      },
+      "right": {
+        "type": "Identifier",
+        "name": "tests",
+        "start": 959,
+        "end": 964
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 970,
+                  "end": 976
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 977,
+                  "end": 986
+                },
+                "optional": false,
+                "computed": false,
+                "start": 970,
+                "end": 986
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "duration",
+                      "start": 992,
+                      "end": 1000
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "toString",
+                      "start": 1001,
+                      "end": 1009
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 992,
+                    "end": 1009
+                  },
+                  "arguments": [],
+                  "optional": false,
+                  "start": 992,
+                  "end": 1011
+                },
+                {
+                  "type": "Identifier",
+                  "name": "unbalancedAuto",
+                  "start": 1017,
+                  "end": 1031
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "",
+                        "cooked": ""
+                      },
+                      "tail": false,
+                      "start": 1038,
+                      "end": 1038
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": " should not be balanced with no arguments",
+                        "cooked": " should not be balanced with no arguments"
+                      },
+                      "tail": true,
+                      "start": 1055,
+                      "end": 1096
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "unbalancedAuto",
+                      "start": 1040,
+                      "end": 1054
+                    }
+                  ],
+                  "start": 1037,
+                  "end": 1097
+                }
+              ],
+              "optional": false,
+              "start": 970,
+              "end": 1102
+            },
+            "start": 970,
+            "end": 1103
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 1107,
+                  "end": 1113
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 1114,
+                  "end": 1123
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1107,
+                "end": 1123
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "duration",
+                      "start": 1129,
+                      "end": 1137
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "toString",
+                      "start": 1138,
+                      "end": 1146
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 1129,
+                    "end": 1146
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "fractionalSecondDigits",
+                            "start": 1149,
+                            "end": 1171
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": 9,
+                            "raw": "9",
+                            "start": 1173,
+                            "end": 1174
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1149,
+                          "end": 1174
+                        }
+                      ],
+                      "start": 1147,
+                      "end": 1176
+                    }
+                  ],
+                  "optional": false,
+                  "start": 1129,
+                  "end": 1177
+                },
+                {
+                  "type": "Identifier",
+                  "name": "unbalancedFull",
+                  "start": 1183,
+                  "end": 1197
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "",
+                        "cooked": ""
+                      },
+                      "tail": false,
+                      "start": 1204,
+                      "end": 1204
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": " should not be balanced with fractionalSecondDigits: 9",
+                        "cooked": " should not be balanced with fractionalSecondDigits: 9"
+                      },
+                      "tail": true,
+                      "start": 1221,
+                      "end": 1275
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "unbalancedAuto",
+                      "start": 1206,
+                      "end": 1220
+                    }
+                  ],
+                  "start": 1203,
+                  "end": 1276
+                }
+              ],
+              "optional": false,
+              "start": 1107,
+              "end": 1281
+            },
+            "start": 1107,
+            "end": 1282
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 1286,
+                  "end": 1292
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 1293,
+                  "end": 1302
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1286,
+                "end": 1302
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "duration",
+                      "start": 1308,
+                      "end": 1316
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "toString",
+                      "start": 1317,
+                      "end": 1325
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 1308,
+                    "end": 1325
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "smallestUnit",
+                            "start": 1328,
+                            "end": 1340
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "nanoseconds",
+                            "raw": "\"nanoseconds\"",
+                            "start": 1342,
+                            "end": 1355
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1328,
+                          "end": 1355
+                        }
+                      ],
+                      "start": 1326,
+                      "end": 1357
+                    }
+                  ],
+                  "optional": false,
+                  "start": 1308,
+                  "end": 1358
+                },
+                {
+                  "type": "Identifier",
+                  "name": "unbalancedFull",
+                  "start": 1364,
+                  "end": 1378
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "",
+                        "cooked": ""
+                      },
+                      "tail": false,
+                      "start": 1385,
+                      "end": 1385
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": " should not be balanced with smallestUnit: nanoseconds",
+                        "cooked": " should not be balanced with smallestUnit: nanoseconds"
+                      },
+                      "tail": true,
+                      "start": 1402,
+                      "end": 1456
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "unbalancedAuto",
+                      "start": 1387,
+                      "end": 1401
+                    }
+                  ],
+                  "start": 1384,
+                  "end": 1457
+                }
+              ],
+              "optional": false,
+              "start": 1286,
+              "end": 1462
+            },
+            "start": 1286,
+            "end": 1463
+          }
+        ],
+        "start": 966,
+        "end": 1465
+      },
+      "start": 902,
+      "end": 1465
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1466
+}

@@ -375,26 +375,26 @@
           "object": {
             "type": "Identifier",
             "name": "assert",
-            "start": 1109,
-            "end": 1115
+            "start": 1121,
+            "end": 1127
           },
           "property": {
             "type": "Identifier",
             "name": "throws",
-            "start": 1116,
-            "end": 1122
+            "start": 1128,
+            "end": 1134
           },
           "optional": false,
           "computed": false,
-          "start": 1109,
-          "end": 1122
+          "start": 1121,
+          "end": 1134
         },
         "arguments": [
           {
             "type": "Identifier",
             "name": "TypeError",
-            "start": 1126,
-            "end": 1135
+            "start": 1138,
+            "end": 1147
           },
           {
             "type": "ArrowFunctionExpression",
@@ -410,30 +410,30 @@
                   "object": {
                     "type": "Identifier",
                     "name": "Temporal",
-                    "start": 1145,
-                    "end": 1153
+                    "start": 1157,
+                    "end": 1165
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "ZonedDateTime",
-                    "start": 1154,
-                    "end": 1167
+                    "start": 1166,
+                    "end": 1179
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1145,
-                  "end": 1167
+                  "start": 1157,
+                  "end": 1179
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "from",
-                  "start": 1168,
-                  "end": 1172
+                  "start": 1180,
+                  "end": 1184
                 },
                 "optional": false,
                 "computed": false,
-                "start": 1145,
-                "end": 1172
+                "start": 1157,
+                "end": 1184
               },
               "arguments": [
                 {
@@ -445,43 +445,43 @@
                       "key": {
                         "type": "Identifier",
                         "name": "year",
-                        "start": 1175,
-                        "end": 1179
-                      },
-                      "value": {
-                        "type": "Literal",
-                        "value": 2021,
-                        "raw": "2021",
-                        "start": 1181,
-                        "end": 1185
-                      },
-                      "method": false,
-                      "shorthand": false,
-                      "computed": false,
-                      "start": 1175,
-                      "end": 1185
-                    },
-                    {
-                      "type": "Property",
-                      "kind": "init",
-                      "key": {
-                        "type": "Identifier",
-                        "name": "monthCode",
                         "start": 1187,
-                        "end": 1196
+                        "end": 1191
                       },
                       "value": {
                         "type": "Literal",
-                        "value": "M99L",
-                        "raw": "\"M99L\"",
-                        "start": 1198,
-                        "end": 1204
+                        "value": 1000000000,
+                        "raw": "1000000000",
+                        "start": 1193,
+                        "end": 1203
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
                       "start": 1187,
-                      "end": 1204
+                      "end": 1203
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "day",
+                        "start": 1205,
+                        "end": 1208
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "start": 1210,
+                        "end": 1211
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 1205,
+                      "end": 1211
                     },
                     {
                       "type": "Property",
@@ -489,50 +489,50 @@
                       "key": {
                         "type": "Identifier",
                         "name": "timeZone",
-                        "start": 1206,
-                        "end": 1214
+                        "start": 1213,
+                        "end": 1221
                       },
                       "value": {
                         "type": "Literal",
                         "value": "UTC",
                         "raw": "\"UTC\"",
-                        "start": 1216,
-                        "end": 1221
+                        "start": 1223,
+                        "end": 1228
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 1206,
-                      "end": 1221
+                      "start": 1213,
+                      "end": 1228
                     }
                   ],
-                  "start": 1173,
-                  "end": 1223
+                  "start": 1185,
+                  "end": 1230
                 }
               ],
               "optional": false,
-              "start": 1145,
-              "end": 1224
+              "start": 1157,
+              "end": 1231
             },
             "id": null,
             "generator": false,
-            "start": 1139,
-            "end": 1224
+            "start": 1151,
+            "end": 1231
           },
           {
             "type": "Literal",
-            "value": "Missing day throws TypeError before invalid monthCode throws RangeError",
-            "raw": "\"Missing day throws TypeError before invalid monthCode throws RangeError\"",
-            "start": 1228,
-            "end": 1301
+            "value": "Missing month throws TypeError before out-of-range year throws RangeError",
+            "raw": "\"Missing month throws TypeError before out-of-range year throws RangeError\"",
+            "start": 1235,
+            "end": 1310
           }
         ],
         "optional": false,
-        "start": 1109,
-        "end": 1303
+        "start": 1121,
+        "end": 1312
       },
-      "start": 1109,
-      "end": 1304
+      "start": 1121,
+      "end": 1313
     },
     {
       "type": "ExpressionStatement",
@@ -543,26 +543,26 @@
           "object": {
             "type": "Identifier",
             "name": "assert",
-            "start": 1380,
-            "end": 1386
+            "start": 1401,
+            "end": 1407
           },
           "property": {
             "type": "Identifier",
             "name": "throws",
-            "start": 1387,
-            "end": 1393
+            "start": 1408,
+            "end": 1414
           },
           "optional": false,
           "computed": false,
-          "start": 1380,
-          "end": 1393
+          "start": 1401,
+          "end": 1414
         },
         "arguments": [
           {
             "type": "Identifier",
-            "name": "RangeError",
-            "start": 1397,
-            "end": 1407
+            "name": "TypeError",
+            "start": 1418,
+            "end": 1427
           },
           {
             "type": "ArrowFunctionExpression",
@@ -578,30 +578,30 @@
                   "object": {
                     "type": "Identifier",
                     "name": "Temporal",
-                    "start": 1417,
-                    "end": 1425
+                    "start": 1437,
+                    "end": 1445
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "ZonedDateTime",
-                    "start": 1426,
-                    "end": 1439
+                    "start": 1446,
+                    "end": 1459
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1417,
-                  "end": 1439
+                  "start": 1437,
+                  "end": 1459
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "from",
-                  "start": 1440,
-                  "end": 1444
+                  "start": 1460,
+                  "end": 1464
                 },
                 "optional": false,
                 "computed": false,
-                "start": 1417,
-                "end": 1444
+                "start": 1437,
+                "end": 1464
               },
               "arguments": [
                 {
@@ -613,21 +613,21 @@
                       "key": {
                         "type": "Identifier",
                         "name": "year",
-                        "start": 1447,
-                        "end": 1451
+                        "start": 1467,
+                        "end": 1471
                       },
                       "value": {
                         "type": "Literal",
                         "value": 2021,
                         "raw": "2021",
-                        "start": 1453,
-                        "end": 1457
+                        "start": 1473,
+                        "end": 1477
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 1447,
-                      "end": 1457
+                      "start": 1467,
+                      "end": 1477
                     },
                     {
                       "type": "Property",
@@ -635,43 +635,21 @@
                       "key": {
                         "type": "Identifier",
                         "name": "monthCode",
-                        "start": 1459,
-                        "end": 1468
+                        "start": 1479,
+                        "end": 1488
                       },
                       "value": {
                         "type": "Literal",
                         "value": "M99L",
                         "raw": "\"M99L\"",
-                        "start": 1470,
-                        "end": 1476
+                        "start": 1490,
+                        "end": 1496
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 1459,
-                      "end": 1476
-                    },
-                    {
-                      "type": "Property",
-                      "kind": "init",
-                      "key": {
-                        "type": "Identifier",
-                        "name": "day",
-                        "start": 1478,
-                        "end": 1481
-                      },
-                      "value": {
-                        "type": "Literal",
-                        "value": 1,
-                        "raw": "1",
-                        "start": 1483,
-                        "end": 1484
-                      },
-                      "method": false,
-                      "shorthand": false,
-                      "computed": false,
-                      "start": 1478,
-                      "end": 1484
+                      "start": 1479,
+                      "end": 1496
                     },
                     {
                       "type": "Property",
@@ -679,50 +657,50 @@
                       "key": {
                         "type": "Identifier",
                         "name": "timeZone",
-                        "start": 1486,
-                        "end": 1494
+                        "start": 1498,
+                        "end": 1506
                       },
                       "value": {
                         "type": "Literal",
                         "value": "UTC",
                         "raw": "\"UTC\"",
-                        "start": 1496,
-                        "end": 1501
+                        "start": 1508,
+                        "end": 1513
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 1486,
-                      "end": 1501
+                      "start": 1498,
+                      "end": 1513
                     }
                   ],
-                  "start": 1445,
-                  "end": 1503
+                  "start": 1465,
+                  "end": 1515
                 }
               ],
               "optional": false,
-              "start": 1417,
-              "end": 1504
+              "start": 1437,
+              "end": 1516
             },
             "id": null,
             "generator": false,
-            "start": 1411,
-            "end": 1504
+            "start": 1431,
+            "end": 1516
           },
           {
             "type": "Literal",
-            "value": "Invalid monthCode throws RangeError when all types are valid",
-            "raw": "\"Invalid monthCode throws RangeError when all types are valid\"",
-            "start": 1508,
-            "end": 1570
+            "value": "Missing day throws TypeError before invalid monthCode throws RangeError",
+            "raw": "\"Missing day throws TypeError before invalid monthCode throws RangeError\"",
+            "start": 1520,
+            "end": 1593
           }
         ],
         "optional": false,
-        "start": 1380,
-        "end": 1572
+        "start": 1401,
+        "end": 1595
       },
-      "start": 1380,
-      "end": 1573
+      "start": 1401,
+      "end": 1596
     },
     {
       "type": "ExpressionStatement",
@@ -733,26 +711,26 @@
           "object": {
             "type": "Identifier",
             "name": "assert",
-            "start": 1575,
-            "end": 1581
+            "start": 1679,
+            "end": 1685
           },
           "property": {
             "type": "Identifier",
             "name": "throws",
-            "start": 1582,
-            "end": 1588
+            "start": 1686,
+            "end": 1692
           },
           "optional": false,
           "computed": false,
-          "start": 1575,
-          "end": 1588
+          "start": 1679,
+          "end": 1692
         },
         "arguments": [
           {
             "type": "Identifier",
-            "name": "RangeError",
-            "start": 1592,
-            "end": 1602
+            "name": "TypeError",
+            "start": 1696,
+            "end": 1705
           },
           {
             "type": "ArrowFunctionExpression",
@@ -768,30 +746,30 @@
                   "object": {
                     "type": "Identifier",
                     "name": "Temporal",
-                    "start": 1612,
-                    "end": 1620
+                    "start": 1715,
+                    "end": 1723
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "ZonedDateTime",
-                    "start": 1621,
-                    "end": 1634
+                    "start": 1724,
+                    "end": 1737
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1612,
-                  "end": 1634
+                  "start": 1715,
+                  "end": 1737
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "from",
-                  "start": 1635,
-                  "end": 1639
+                  "start": 1738,
+                  "end": 1742
                 },
                 "optional": false,
                 "computed": false,
-                "start": 1612,
-                "end": 1639
+                "start": 1715,
+                "end": 1742
               },
               "arguments": [
                 {
@@ -803,21 +781,21 @@
                       "key": {
                         "type": "Identifier",
                         "name": "year",
-                        "start": 1642,
-                        "end": 1646
+                        "start": 1745,
+                        "end": 1749
                       },
                       "value": {
                         "type": "Literal",
                         "value": 2021,
                         "raw": "2021",
-                        "start": 1648,
-                        "end": 1652
+                        "start": 1751,
+                        "end": 1755
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 1642,
-                      "end": 1652
+                      "start": 1745,
+                      "end": 1755
                     },
                     {
                       "type": "Property",
@@ -825,255 +803,43 @@
                       "key": {
                         "type": "Identifier",
                         "name": "month",
-                        "start": 1654,
-                        "end": 1659
-                      },
-                      "value": {
-                        "type": "Literal",
-                        "value": 11,
-                        "raw": "11",
-                        "start": 1661,
-                        "end": 1663
-                      },
-                      "method": false,
-                      "shorthand": false,
-                      "computed": false,
-                      "start": 1654,
-                      "end": 1663
-                    },
-                    {
-                      "type": "Property",
-                      "kind": "init",
-                      "key": {
-                        "type": "Identifier",
-                        "name": "monthCode",
-                        "start": 1665,
-                        "end": 1674
-                      },
-                      "value": {
-                        "type": "Literal",
-                        "value": "M12",
-                        "raw": "\"M12\"",
-                        "start": 1676,
-                        "end": 1681
-                      },
-                      "method": false,
-                      "shorthand": false,
-                      "computed": false,
-                      "start": 1665,
-                      "end": 1681
-                    },
-                    {
-                      "type": "Property",
-                      "kind": "init",
-                      "key": {
-                        "type": "Identifier",
-                        "name": "day",
-                        "start": 1683,
-                        "end": 1686
-                      },
-                      "value": {
-                        "type": "Literal",
-                        "value": 18,
-                        "raw": "18",
-                        "start": 1688,
-                        "end": 1690
-                      },
-                      "method": false,
-                      "shorthand": false,
-                      "computed": false,
-                      "start": 1683,
-                      "end": 1690
-                    },
-                    {
-                      "type": "Property",
-                      "kind": "init",
-                      "key": {
-                        "type": "Identifier",
-                        "name": "timeZone",
-                        "start": 1692,
-                        "end": 1700
-                      },
-                      "value": {
-                        "type": "Literal",
-                        "value": "UTC",
-                        "raw": "\"UTC\"",
-                        "start": 1702,
-                        "end": 1707
-                      },
-                      "method": false,
-                      "shorthand": false,
-                      "computed": false,
-                      "start": 1692,
-                      "end": 1707
-                    }
-                  ],
-                  "start": 1640,
-                  "end": 1709
-                }
-              ],
-              "optional": false,
-              "start": 1612,
-              "end": 1710
-            },
-            "id": null,
-            "generator": false,
-            "start": 1606,
-            "end": 1710
-          },
-          {
-            "type": "Literal",
-            "value": "Conflicting month/monthCode throws RangeError when all types are valid",
-            "raw": "\"Conflicting month/monthCode throws RangeError when all types are valid\"",
-            "start": 1714,
-            "end": 1786
-          }
-        ],
-        "optional": false,
-        "start": 1575,
-        "end": 1788
-      },
-      "start": 1575,
-      "end": 1789
-    },
-    {
-      "type": "ExpressionStatement",
-      "expression": {
-        "type": "CallExpression",
-        "callee": {
-          "type": "MemberExpression",
-          "object": {
-            "type": "Identifier",
-            "name": "assert",
-            "start": 1791,
-            "end": 1797
-          },
-          "property": {
-            "type": "Identifier",
-            "name": "throws",
-            "start": 1798,
-            "end": 1804
-          },
-          "optional": false,
-          "computed": false,
-          "start": 1791,
-          "end": 1804
-        },
-        "arguments": [
-          {
-            "type": "Identifier",
-            "name": "RangeError",
-            "start": 1808,
-            "end": 1818
-          },
-          {
-            "type": "ArrowFunctionExpression",
-            "expression": true,
-            "async": false,
-            "params": [],
-            "body": {
-              "type": "CallExpression",
-              "callee": {
-                "type": "MemberExpression",
-                "object": {
-                  "type": "MemberExpression",
-                  "object": {
-                    "type": "Identifier",
-                    "name": "Temporal",
-                    "start": 1828,
-                    "end": 1836
-                  },
-                  "property": {
-                    "type": "Identifier",
-                    "name": "ZonedDateTime",
-                    "start": 1837,
-                    "end": 1850
-                  },
-                  "optional": false,
-                  "computed": false,
-                  "start": 1828,
-                  "end": 1850
-                },
-                "property": {
-                  "type": "Identifier",
-                  "name": "from",
-                  "start": 1851,
-                  "end": 1855
-                },
-                "optional": false,
-                "computed": false,
-                "start": 1828,
-                "end": 1855
-              },
-              "arguments": [
-                {
-                  "type": "ObjectExpression",
-                  "properties": [
-                    {
-                      "type": "Property",
-                      "kind": "init",
-                      "key": {
-                        "type": "Identifier",
-                        "name": "year",
-                        "start": 1858,
-                        "end": 1862
-                      },
-                      "value": {
-                        "type": "Literal",
-                        "value": 2021,
-                        "raw": "2021",
-                        "start": 1864,
-                        "end": 1868
-                      },
-                      "method": false,
-                      "shorthand": false,
-                      "computed": false,
-                      "start": 1858,
-                      "end": 1868
-                    },
-                    {
-                      "type": "Property",
-                      "kind": "init",
-                      "key": {
-                        "type": "Identifier",
-                        "name": "month",
-                        "start": 1870,
-                        "end": 1875
+                        "start": 1757,
+                        "end": 1762
                       },
                       "value": {
                         "type": "Literal",
                         "value": 1,
                         "raw": "1",
-                        "start": 1877,
-                        "end": 1878
+                        "start": 1764,
+                        "end": 1765
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 1870,
-                      "end": 1878
+                      "start": 1757,
+                      "end": 1765
                     },
                     {
                       "type": "Property",
                       "kind": "init",
                       "key": {
                         "type": "Identifier",
-                        "name": "day",
-                        "start": 1880,
-                        "end": 1883
+                        "name": "hour",
+                        "start": 1767,
+                        "end": 1771
                       },
                       "value": {
                         "type": "Literal",
-                        "value": 32,
-                        "raw": "32",
-                        "start": 1885,
-                        "end": 1887
+                        "value": 25,
+                        "raw": "25",
+                        "start": 1773,
+                        "end": 1775
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 1880,
-                      "end": 1887
+                      "start": 1767,
+                      "end": 1775
                     },
                     {
                       "type": "Property",
@@ -1081,25 +847,25 @@
                       "key": {
                         "type": "Identifier",
                         "name": "timeZone",
-                        "start": 1889,
-                        "end": 1897
+                        "start": 1777,
+                        "end": 1785
                       },
                       "value": {
                         "type": "Literal",
                         "value": "UTC",
                         "raw": "\"UTC\"",
-                        "start": 1899,
-                        "end": 1904
+                        "start": 1787,
+                        "end": 1792
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 1889,
-                      "end": 1904
+                      "start": 1777,
+                      "end": 1792
                     }
                   ],
-                  "start": 1856,
-                  "end": 1906
+                  "start": 1743,
+                  "end": 1794
                 },
                 {
                   "type": "ObjectExpression",
@@ -1110,54 +876,675 @@
                       "key": {
                         "type": "Identifier",
                         "name": "overflow",
-                        "start": 1910,
-                        "end": 1918
+                        "start": 1798,
+                        "end": 1806
                       },
                       "value": {
                         "type": "Literal",
                         "value": "reject",
                         "raw": "\"reject\"",
-                        "start": 1920,
-                        "end": 1928
+                        "start": 1808,
+                        "end": 1816
                       },
                       "method": false,
                       "shorthand": false,
                       "computed": false,
-                      "start": 1910,
-                      "end": 1928
+                      "start": 1798,
+                      "end": 1816
                     }
                   ],
-                  "start": 1908,
-                  "end": 1930
+                  "start": 1796,
+                  "end": 1818
                 }
               ],
               "optional": false,
-              "start": 1828,
-              "end": 1931
+              "start": 1715,
+              "end": 1819
             },
             "id": null,
             "generator": false,
-            "start": 1822,
-            "end": 1931
+            "start": 1709,
+            "end": 1819
+          },
+          {
+            "type": "Literal",
+            "value": "Missing day throws TypeError before invalid hour throws RangeError",
+            "raw": "\"Missing day throws TypeError before invalid hour throws RangeError\"",
+            "start": 1823,
+            "end": 1891
+          }
+        ],
+        "optional": false,
+        "start": 1679,
+        "end": 1893
+      },
+      "start": 1679,
+      "end": 1894
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 1970,
+            "end": 1976
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 1977,
+            "end": 1983
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1970,
+          "end": 1983
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 1987,
+            "end": 1997
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 2007,
+                    "end": 2015
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "ZonedDateTime",
+                    "start": 2016,
+                    "end": 2029
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 2007,
+                  "end": 2029
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "from",
+                  "start": 2030,
+                  "end": 2034
+                },
+                "optional": false,
+                "computed": false,
+                "start": 2007,
+                "end": 2034
+              },
+              "arguments": [
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "year",
+                        "start": 2037,
+                        "end": 2041
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": 2021,
+                        "raw": "2021",
+                        "start": 2043,
+                        "end": 2047
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2037,
+                      "end": 2047
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "monthCode",
+                        "start": 2049,
+                        "end": 2058
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "M99L",
+                        "raw": "\"M99L\"",
+                        "start": 2060,
+                        "end": 2066
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2049,
+                      "end": 2066
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "day",
+                        "start": 2068,
+                        "end": 2071
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "start": 2073,
+                        "end": 2074
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2068,
+                      "end": 2074
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "timeZone",
+                        "start": 2076,
+                        "end": 2084
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "UTC",
+                        "raw": "\"UTC\"",
+                        "start": 2086,
+                        "end": 2091
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2076,
+                      "end": 2091
+                    }
+                  ],
+                  "start": 2035,
+                  "end": 2093
+                }
+              ],
+              "optional": false,
+              "start": 2007,
+              "end": 2094
+            },
+            "id": null,
+            "generator": false,
+            "start": 2001,
+            "end": 2094
+          },
+          {
+            "type": "Literal",
+            "value": "Invalid monthCode throws RangeError when all types are valid",
+            "raw": "\"Invalid monthCode throws RangeError when all types are valid\"",
+            "start": 2098,
+            "end": 2160
+          }
+        ],
+        "optional": false,
+        "start": 1970,
+        "end": 2162
+      },
+      "start": 1970,
+      "end": 2163
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 2165,
+            "end": 2171
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 2172,
+            "end": 2178
+          },
+          "optional": false,
+          "computed": false,
+          "start": 2165,
+          "end": 2178
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 2182,
+            "end": 2192
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 2202,
+                    "end": 2210
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "ZonedDateTime",
+                    "start": 2211,
+                    "end": 2224
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 2202,
+                  "end": 2224
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "from",
+                  "start": 2225,
+                  "end": 2229
+                },
+                "optional": false,
+                "computed": false,
+                "start": 2202,
+                "end": 2229
+              },
+              "arguments": [
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "year",
+                        "start": 2232,
+                        "end": 2236
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": 2021,
+                        "raw": "2021",
+                        "start": 2238,
+                        "end": 2242
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2232,
+                      "end": 2242
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "month",
+                        "start": 2244,
+                        "end": 2249
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": 11,
+                        "raw": "11",
+                        "start": 2251,
+                        "end": 2253
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2244,
+                      "end": 2253
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "monthCode",
+                        "start": 2255,
+                        "end": 2264
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "M12",
+                        "raw": "\"M12\"",
+                        "start": 2266,
+                        "end": 2271
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2255,
+                      "end": 2271
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "day",
+                        "start": 2273,
+                        "end": 2276
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": 18,
+                        "raw": "18",
+                        "start": 2278,
+                        "end": 2280
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2273,
+                      "end": 2280
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "timeZone",
+                        "start": 2282,
+                        "end": 2290
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "UTC",
+                        "raw": "\"UTC\"",
+                        "start": 2292,
+                        "end": 2297
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2282,
+                      "end": 2297
+                    }
+                  ],
+                  "start": 2230,
+                  "end": 2299
+                }
+              ],
+              "optional": false,
+              "start": 2202,
+              "end": 2300
+            },
+            "id": null,
+            "generator": false,
+            "start": 2196,
+            "end": 2300
+          },
+          {
+            "type": "Literal",
+            "value": "Conflicting month/monthCode throws RangeError when all types are valid",
+            "raw": "\"Conflicting month/monthCode throws RangeError when all types are valid\"",
+            "start": 2304,
+            "end": 2376
+          }
+        ],
+        "optional": false,
+        "start": 2165,
+        "end": 2378
+      },
+      "start": 2165,
+      "end": 2379
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 2381,
+            "end": 2387
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 2388,
+            "end": 2394
+          },
+          "optional": false,
+          "computed": false,
+          "start": 2381,
+          "end": 2394
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 2398,
+            "end": 2408
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 2418,
+                    "end": 2426
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "ZonedDateTime",
+                    "start": 2427,
+                    "end": 2440
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 2418,
+                  "end": 2440
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "from",
+                  "start": 2441,
+                  "end": 2445
+                },
+                "optional": false,
+                "computed": false,
+                "start": 2418,
+                "end": 2445
+              },
+              "arguments": [
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "year",
+                        "start": 2448,
+                        "end": 2452
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": 2021,
+                        "raw": "2021",
+                        "start": 2454,
+                        "end": 2458
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2448,
+                      "end": 2458
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "month",
+                        "start": 2460,
+                        "end": 2465
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "start": 2467,
+                        "end": 2468
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2460,
+                      "end": 2468
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "day",
+                        "start": 2470,
+                        "end": 2473
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": 32,
+                        "raw": "32",
+                        "start": 2475,
+                        "end": 2477
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2470,
+                      "end": 2477
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "timeZone",
+                        "start": 2479,
+                        "end": 2487
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "UTC",
+                        "raw": "\"UTC\"",
+                        "start": 2489,
+                        "end": 2494
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2479,
+                      "end": 2494
+                    }
+                  ],
+                  "start": 2446,
+                  "end": 2496
+                },
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "overflow",
+                        "start": 2500,
+                        "end": 2508
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "reject",
+                        "raw": "\"reject\"",
+                        "start": 2510,
+                        "end": 2518
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 2500,
+                      "end": 2518
+                    }
+                  ],
+                  "start": 2498,
+                  "end": 2520
+                }
+              ],
+              "optional": false,
+              "start": 2418,
+              "end": 2521
+            },
+            "id": null,
+            "generator": false,
+            "start": 2412,
+            "end": 2521
           },
           {
             "type": "Literal",
             "value": "Out-of-range day throws RangeError when all types are valid",
             "raw": "\"Out-of-range day throws RangeError when all types are valid\"",
-            "start": 1935,
-            "end": 1996
+            "start": 2525,
+            "end": 2586
           }
         ],
         "optional": false,
-        "start": 1791,
-        "end": 1998
+        "start": 2381,
+        "end": 2588
       },
-      "start": 1791,
-      "end": 1999
+      "start": 2381,
+      "end": 2589
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 2000
+  "end": 2590
 }

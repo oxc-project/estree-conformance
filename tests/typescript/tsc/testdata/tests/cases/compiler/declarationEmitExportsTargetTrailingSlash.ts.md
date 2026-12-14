@@ -1,0 +1,535 @@
+__ESTREE_TEST__:AST:
+```json
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExportNamedDeclaration",
+      "declaration": {
+        "type": "TSInterfaceDeclaration",
+        "id": {
+          "type": "Identifier",
+          "decorators": [],
+          "name": "L",
+          "optional": false,
+          "typeAnnotation": null,
+          "start": 17,
+          "end": 18
+        },
+        "typeParameters": null,
+        "extends": [],
+        "body": {
+          "type": "TSInterfaceBody",
+          "body": [
+            {
+              "type": "TSPropertySignature",
+              "computed": false,
+              "optional": false,
+              "readonly": false,
+              "key": {
+                "type": "Identifier",
+                "decorators": [],
+                "name": "x",
+                "optional": false,
+                "typeAnnotation": null,
+                "start": 21,
+                "end": 22
+              },
+              "typeAnnotation": {
+                "type": "TSTypeAnnotation",
+                "typeAnnotation": {
+                  "type": "TSNumberKeyword",
+                  "start": 24,
+                  "end": 30
+                },
+                "start": 22,
+                "end": 30
+              },
+              "accessibility": null,
+              "static": false,
+              "start": 21,
+              "end": 30
+            }
+          ],
+          "start": 19,
+          "end": 32
+        },
+        "declare": false,
+        "start": 7,
+        "end": 32
+      },
+      "specifiers": [],
+      "source": null,
+      "exportKind": "type",
+      "attributes": [],
+      "start": 0,
+      "end": 32
+    }
+  ],
+  "sourceType": "module",
+  "hashbang": null,
+  "start": 0,
+  "end": 33
+}
+```
+__ESTREE_TEST__:TOKENS:
+```json
+[
+  {
+    "type": "Keyword",
+    "value": "export",
+    "start": 0,
+    "end": 6
+  },
+  {
+    "type": "Keyword",
+    "value": "interface",
+    "start": 7,
+    "end": 16
+  },
+  {
+    "type": "Identifier",
+    "value": "L",
+    "start": 17,
+    "end": 18
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 19,
+    "end": 20
+  },
+  {
+    "type": "Identifier",
+    "value": "x",
+    "start": 21,
+    "end": 22
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 22,
+    "end": 23
+  },
+  {
+    "type": "Identifier",
+    "value": "number",
+    "start": 24,
+    "end": 30
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 31,
+    "end": 32
+  }
+]
+```
+__ESTREE_TEST__:AST:
+```json
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportSpecifier",
+          "imported": {
+            "type": "Identifier",
+            "decorators": [],
+            "name": "L",
+            "optional": false,
+            "typeAnnotation": null,
+            "start": 14,
+            "end": 15
+          },
+          "local": {
+            "type": "Identifier",
+            "decorators": [],
+            "name": "L",
+            "optional": false,
+            "typeAnnotation": null,
+            "start": 14,
+            "end": 15
+          },
+          "importKind": "value",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "../pkg/index",
+        "raw": "\"../pkg/index\"",
+        "start": 23,
+        "end": 37
+      },
+      "phase": null,
+      "attributes": [],
+      "importKind": "type",
+      "start": 0,
+      "end": 38
+    },
+    {
+      "type": "ExportNamedDeclaration",
+      "declaration": {
+        "type": "TSDeclareFunction",
+        "id": {
+          "type": "Identifier",
+          "decorators": [],
+          "name": "make",
+          "optional": false,
+          "typeAnnotation": null,
+          "start": 63,
+          "end": 67
+        },
+        "generator": false,
+        "async": false,
+        "declare": true,
+        "typeParameters": null,
+        "params": [],
+        "returnType": {
+          "type": "TSTypeAnnotation",
+          "typeAnnotation": {
+            "type": "TSTypeReference",
+            "typeName": {
+              "type": "Identifier",
+              "decorators": [],
+              "name": "L",
+              "optional": false,
+              "typeAnnotation": null,
+              "start": 71,
+              "end": 72
+            },
+            "typeArguments": null,
+            "start": 71,
+            "end": 72
+          },
+          "start": 69,
+          "end": 72
+        },
+        "body": null,
+        "expression": false,
+        "start": 46,
+        "end": 73
+      },
+      "specifiers": [],
+      "source": null,
+      "exportKind": "type",
+      "attributes": [],
+      "start": 39,
+      "end": 73
+    }
+  ],
+  "sourceType": "module",
+  "hashbang": null,
+  "start": 0,
+  "end": 74
+}
+```
+__ESTREE_TEST__:TOKENS:
+```json
+[
+  {
+    "type": "Keyword",
+    "value": "import",
+    "start": 0,
+    "end": 6
+  },
+  {
+    "type": "Identifier",
+    "value": "type",
+    "start": 7,
+    "end": 11
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 12,
+    "end": 13
+  },
+  {
+    "type": "Identifier",
+    "value": "L",
+    "start": 14,
+    "end": 15
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 16,
+    "end": 17
+  },
+  {
+    "type": "Identifier",
+    "value": "from",
+    "start": 18,
+    "end": 22
+  },
+  {
+    "type": "String",
+    "value": "\"../pkg/index\"",
+    "start": 23,
+    "end": 37
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 37,
+    "end": 38
+  },
+  {
+    "type": "Keyword",
+    "value": "export",
+    "start": 39,
+    "end": 45
+  },
+  {
+    "type": "Identifier",
+    "value": "declare",
+    "start": 46,
+    "end": 53
+  },
+  {
+    "type": "Keyword",
+    "value": "function",
+    "start": 54,
+    "end": 62
+  },
+  {
+    "type": "Identifier",
+    "value": "make",
+    "start": 63,
+    "end": 67
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 67,
+    "end": 68
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 68,
+    "end": 69
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 69,
+    "end": 70
+  },
+  {
+    "type": "Identifier",
+    "value": "L",
+    "start": 71,
+    "end": 72
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 72,
+    "end": 73
+  }
+]
+```
+__ESTREE_TEST__:AST:
+```json
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportSpecifier",
+          "imported": {
+            "type": "Identifier",
+            "decorators": [],
+            "name": "make",
+            "optional": false,
+            "typeAnnotation": null,
+            "start": 9,
+            "end": 13
+          },
+          "local": {
+            "type": "Identifier",
+            "decorators": [],
+            "name": "make",
+            "optional": false,
+            "typeAnnotation": null,
+            "start": 9,
+            "end": 13
+          },
+          "importKind": "value",
+          "start": 9,
+          "end": 13
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "dep",
+        "raw": "\"dep\"",
+        "start": 21,
+        "end": 26
+      },
+      "phase": null,
+      "attributes": [],
+      "importKind": "value",
+      "start": 0,
+      "end": 27
+    },
+    {
+      "type": "ExportNamedDeclaration",
+      "declaration": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "decorators": [],
+              "name": "v",
+              "optional": false,
+              "typeAnnotation": null,
+              "start": 41,
+              "end": 42
+            },
+            "init": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "Identifier",
+                "decorators": [],
+                "name": "make",
+                "optional": false,
+                "typeAnnotation": null,
+                "start": 45,
+                "end": 49
+              },
+              "typeArguments": null,
+              "arguments": [],
+              "optional": false,
+              "start": 45,
+              "end": 51
+            },
+            "definite": false,
+            "start": 41,
+            "end": 51
+          }
+        ],
+        "declare": false,
+        "start": 35,
+        "end": 52
+      },
+      "specifiers": [],
+      "source": null,
+      "exportKind": "value",
+      "attributes": [],
+      "start": 28,
+      "end": 52
+    }
+  ],
+  "sourceType": "module",
+  "hashbang": null,
+  "start": 0,
+  "end": 52
+}
+```
+__ESTREE_TEST__:TOKENS:
+```json
+[
+  {
+    "type": "Keyword",
+    "value": "import",
+    "start": 0,
+    "end": 6
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 7,
+    "end": 8
+  },
+  {
+    "type": "Identifier",
+    "value": "make",
+    "start": 9,
+    "end": 13
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 14,
+    "end": 15
+  },
+  {
+    "type": "Identifier",
+    "value": "from",
+    "start": 16,
+    "end": 20
+  },
+  {
+    "type": "String",
+    "value": "\"dep\"",
+    "start": 21,
+    "end": 26
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 26,
+    "end": 27
+  },
+  {
+    "type": "Keyword",
+    "value": "export",
+    "start": 28,
+    "end": 34
+  },
+  {
+    "type": "Keyword",
+    "value": "const",
+    "start": 35,
+    "end": 40
+  },
+  {
+    "type": "Identifier",
+    "value": "v",
+    "start": 41,
+    "end": 42
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 43,
+    "end": 44
+  },
+  {
+    "type": "Identifier",
+    "value": "make",
+    "start": 45,
+    "end": 49
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 49,
+    "end": 50
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 50,
+    "end": 51
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 51,
+    "end": 52
+  }
+]
+```

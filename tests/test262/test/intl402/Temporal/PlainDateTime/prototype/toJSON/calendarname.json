@@ -1,0 +1,221 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "date",
+            "start": 302,
+            "end": 306
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 313,
+                "end": 321
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PlainDateTime",
+                "start": 322,
+                "end": 335
+              },
+              "optional": false,
+              "computed": false,
+              "start": 313,
+              "end": 335
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 1976,
+                "raw": "1976",
+                "start": 336,
+                "end": 340
+              },
+              {
+                "type": "Literal",
+                "value": 11,
+                "raw": "11",
+                "start": 342,
+                "end": 344
+              },
+              {
+                "type": "Literal",
+                "value": 18,
+                "raw": "18",
+                "start": 346,
+                "end": 348
+              },
+              {
+                "type": "Literal",
+                "value": 15,
+                "raw": "15",
+                "start": 350,
+                "end": 352
+              },
+              {
+                "type": "Literal",
+                "value": 23,
+                "raw": "23",
+                "start": 354,
+                "end": 356
+              },
+              {
+                "type": "Literal",
+                "value": 0,
+                "raw": "0",
+                "start": 358,
+                "end": 359
+              },
+              {
+                "type": "Literal",
+                "value": 0,
+                "raw": "0",
+                "start": 361,
+                "end": 362
+              },
+              {
+                "type": "Literal",
+                "value": 0,
+                "raw": "0",
+                "start": 364,
+                "end": 365
+              },
+              {
+                "type": "Literal",
+                "value": 0,
+                "raw": "0",
+                "start": 367,
+                "end": 368
+              },
+              {
+                "type": "Literal",
+                "value": "gregory",
+                "raw": "\"gregory\"",
+                "start": 370,
+                "end": 379
+              }
+            ],
+            "start": 309,
+            "end": 380
+          },
+          "start": 302,
+          "end": 380
+        }
+      ],
+      "start": 296,
+      "end": 381
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "result",
+            "start": 388,
+            "end": 394
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "date",
+                "start": 397,
+                "end": 401
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "toJSON",
+                "start": 402,
+                "end": 408
+              },
+              "optional": false,
+              "computed": false,
+              "start": 397,
+              "end": 408
+            },
+            "arguments": [],
+            "optional": false,
+            "start": 397,
+            "end": 410
+          },
+          "start": 388,
+          "end": 410
+        }
+      ],
+      "start": 382,
+      "end": 411
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 412,
+            "end": 418
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 419,
+            "end": 428
+          },
+          "optional": false,
+          "computed": false,
+          "start": 412,
+          "end": 428
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "result",
+            "start": 429,
+            "end": 435
+          },
+          {
+            "type": "Literal",
+            "value": "1976-11-18T15:23:00[u-ca=gregory]",
+            "raw": "\"1976-11-18T15:23:00[u-ca=gregory]\"",
+            "start": 437,
+            "end": 472
+          },
+          {
+            "type": "Literal",
+            "value": "built-in Gregorian",
+            "raw": "\"built-in Gregorian\"",
+            "start": 474,
+            "end": 494
+          }
+        ],
+        "optional": false,
+        "start": 412,
+        "end": 495
+      },
+      "start": 412,
+      "end": 496
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 497
+}
