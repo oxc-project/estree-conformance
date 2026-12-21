@@ -1,0 +1,322 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "numberFormat",
+            "start": 548,
+            "end": 560
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Intl",
+                "start": 567,
+                "end": 571
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "NumberFormat",
+                "start": 572,
+                "end": 584
+              },
+              "optional": false,
+              "computed": false,
+              "start": 567,
+              "end": 584
+            },
+            "arguments": [],
+            "start": 563,
+            "end": 586
+          },
+          "start": 548,
+          "end": 586
+        }
+      ],
+      "start": 544,
+      "end": 587
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "format",
+            "start": 592,
+            "end": 598
+          },
+          "init": {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "numberFormat",
+              "start": 601,
+              "end": 613
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "format",
+              "start": 614,
+              "end": 620
+            },
+            "optional": false,
+            "computed": false,
+            "start": 601,
+            "end": 620
+          },
+          "start": 592,
+          "end": 620
+        }
+      ],
+      "start": 588,
+      "end": 621
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 623,
+            "end": 629
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 630,
+            "end": 639
+          },
+          "optional": false,
+          "computed": false,
+          "start": 623,
+          "end": 639
+        },
+        "arguments": [
+          {
+            "type": "UnaryExpression",
+            "operator": "typeof",
+            "argument": {
+              "type": "Identifier",
+              "name": "format",
+              "start": 650,
+              "end": 656
+            },
+            "prefix": true,
+            "start": 643,
+            "end": 656
+          },
+          {
+            "type": "Literal",
+            "value": "function",
+            "raw": "\"function\"",
+            "start": 660,
+            "end": 670
+          },
+          {
+            "type": "Literal",
+            "value": "format getter returns a function object",
+            "raw": "\"format getter returns a function object\"",
+            "start": 674,
+            "end": 715
+          }
+        ],
+        "optional": false,
+        "start": 623,
+        "end": 717
+      },
+      "start": 623,
+      "end": 718
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 720,
+            "end": 726
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 727,
+            "end": 736
+          },
+          "optional": false,
+          "computed": false,
+          "start": 720,
+          "end": 736
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "numberFormat",
+              "start": 740,
+              "end": 752
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "format",
+              "start": 753,
+              "end": 759
+            },
+            "optional": false,
+            "computed": false,
+            "start": 740,
+            "end": 759
+          },
+          {
+            "type": "Identifier",
+            "name": "format",
+            "start": 763,
+            "end": 769
+          },
+          {
+            "type": "Literal",
+            "value": "format getter returns the same bound format function",
+            "raw": "\"format getter returns the same bound format function\"",
+            "start": 773,
+            "end": 827
+          }
+        ],
+        "optional": false,
+        "start": 720,
+        "end": 829
+      },
+      "start": 720,
+      "end": 830
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "otherNumberFormat",
+            "start": 836,
+            "end": 853
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Intl",
+                "start": 860,
+                "end": 864
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "NumberFormat",
+                "start": 865,
+                "end": 877
+              },
+              "optional": false,
+              "computed": false,
+              "start": 860,
+              "end": 877
+            },
+            "arguments": [],
+            "start": 856,
+            "end": 879
+          },
+          "start": 836,
+          "end": 879
+        }
+      ],
+      "start": 832,
+      "end": 880
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 882,
+            "end": 888
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "notSameValue",
+            "start": 889,
+            "end": 901
+          },
+          "optional": false,
+          "computed": false,
+          "start": 882,
+          "end": 901
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "otherNumberFormat",
+              "start": 905,
+              "end": 922
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "format",
+              "start": 923,
+              "end": 929
+            },
+            "optional": false,
+            "computed": false,
+            "start": 905,
+            "end": 929
+          },
+          {
+            "type": "Identifier",
+            "name": "format",
+            "start": 933,
+            "end": 939
+          },
+          {
+            "type": "Literal",
+            "value": "format functions are bound to a single number formatter",
+            "raw": "\"format functions are bound to a single number formatter\"",
+            "start": 943,
+            "end": 1000
+          }
+        ],
+        "optional": false,
+        "start": 882,
+        "end": 1002
+      },
+      "start": 882,
+      "end": 1003
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1004
+}

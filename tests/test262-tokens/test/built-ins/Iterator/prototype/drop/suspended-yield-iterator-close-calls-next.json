@@ -1,0 +1,944 @@
+[
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2324,
+    "end": 2327
+  },
+  {
+    "type": "Identifier",
+    "value": "returnCallCount",
+    "start": 2328,
+    "end": 2343
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2344,
+    "end": 2345
+  },
+  {
+    "type": "Numeric",
+    "value": "0",
+    "start": 2346,
+    "end": 2347
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2347,
+    "end": 2348
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2350,
+    "end": 2353
+  },
+  {
+    "type": "Identifier",
+    "value": "underlying",
+    "start": 2354,
+    "end": 2364
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2365,
+    "end": 2366
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 2367,
+    "end": 2368
+  },
+  {
+    "type": "Identifier",
+    "value": "next",
+    "start": 2371,
+    "end": 2375
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2375,
+    "end": 2376
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2376,
+    "end": 2377
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 2378,
+    "end": 2379
+  },
+  {
+    "type": "Keyword",
+    "value": "return",
+    "start": 2384,
+    "end": 2390
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 2391,
+    "end": 2392
+  },
+  {
+    "type": "Identifier",
+    "value": "value",
+    "start": 2392,
+    "end": 2397
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 2397,
+    "end": 2398
+  },
+  {
+    "type": "Numeric",
+    "value": "123",
+    "start": 2399,
+    "end": 2402
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2402,
+    "end": 2403
+  },
+  {
+    "type": "Identifier",
+    "value": "done",
+    "start": 2404,
+    "end": 2408
+  },
+  {
+    "type": "Punctuator",
+    "value": ":",
+    "start": 2408,
+    "end": 2409
+  },
+  {
+    "type": "Boolean",
+    "value": "false",
+    "start": 2410,
+    "end": 2415
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 2415,
+    "end": 2416
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2416,
+    "end": 2417
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 2420,
+    "end": 2421
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2421,
+    "end": 2422
+  },
+  {
+    "type": "Identifier",
+    "value": "return",
+    "start": 2425,
+    "end": 2431
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2431,
+    "end": 2432
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2432,
+    "end": 2433
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 2434,
+    "end": 2435
+  },
+  {
+    "type": "Identifier",
+    "value": "returnCallCount",
+    "start": 2440,
+    "end": 2455
+  },
+  {
+    "type": "Punctuator",
+    "value": "+=",
+    "start": 2456,
+    "end": 2458
+  },
+  {
+    "type": "Numeric",
+    "value": "1",
+    "start": 2459,
+    "end": 2460
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2460,
+    "end": 2461
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 2618,
+    "end": 2624
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2624,
+    "end": 2625
+  },
+  {
+    "type": "Identifier",
+    "value": "throws",
+    "start": 2625,
+    "end": 2631
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2631,
+    "end": 2632
+  },
+  {
+    "type": "Identifier",
+    "value": "TypeError",
+    "start": 2632,
+    "end": 2641
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2641,
+    "end": 2642
+  },
+  {
+    "type": "Keyword",
+    "value": "function",
+    "start": 2643,
+    "end": 2651
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2651,
+    "end": 2652
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2652,
+    "end": 2653
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 2654,
+    "end": 2655
+  },
+  {
+    "type": "Identifier",
+    "value": "it",
+    "start": 2662,
+    "end": 2664
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2664,
+    "end": 2665
+  },
+  {
+    "type": "Identifier",
+    "value": "next",
+    "start": 2665,
+    "end": 2669
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2669,
+    "end": 2670
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2670,
+    "end": 2671
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2671,
+    "end": 2672
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 2677,
+    "end": 2678
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2678,
+    "end": 2679
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2679,
+    "end": 2680
+  },
+  {
+    "type": "Keyword",
+    "value": "return",
+    "start": 2686,
+    "end": 2692
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 2693,
+    "end": 2694
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 2694,
+    "end": 2695
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2695,
+    "end": 2696
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 2699,
+    "end": 2700
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2700,
+    "end": 2701
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 2702,
+    "end": 2703
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2703,
+    "end": 2704
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2706,
+    "end": 2709
+  },
+  {
+    "type": "Identifier",
+    "value": "it",
+    "start": 2710,
+    "end": 2712
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2713,
+    "end": 2714
+  },
+  {
+    "type": "Identifier",
+    "value": "Iterator",
+    "start": 2715,
+    "end": 2723
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2723,
+    "end": 2724
+  },
+  {
+    "type": "Identifier",
+    "value": "prototype",
+    "start": 2724,
+    "end": 2733
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2733,
+    "end": 2734
+  },
+  {
+    "type": "Identifier",
+    "value": "drop",
+    "start": 2734,
+    "end": 2738
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2738,
+    "end": 2739
+  },
+  {
+    "type": "Identifier",
+    "value": "call",
+    "start": 2739,
+    "end": 2743
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2743,
+    "end": 2744
+  },
+  {
+    "type": "Identifier",
+    "value": "underlying",
+    "start": 2744,
+    "end": 2754
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2754,
+    "end": 2755
+  },
+  {
+    "type": "Numeric",
+    "value": "0",
+    "start": 2756,
+    "end": 2757
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2757,
+    "end": 2758
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2758,
+    "end": 2759
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2809,
+    "end": 2812
+  },
+  {
+    "type": "Identifier",
+    "value": "result",
+    "start": 2813,
+    "end": 2819
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2820,
+    "end": 2821
+  },
+  {
+    "type": "Identifier",
+    "value": "it",
+    "start": 2822,
+    "end": 2824
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2824,
+    "end": 2825
+  },
+  {
+    "type": "Identifier",
+    "value": "next",
+    "start": 2825,
+    "end": 2829
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2829,
+    "end": 2830
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2830,
+    "end": 2831
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2831,
+    "end": 2832
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 2833,
+    "end": 2839
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2839,
+    "end": 2840
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 2840,
+    "end": 2849
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2849,
+    "end": 2850
+  },
+  {
+    "type": "Identifier",
+    "value": "result",
+    "start": 2850,
+    "end": 2856
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2856,
+    "end": 2857
+  },
+  {
+    "type": "Identifier",
+    "value": "value",
+    "start": 2857,
+    "end": 2862
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2862,
+    "end": 2863
+  },
+  {
+    "type": "Numeric",
+    "value": "123",
+    "start": 2864,
+    "end": 2867
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2867,
+    "end": 2868
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2868,
+    "end": 2869
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 2870,
+    "end": 2876
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2876,
+    "end": 2877
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 2877,
+    "end": 2886
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2886,
+    "end": 2887
+  },
+  {
+    "type": "Identifier",
+    "value": "result",
+    "start": 2887,
+    "end": 2893
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2893,
+    "end": 2894
+  },
+  {
+    "type": "Identifier",
+    "value": "done",
+    "start": 2894,
+    "end": 2898
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2898,
+    "end": 2899
+  },
+  {
+    "type": "Boolean",
+    "value": "false",
+    "start": 2900,
+    "end": 2905
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2905,
+    "end": 2906
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2906,
+    "end": 2907
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 2909,
+    "end": 2915
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2915,
+    "end": 2916
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 2916,
+    "end": 2925
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2925,
+    "end": 2926
+  },
+  {
+    "type": "Identifier",
+    "value": "returnCallCount",
+    "start": 2926,
+    "end": 2941
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2941,
+    "end": 2942
+  },
+  {
+    "type": "Numeric",
+    "value": "0",
+    "start": 2943,
+    "end": 2944
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2944,
+    "end": 2945
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2945,
+    "end": 2946
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 3020,
+    "end": 3023
+  },
+  {
+    "type": "Identifier",
+    "value": "result",
+    "start": 3024,
+    "end": 3030
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 3031,
+    "end": 3032
+  },
+  {
+    "type": "Identifier",
+    "value": "it",
+    "start": 3033,
+    "end": 3035
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 3035,
+    "end": 3036
+  },
+  {
+    "type": "Identifier",
+    "value": "return",
+    "start": 3036,
+    "end": 3042
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 3042,
+    "end": 3043
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 3043,
+    "end": 3044
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 3044,
+    "end": 3045
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 3046,
+    "end": 3052
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 3052,
+    "end": 3053
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 3053,
+    "end": 3062
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 3062,
+    "end": 3063
+  },
+  {
+    "type": "Identifier",
+    "value": "result",
+    "start": 3063,
+    "end": 3069
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 3069,
+    "end": 3070
+  },
+  {
+    "type": "Identifier",
+    "value": "value",
+    "start": 3070,
+    "end": 3075
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 3075,
+    "end": 3076
+  },
+  {
+    "type": "Identifier",
+    "value": "undefined",
+    "start": 3077,
+    "end": 3086
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 3086,
+    "end": 3087
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 3087,
+    "end": 3088
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 3089,
+    "end": 3095
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 3095,
+    "end": 3096
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 3096,
+    "end": 3105
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 3105,
+    "end": 3106
+  },
+  {
+    "type": "Identifier",
+    "value": "result",
+    "start": 3106,
+    "end": 3112
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 3112,
+    "end": 3113
+  },
+  {
+    "type": "Identifier",
+    "value": "done",
+    "start": 3113,
+    "end": 3117
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 3117,
+    "end": 3118
+  },
+  {
+    "type": "Boolean",
+    "value": "true",
+    "start": 3119,
+    "end": 3123
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 3123,
+    "end": 3124
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 3124,
+    "end": 3125
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 3127,
+    "end": 3133
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 3133,
+    "end": 3134
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 3134,
+    "end": 3143
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 3143,
+    "end": 3144
+  },
+  {
+    "type": "Identifier",
+    "value": "returnCallCount",
+    "start": 3144,
+    "end": 3159
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 3159,
+    "end": 3160
+  },
+  {
+    "type": "Numeric",
+    "value": "1",
+    "start": 3161,
+    "end": 3162
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 3162,
+    "end": 3163
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 3163,
+    "end": 3164
+  }
+]

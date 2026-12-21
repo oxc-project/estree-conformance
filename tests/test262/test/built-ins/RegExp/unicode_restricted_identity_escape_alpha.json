@@ -61,14 +61,53 @@
                 "type": "SwitchCase",
                 "test": {
                   "type": "Literal",
-                  "value": "f",
-                  "raw": "\"f\"",
-                  "start": 868,
-                  "end": 871
+                  "value": "A",
+                  "raw": "\"A\"",
+                  "start": 908,
+                  "end": 911
                 },
                 "consequent": [],
-                "start": 863,
-                "end": 872
+                "start": 903,
+                "end": 912
+              },
+              {
+                "type": "SwitchCase",
+                "test": {
+                  "type": "Literal",
+                  "value": "z",
+                  "raw": "\"z\"",
+                  "start": 922,
+                  "end": 925
+                },
+                "consequent": [],
+                "start": 917,
+                "end": 926
+              },
+              {
+                "type": "SwitchCase",
+                "test": {
+                  "type": "Literal",
+                  "value": "Z",
+                  "raw": "\"Z\"",
+                  "start": 936,
+                  "end": 939
+                },
+                "consequent": [],
+                "start": 931,
+                "end": 940
+              },
+              {
+                "type": "SwitchCase",
+                "test": {
+                  "type": "Literal",
+                  "value": "f",
+                  "raw": "\"f\"",
+                  "start": 991,
+                  "end": 994
+                },
+                "consequent": [],
+                "start": 986,
+                "end": 995
               },
               {
                 "type": "SwitchCase",
@@ -76,12 +115,12 @@
                   "type": "Literal",
                   "value": "n",
                   "raw": "\"n\"",
-                  "start": 882,
-                  "end": 885
+                  "start": 1005,
+                  "end": 1008
                 },
                 "consequent": [],
-                "start": 877,
-                "end": 886
+                "start": 1000,
+                "end": 1009
               },
               {
                 "type": "SwitchCase",
@@ -89,12 +128,12 @@
                   "type": "Literal",
                   "value": "r",
                   "raw": "\"r\"",
-                  "start": 896,
-                  "end": 899
+                  "start": 1019,
+                  "end": 1022
                 },
                 "consequent": [],
-                "start": 891,
-                "end": 900
+                "start": 1014,
+                "end": 1023
               },
               {
                 "type": "SwitchCase",
@@ -102,12 +141,12 @@
                   "type": "Literal",
                   "value": "t",
                   "raw": "\"t\"",
-                  "start": 910,
-                  "end": 913
+                  "start": 1033,
+                  "end": 1036
                 },
                 "consequent": [],
-                "start": 905,
-                "end": 914
+                "start": 1028,
+                "end": 1037
               },
               {
                 "type": "SwitchCase",
@@ -115,12 +154,12 @@
                   "type": "Literal",
                   "value": "v",
                   "raw": "\"v\"",
-                  "start": 924,
-                  "end": 927
+                  "start": 1047,
+                  "end": 1050
                 },
                 "consequent": [],
-                "start": 919,
-                "end": 928
+                "start": 1042,
+                "end": 1051
               },
               {
                 "type": "SwitchCase",
@@ -128,12 +167,12 @@
                   "type": "Literal",
                   "value": "d",
                   "raw": "\"d\"",
-                  "start": 988,
-                  "end": 991
+                  "start": 1111,
+                  "end": 1114
                 },
                 "consequent": [],
-                "start": 983,
-                "end": 992
+                "start": 1106,
+                "end": 1115
               },
               {
                 "type": "SwitchCase",
@@ -141,12 +180,12 @@
                   "type": "Literal",
                   "value": "D",
                   "raw": "\"D\"",
-                  "start": 1002,
-                  "end": 1005
+                  "start": 1125,
+                  "end": 1128
                 },
                 "consequent": [],
-                "start": 997,
-                "end": 1006
+                "start": 1120,
+                "end": 1129
               },
               {
                 "type": "SwitchCase",
@@ -154,12 +193,12 @@
                   "type": "Literal",
                   "value": "s",
                   "raw": "\"s\"",
-                  "start": 1016,
-                  "end": 1019
+                  "start": 1139,
+                  "end": 1142
                 },
                 "consequent": [],
-                "start": 1011,
-                "end": 1020
+                "start": 1134,
+                "end": 1143
               },
               {
                 "type": "SwitchCase",
@@ -167,12 +206,12 @@
                   "type": "Literal",
                   "value": "S",
                   "raw": "\"S\"",
-                  "start": 1030,
-                  "end": 1033
+                  "start": 1153,
+                  "end": 1156
                 },
                 "consequent": [],
-                "start": 1025,
-                "end": 1034
+                "start": 1148,
+                "end": 1157
               },
               {
                 "type": "SwitchCase",
@@ -180,12 +219,12 @@
                   "type": "Literal",
                   "value": "w",
                   "raw": "\"w\"",
-                  "start": 1044,
-                  "end": 1047
+                  "start": 1167,
+                  "end": 1170
                 },
                 "consequent": [],
-                "start": 1039,
-                "end": 1048
+                "start": 1162,
+                "end": 1171
               },
               {
                 "type": "SwitchCase",
@@ -193,8 +232,8 @@
                   "type": "Literal",
                   "value": "W",
                   "raw": "\"W\"",
-                  "start": 1058,
-                  "end": 1061
+                  "start": 1181,
+                  "end": 1184
                 },
                 "consequent": [
                   {
@@ -203,15 +242,15 @@
                       "type": "Literal",
                       "value": true,
                       "raw": "true",
-                      "start": 1076,
-                      "end": 1080
+                      "start": 1199,
+                      "end": 1203
                     },
-                    "start": 1069,
-                    "end": 1081
+                    "start": 1192,
+                    "end": 1204
                   }
                 ],
-                "start": 1053,
-                "end": 1081
+                "start": 1176,
+                "end": 1204
               },
               {
                 "type": "SwitchCase",
@@ -223,35 +262,35 @@
                       "type": "Literal",
                       "value": false,
                       "raw": "false",
-                      "start": 1108,
-                      "end": 1113
+                      "start": 1231,
+                      "end": 1236
                     },
-                    "start": 1101,
-                    "end": 1114
+                    "start": 1224,
+                    "end": 1237
                   }
                 ],
-                "start": 1086,
-                "end": 1114
+                "start": 1209,
+                "end": 1237
               }
             ],
             "start": 723,
-            "end": 1118
+            "end": 1241
           }
         ],
         "start": 719,
-        "end": 1120
+        "end": 1243
       },
       "expression": false,
       "start": 682,
-      "end": 1120
+      "end": 1243
     },
     {
       "type": "FunctionDeclaration",
       "id": {
         "type": "Identifier",
         "name": "isValidAlphaEscapeInClass",
-        "start": 1131,
-        "end": 1156
+        "start": 1254,
+        "end": 1279
       },
       "generator": false,
       "async": false,
@@ -259,8 +298,8 @@
         {
           "type": "Identifier",
           "name": "s",
-          "start": 1157,
-          "end": 1158
+          "start": 1280,
+          "end": 1281
         }
       ],
       "body": {
@@ -271,8 +310,8 @@
             "discriminant": {
               "type": "Identifier",
               "name": "s",
-              "start": 1172,
-              "end": 1173
+              "start": 1295,
+              "end": 1296
             },
             "cases": [
               {
@@ -281,12 +320,12 @@
                   "type": "Literal",
                   "value": "b",
                   "raw": "\"b\"",
-                  "start": 1213,
-                  "end": 1216
+                  "start": 1336,
+                  "end": 1339
                 },
                 "consequent": [],
-                "start": 1208,
-                "end": 1217
+                "start": 1331,
+                "end": 1340
               },
               {
                 "type": "SwitchCase",
@@ -294,12 +333,12 @@
                   "type": "Literal",
                   "value": "f",
                   "raw": "\"f\"",
-                  "start": 1268,
-                  "end": 1271
+                  "start": 1391,
+                  "end": 1394
                 },
                 "consequent": [],
-                "start": 1263,
-                "end": 1272
+                "start": 1386,
+                "end": 1395
               },
               {
                 "type": "SwitchCase",
@@ -307,12 +346,12 @@
                   "type": "Literal",
                   "value": "n",
                   "raw": "\"n\"",
-                  "start": 1282,
-                  "end": 1285
+                  "start": 1405,
+                  "end": 1408
                 },
                 "consequent": [],
-                "start": 1277,
-                "end": 1286
+                "start": 1400,
+                "end": 1409
               },
               {
                 "type": "SwitchCase",
@@ -320,12 +359,12 @@
                   "type": "Literal",
                   "value": "r",
                   "raw": "\"r\"",
-                  "start": 1296,
-                  "end": 1299
+                  "start": 1419,
+                  "end": 1422
                 },
                 "consequent": [],
-                "start": 1291,
-                "end": 1300
+                "start": 1414,
+                "end": 1423
               },
               {
                 "type": "SwitchCase",
@@ -333,12 +372,12 @@
                   "type": "Literal",
                   "value": "t",
                   "raw": "\"t\"",
-                  "start": 1310,
-                  "end": 1313
+                  "start": 1433,
+                  "end": 1436
                 },
                 "consequent": [],
-                "start": 1305,
-                "end": 1314
+                "start": 1428,
+                "end": 1437
               },
               {
                 "type": "SwitchCase",
@@ -346,12 +385,12 @@
                   "type": "Literal",
                   "value": "v",
                   "raw": "\"v\"",
-                  "start": 1324,
-                  "end": 1327
+                  "start": 1447,
+                  "end": 1450
                 },
                 "consequent": [],
-                "start": 1319,
-                "end": 1328
+                "start": 1442,
+                "end": 1451
               },
               {
                 "type": "SwitchCase",
@@ -359,12 +398,12 @@
                   "type": "Literal",
                   "value": "d",
                   "raw": "\"d\"",
-                  "start": 1388,
-                  "end": 1391
+                  "start": 1511,
+                  "end": 1514
                 },
                 "consequent": [],
-                "start": 1383,
-                "end": 1392
+                "start": 1506,
+                "end": 1515
               },
               {
                 "type": "SwitchCase",
@@ -372,12 +411,12 @@
                   "type": "Literal",
                   "value": "D",
                   "raw": "\"D\"",
-                  "start": 1402,
-                  "end": 1405
+                  "start": 1525,
+                  "end": 1528
                 },
                 "consequent": [],
-                "start": 1397,
-                "end": 1406
+                "start": 1520,
+                "end": 1529
               },
               {
                 "type": "SwitchCase",
@@ -385,12 +424,12 @@
                   "type": "Literal",
                   "value": "s",
                   "raw": "\"s\"",
-                  "start": 1416,
-                  "end": 1419
+                  "start": 1539,
+                  "end": 1542
                 },
                 "consequent": [],
-                "start": 1411,
-                "end": 1420
+                "start": 1534,
+                "end": 1543
               },
               {
                 "type": "SwitchCase",
@@ -398,12 +437,12 @@
                   "type": "Literal",
                   "value": "S",
                   "raw": "\"S\"",
-                  "start": 1430,
-                  "end": 1433
+                  "start": 1553,
+                  "end": 1556
                 },
                 "consequent": [],
-                "start": 1425,
-                "end": 1434
+                "start": 1548,
+                "end": 1557
               },
               {
                 "type": "SwitchCase",
@@ -411,12 +450,12 @@
                   "type": "Literal",
                   "value": "w",
                   "raw": "\"w\"",
-                  "start": 1444,
-                  "end": 1447
+                  "start": 1567,
+                  "end": 1570
                 },
                 "consequent": [],
-                "start": 1439,
-                "end": 1448
+                "start": 1562,
+                "end": 1571
               },
               {
                 "type": "SwitchCase",
@@ -424,8 +463,8 @@
                   "type": "Literal",
                   "value": "W",
                   "raw": "\"W\"",
-                  "start": 1458,
-                  "end": 1461
+                  "start": 1581,
+                  "end": 1584
                 },
                 "consequent": [
                   {
@@ -434,15 +473,15 @@
                       "type": "Literal",
                       "value": true,
                       "raw": "true",
-                      "start": 1476,
-                      "end": 1480
+                      "start": 1599,
+                      "end": 1603
                     },
-                    "start": 1469,
-                    "end": 1481
+                    "start": 1592,
+                    "end": 1604
                   }
                 ],
-                "start": 1453,
-                "end": 1481
+                "start": 1576,
+                "end": 1604
               },
               {
                 "type": "SwitchCase",
@@ -454,27 +493,27 @@
                       "type": "Literal",
                       "value": false,
                       "raw": "false",
-                      "start": 1508,
-                      "end": 1513
+                      "start": 1631,
+                      "end": 1636
                     },
-                    "start": 1501,
-                    "end": 1514
+                    "start": 1624,
+                    "end": 1637
                   }
                 ],
-                "start": 1486,
-                "end": 1514
+                "start": 1609,
+                "end": 1637
               }
             ],
-            "start": 1164,
-            "end": 1518
+            "start": 1287,
+            "end": 1641
           }
         ],
-        "start": 1160,
-        "end": 1520
+        "start": 1283,
+        "end": 1643
       },
       "expression": false,
-      "start": 1122,
-      "end": 1520
+      "start": 1245,
+      "end": 1643
     },
     {
       "type": "ForStatement",
@@ -487,41 +526,41 @@
             "id": {
               "type": "Identifier",
               "name": "cu",
-              "start": 1563,
-              "end": 1565
+              "start": 1686,
+              "end": 1688
             },
             "init": {
               "type": "Literal",
               "value": 65,
               "raw": "0x41",
-              "start": 1568,
-              "end": 1572
+              "start": 1691,
+              "end": 1695
             },
-            "start": 1563,
-            "end": 1572
+            "start": 1686,
+            "end": 1695
           }
         ],
-        "start": 1559,
-        "end": 1572
+        "start": 1682,
+        "end": 1695
       },
       "test": {
         "type": "BinaryExpression",
         "left": {
           "type": "Identifier",
           "name": "cu",
-          "start": 1582,
-          "end": 1584
+          "start": 1705,
+          "end": 1707
         },
         "operator": "<=",
         "right": {
           "type": "Literal",
           "value": 90,
           "raw": "0x5a",
-          "start": 1588,
-          "end": 1592
+          "start": 1711,
+          "end": 1715
         },
-        "start": 1582,
-        "end": 1592
+        "start": 1705,
+        "end": 1715
       },
       "update": {
         "type": "UpdateExpression",
@@ -530,11 +569,11 @@
         "argument": {
           "type": "Identifier",
           "name": "cu",
-          "start": 1604,
-          "end": 1606
+          "start": 1727,
+          "end": 1729
         },
-        "start": 1602,
-        "end": 1606
+        "start": 1725,
+        "end": 1729
       },
       "body": {
         "type": "BlockStatement",
@@ -548,8 +587,8 @@
                 "id": {
                   "type": "Identifier",
                   "name": "s",
-                  "start": 1616,
-                  "end": 1617
+                  "start": 1739,
+                  "end": 1740
                 },
                 "init": {
                   "type": "CallExpression",
@@ -558,38 +597,38 @@
                     "object": {
                       "type": "Identifier",
                       "name": "String",
-                      "start": 1620,
-                      "end": 1626
+                      "start": 1743,
+                      "end": 1749
                     },
                     "property": {
                       "type": "Identifier",
                       "name": "fromCharCode",
-                      "start": 1627,
-                      "end": 1639
+                      "start": 1750,
+                      "end": 1762
                     },
                     "optional": false,
                     "computed": false,
-                    "start": 1620,
-                    "end": 1639
+                    "start": 1743,
+                    "end": 1762
                   },
                   "arguments": [
                     {
                       "type": "Identifier",
                       "name": "cu",
-                      "start": 1640,
-                      "end": 1642
+                      "start": 1763,
+                      "end": 1765
                     }
                   ],
                   "optional": false,
-                  "start": 1620,
-                  "end": 1643
+                  "start": 1743,
+                  "end": 1766
                 },
-                "start": 1616,
-                "end": 1643
+                "start": 1739,
+                "end": 1766
               }
             ],
-            "start": 1612,
-            "end": 1644
+            "start": 1735,
+            "end": 1767
           },
           {
             "type": "IfStatement",
@@ -601,24 +640,24 @@
                 "callee": {
                   "type": "Identifier",
                   "name": "isValidAlphaEscapeInAtom",
-                  "start": 1652,
-                  "end": 1676
+                  "start": 1775,
+                  "end": 1799
                 },
                 "arguments": [
                   {
                     "type": "Identifier",
                     "name": "s",
-                    "start": 1677,
-                    "end": 1678
+                    "start": 1800,
+                    "end": 1801
                   }
                 ],
                 "optional": false,
-                "start": 1652,
-                "end": 1679
+                "start": 1775,
+                "end": 1802
               },
               "prefix": true,
-              "start": 1651,
-              "end": 1679
+              "start": 1774,
+              "end": 1802
             },
             "consequent": {
               "type": "BlockStatement",
@@ -632,26 +671,26 @@
                       "object": {
                         "type": "Identifier",
                         "name": "assert",
-                        "start": 1687,
-                        "end": 1693
+                        "start": 1810,
+                        "end": 1816
                       },
                       "property": {
                         "type": "Identifier",
                         "name": "throws",
-                        "start": 1694,
-                        "end": 1700
+                        "start": 1817,
+                        "end": 1823
                       },
                       "optional": false,
                       "computed": false,
-                      "start": 1687,
-                      "end": 1700
+                      "start": 1810,
+                      "end": 1823
                     },
                     "arguments": [
                       {
                         "type": "Identifier",
                         "name": "SyntaxError",
-                        "start": 1701,
-                        "end": 1712
+                        "start": 1824,
+                        "end": 1835
                       },
                       {
                         "type": "FunctionExpression",
@@ -669,8 +708,8 @@
                                 "callee": {
                                   "type": "Identifier",
                                   "name": "RegExp",
-                                  "start": 1733,
-                                  "end": 1739
+                                  "start": 1856,
+                                  "end": 1862
                                 },
                                 "arguments": [
                                   {
@@ -679,41 +718,41 @@
                                       "type": "Literal",
                                       "value": "\\",
                                       "raw": "\"\\\\\"",
-                                      "start": 1740,
-                                      "end": 1744
+                                      "start": 1863,
+                                      "end": 1867
                                     },
                                     "operator": "+",
                                     "right": {
                                       "type": "Identifier",
                                       "name": "s",
-                                      "start": 1747,
-                                      "end": 1748
+                                      "start": 1870,
+                                      "end": 1871
                                     },
-                                    "start": 1740,
-                                    "end": 1748
+                                    "start": 1863,
+                                    "end": 1871
                                   },
                                   {
                                     "type": "Literal",
                                     "value": "u",
                                     "raw": "\"u\"",
-                                    "start": 1750,
-                                    "end": 1753
+                                    "start": 1873,
+                                    "end": 1876
                                   }
                                 ],
                                 "optional": false,
-                                "start": 1733,
-                                "end": 1754
+                                "start": 1856,
+                                "end": 1877
                               },
-                              "start": 1733,
-                              "end": 1755
+                              "start": 1856,
+                              "end": 1878
                             }
                           ],
-                          "start": 1725,
-                          "end": 1761
+                          "start": 1848,
+                          "end": 1884
                         },
                         "expression": false,
-                        "start": 1714,
-                        "end": 1761
+                        "start": 1837,
+                        "end": 1884
                       },
                       {
                         "type": "BinaryExpression",
@@ -723,52 +762,52 @@
                             "type": "Literal",
                             "value": "IdentityEscape in AtomEscape: '",
                             "raw": "\"IdentityEscape in AtomEscape: '\"",
-                            "start": 1763,
-                            "end": 1796
+                            "start": 1886,
+                            "end": 1919
                           },
                           "operator": "+",
                           "right": {
                             "type": "Identifier",
                             "name": "s",
-                            "start": 1799,
-                            "end": 1800
+                            "start": 1922,
+                            "end": 1923
                           },
-                          "start": 1763,
-                          "end": 1800
+                          "start": 1886,
+                          "end": 1923
                         },
                         "operator": "+",
                         "right": {
                           "type": "Literal",
                           "value": "'",
                           "raw": "\"'\"",
-                          "start": 1803,
-                          "end": 1806
+                          "start": 1926,
+                          "end": 1929
                         },
-                        "start": 1763,
-                        "end": 1806
+                        "start": 1886,
+                        "end": 1929
                       }
                     ],
                     "optional": false,
-                    "start": 1687,
-                    "end": 1807
+                    "start": 1810,
+                    "end": 1930
                   },
-                  "start": 1687,
-                  "end": 1808
+                  "start": 1810,
+                  "end": 1931
                 }
               ],
-              "start": 1681,
-              "end": 1812
+              "start": 1804,
+              "end": 1935
             },
             "alternate": null,
-            "start": 1647,
-            "end": 1812
+            "start": 1770,
+            "end": 1935
           }
         ],
-        "start": 1608,
-        "end": 1814
+        "start": 1731,
+        "end": 1937
       },
-      "start": 1554,
-      "end": 1814
+      "start": 1677,
+      "end": 1937
     },
     {
       "type": "ForStatement",
@@ -781,41 +820,41 @@
             "id": {
               "type": "Identifier",
               "name": "cu",
-              "start": 1824,
-              "end": 1826
+              "start": 1947,
+              "end": 1949
             },
             "init": {
               "type": "Literal",
               "value": 97,
               "raw": "0x61",
-              "start": 1829,
-              "end": 1833
+              "start": 1952,
+              "end": 1956
             },
-            "start": 1824,
-            "end": 1833
+            "start": 1947,
+            "end": 1956
           }
         ],
-        "start": 1820,
-        "end": 1833
+        "start": 1943,
+        "end": 1956
       },
       "test": {
         "type": "BinaryExpression",
         "left": {
           "type": "Identifier",
           "name": "cu",
-          "start": 1843,
-          "end": 1845
+          "start": 1966,
+          "end": 1968
         },
         "operator": "<=",
         "right": {
           "type": "Literal",
           "value": 122,
           "raw": "0x7a",
-          "start": 1849,
-          "end": 1853
+          "start": 1972,
+          "end": 1976
         },
-        "start": 1843,
-        "end": 1853
+        "start": 1966,
+        "end": 1976
       },
       "update": {
         "type": "UpdateExpression",
@@ -824,11 +863,11 @@
         "argument": {
           "type": "Identifier",
           "name": "cu",
-          "start": 1865,
-          "end": 1867
+          "start": 1988,
+          "end": 1990
         },
-        "start": 1863,
-        "end": 1867
+        "start": 1986,
+        "end": 1990
       },
       "body": {
         "type": "BlockStatement",
@@ -842,8 +881,8 @@
                 "id": {
                   "type": "Identifier",
                   "name": "s",
-                  "start": 1877,
-                  "end": 1878
+                  "start": 2000,
+                  "end": 2001
                 },
                 "init": {
                   "type": "CallExpression",
@@ -852,38 +891,38 @@
                     "object": {
                       "type": "Identifier",
                       "name": "String",
-                      "start": 1881,
-                      "end": 1887
+                      "start": 2004,
+                      "end": 2010
                     },
                     "property": {
                       "type": "Identifier",
                       "name": "fromCharCode",
-                      "start": 1888,
-                      "end": 1900
+                      "start": 2011,
+                      "end": 2023
                     },
                     "optional": false,
                     "computed": false,
-                    "start": 1881,
-                    "end": 1900
+                    "start": 2004,
+                    "end": 2023
                   },
                   "arguments": [
                     {
                       "type": "Identifier",
                       "name": "cu",
-                      "start": 1901,
-                      "end": 1903
+                      "start": 2024,
+                      "end": 2026
                     }
                   ],
                   "optional": false,
-                  "start": 1881,
-                  "end": 1904
+                  "start": 2004,
+                  "end": 2027
                 },
-                "start": 1877,
-                "end": 1904
+                "start": 2000,
+                "end": 2027
               }
             ],
-            "start": 1873,
-            "end": 1905
+            "start": 1996,
+            "end": 2028
           },
           {
             "type": "IfStatement",
@@ -895,24 +934,24 @@
                 "callee": {
                   "type": "Identifier",
                   "name": "isValidAlphaEscapeInAtom",
-                  "start": 1913,
-                  "end": 1937
+                  "start": 2036,
+                  "end": 2060
                 },
                 "arguments": [
                   {
                     "type": "Identifier",
                     "name": "s",
-                    "start": 1938,
-                    "end": 1939
+                    "start": 2061,
+                    "end": 2062
                   }
                 ],
                 "optional": false,
-                "start": 1913,
-                "end": 1940
+                "start": 2036,
+                "end": 2063
               },
               "prefix": true,
-              "start": 1912,
-              "end": 1940
+              "start": 2035,
+              "end": 2063
             },
             "consequent": {
               "type": "BlockStatement",
@@ -926,26 +965,26 @@
                       "object": {
                         "type": "Identifier",
                         "name": "assert",
-                        "start": 1948,
-                        "end": 1954
+                        "start": 2071,
+                        "end": 2077
                       },
                       "property": {
                         "type": "Identifier",
                         "name": "throws",
-                        "start": 1955,
-                        "end": 1961
+                        "start": 2078,
+                        "end": 2084
                       },
                       "optional": false,
                       "computed": false,
-                      "start": 1948,
-                      "end": 1961
+                      "start": 2071,
+                      "end": 2084
                     },
                     "arguments": [
                       {
                         "type": "Identifier",
                         "name": "SyntaxError",
-                        "start": 1962,
-                        "end": 1973
+                        "start": 2085,
+                        "end": 2096
                       },
                       {
                         "type": "FunctionExpression",
@@ -963,8 +1002,8 @@
                                 "callee": {
                                   "type": "Identifier",
                                   "name": "RegExp",
-                                  "start": 1994,
-                                  "end": 2000
+                                  "start": 2117,
+                                  "end": 2123
                                 },
                                 "arguments": [
                                   {
@@ -973,41 +1012,41 @@
                                       "type": "Literal",
                                       "value": "\\",
                                       "raw": "\"\\\\\"",
-                                      "start": 2001,
-                                      "end": 2005
+                                      "start": 2124,
+                                      "end": 2128
                                     },
                                     "operator": "+",
                                     "right": {
                                       "type": "Identifier",
                                       "name": "s",
-                                      "start": 2008,
-                                      "end": 2009
+                                      "start": 2131,
+                                      "end": 2132
                                     },
-                                    "start": 2001,
-                                    "end": 2009
+                                    "start": 2124,
+                                    "end": 2132
                                   },
                                   {
                                     "type": "Literal",
                                     "value": "u",
                                     "raw": "\"u\"",
-                                    "start": 2011,
-                                    "end": 2014
+                                    "start": 2134,
+                                    "end": 2137
                                   }
                                 ],
                                 "optional": false,
-                                "start": 1994,
-                                "end": 2015
+                                "start": 2117,
+                                "end": 2138
                               },
-                              "start": 1994,
-                              "end": 2016
+                              "start": 2117,
+                              "end": 2139
                             }
                           ],
-                          "start": 1986,
-                          "end": 2022
+                          "start": 2109,
+                          "end": 2145
                         },
                         "expression": false,
-                        "start": 1975,
-                        "end": 2022
+                        "start": 2098,
+                        "end": 2145
                       },
                       {
                         "type": "BinaryExpression",
@@ -1017,52 +1056,52 @@
                             "type": "Literal",
                             "value": "IdentityEscape in AtomEscape: '",
                             "raw": "\"IdentityEscape in AtomEscape: '\"",
-                            "start": 2024,
-                            "end": 2057
+                            "start": 2147,
+                            "end": 2180
                           },
                           "operator": "+",
                           "right": {
                             "type": "Identifier",
                             "name": "s",
-                            "start": 2060,
-                            "end": 2061
+                            "start": 2183,
+                            "end": 2184
                           },
-                          "start": 2024,
-                          "end": 2061
+                          "start": 2147,
+                          "end": 2184
                         },
                         "operator": "+",
                         "right": {
                           "type": "Literal",
                           "value": "'",
                           "raw": "\"'\"",
-                          "start": 2064,
-                          "end": 2067
+                          "start": 2187,
+                          "end": 2190
                         },
-                        "start": 2024,
-                        "end": 2067
+                        "start": 2147,
+                        "end": 2190
                       }
                     ],
                     "optional": false,
-                    "start": 1948,
-                    "end": 2068
+                    "start": 2071,
+                    "end": 2191
                   },
-                  "start": 1948,
-                  "end": 2069
+                  "start": 2071,
+                  "end": 2192
                 }
               ],
-              "start": 1942,
-              "end": 2073
+              "start": 2065,
+              "end": 2196
             },
             "alternate": null,
-            "start": 1908,
-            "end": 2073
+            "start": 2031,
+            "end": 2196
           }
         ],
-        "start": 1869,
-        "end": 2075
+        "start": 1992,
+        "end": 2198
       },
-      "start": 1815,
-      "end": 2075
+      "start": 1938,
+      "end": 2198
     },
     {
       "type": "ForStatement",
@@ -1075,41 +1114,41 @@
             "id": {
               "type": "Identifier",
               "name": "cu",
-              "start": 2120,
-              "end": 2122
+              "start": 2243,
+              "end": 2245
             },
             "init": {
               "type": "Literal",
               "value": 65,
               "raw": "0x41",
-              "start": 2125,
-              "end": 2129
+              "start": 2248,
+              "end": 2252
             },
-            "start": 2120,
-            "end": 2129
+            "start": 2243,
+            "end": 2252
           }
         ],
-        "start": 2116,
-        "end": 2129
+        "start": 2239,
+        "end": 2252
       },
       "test": {
         "type": "BinaryExpression",
         "left": {
           "type": "Identifier",
           "name": "cu",
-          "start": 2139,
-          "end": 2141
+          "start": 2262,
+          "end": 2264
         },
         "operator": "<=",
         "right": {
           "type": "Literal",
           "value": 90,
           "raw": "0x5a",
-          "start": 2145,
-          "end": 2149
+          "start": 2268,
+          "end": 2272
         },
-        "start": 2139,
-        "end": 2149
+        "start": 2262,
+        "end": 2272
       },
       "update": {
         "type": "UpdateExpression",
@@ -1118,11 +1157,11 @@
         "argument": {
           "type": "Identifier",
           "name": "cu",
-          "start": 2161,
-          "end": 2163
+          "start": 2284,
+          "end": 2286
         },
-        "start": 2159,
-        "end": 2163
+        "start": 2282,
+        "end": 2286
       },
       "body": {
         "type": "BlockStatement",
@@ -1136,8 +1175,8 @@
                 "id": {
                   "type": "Identifier",
                   "name": "s",
-                  "start": 2173,
-                  "end": 2174
+                  "start": 2296,
+                  "end": 2297
                 },
                 "init": {
                   "type": "CallExpression",
@@ -1146,38 +1185,38 @@
                     "object": {
                       "type": "Identifier",
                       "name": "String",
-                      "start": 2177,
-                      "end": 2183
+                      "start": 2300,
+                      "end": 2306
                     },
                     "property": {
                       "type": "Identifier",
                       "name": "fromCharCode",
-                      "start": 2184,
-                      "end": 2196
+                      "start": 2307,
+                      "end": 2319
                     },
                     "optional": false,
                     "computed": false,
-                    "start": 2177,
-                    "end": 2196
+                    "start": 2300,
+                    "end": 2319
                   },
                   "arguments": [
                     {
                       "type": "Identifier",
                       "name": "cu",
-                      "start": 2197,
-                      "end": 2199
+                      "start": 2320,
+                      "end": 2322
                     }
                   ],
                   "optional": false,
-                  "start": 2177,
-                  "end": 2200
+                  "start": 2300,
+                  "end": 2323
                 },
-                "start": 2173,
-                "end": 2200
+                "start": 2296,
+                "end": 2323
               }
             ],
-            "start": 2169,
-            "end": 2201
+            "start": 2292,
+            "end": 2324
           },
           {
             "type": "IfStatement",
@@ -1189,24 +1228,24 @@
                 "callee": {
                   "type": "Identifier",
                   "name": "isValidAlphaEscapeInClass",
-                  "start": 2209,
-                  "end": 2234
+                  "start": 2332,
+                  "end": 2357
                 },
                 "arguments": [
                   {
                     "type": "Identifier",
                     "name": "s",
-                    "start": 2235,
-                    "end": 2236
+                    "start": 2358,
+                    "end": 2359
                   }
                 ],
                 "optional": false,
-                "start": 2209,
-                "end": 2237
+                "start": 2332,
+                "end": 2360
               },
               "prefix": true,
-              "start": 2208,
-              "end": 2237
+              "start": 2331,
+              "end": 2360
             },
             "consequent": {
               "type": "BlockStatement",
@@ -1220,26 +1259,26 @@
                       "object": {
                         "type": "Identifier",
                         "name": "assert",
-                        "start": 2245,
-                        "end": 2251
+                        "start": 2368,
+                        "end": 2374
                       },
                       "property": {
                         "type": "Identifier",
                         "name": "throws",
-                        "start": 2252,
-                        "end": 2258
+                        "start": 2375,
+                        "end": 2381
                       },
                       "optional": false,
                       "computed": false,
-                      "start": 2245,
-                      "end": 2258
+                      "start": 2368,
+                      "end": 2381
                     },
                     "arguments": [
                       {
                         "type": "Identifier",
                         "name": "SyntaxError",
-                        "start": 2259,
-                        "end": 2270
+                        "start": 2382,
+                        "end": 2393
                       },
                       {
                         "type": "FunctionExpression",
@@ -1257,8 +1296,8 @@
                                 "callee": {
                                   "type": "Identifier",
                                   "name": "RegExp",
-                                  "start": 2291,
-                                  "end": 2297
+                                  "start": 2414,
+                                  "end": 2420
                                 },
                                 "arguments": [
                                   {
@@ -1269,52 +1308,52 @@
                                         "type": "Literal",
                                         "value": "[\\",
                                         "raw": "\"[\\\\\"",
-                                        "start": 2298,
-                                        "end": 2303
+                                        "start": 2421,
+                                        "end": 2426
                                       },
                                       "operator": "+",
                                       "right": {
                                         "type": "Identifier",
                                         "name": "s",
-                                        "start": 2306,
-                                        "end": 2307
+                                        "start": 2429,
+                                        "end": 2430
                                       },
-                                      "start": 2298,
-                                      "end": 2307
+                                      "start": 2421,
+                                      "end": 2430
                                     },
                                     "operator": "+",
                                     "right": {
                                       "type": "Literal",
                                       "value": "]",
                                       "raw": "\"]\"",
-                                      "start": 2310,
-                                      "end": 2313
+                                      "start": 2433,
+                                      "end": 2436
                                     },
-                                    "start": 2298,
-                                    "end": 2313
+                                    "start": 2421,
+                                    "end": 2436
                                   },
                                   {
                                     "type": "Literal",
                                     "value": "u",
                                     "raw": "\"u\"",
-                                    "start": 2315,
-                                    "end": 2318
+                                    "start": 2438,
+                                    "end": 2441
                                   }
                                 ],
                                 "optional": false,
-                                "start": 2291,
-                                "end": 2319
+                                "start": 2414,
+                                "end": 2442
                               },
-                              "start": 2291,
-                              "end": 2320
+                              "start": 2414,
+                              "end": 2443
                             }
                           ],
-                          "start": 2283,
-                          "end": 2326
+                          "start": 2406,
+                          "end": 2449
                         },
                         "expression": false,
-                        "start": 2272,
-                        "end": 2326
+                        "start": 2395,
+                        "end": 2449
                       },
                       {
                         "type": "BinaryExpression",
@@ -1324,52 +1363,52 @@
                             "type": "Literal",
                             "value": "IdentityEscape in ClassEscape: '",
                             "raw": "\"IdentityEscape in ClassEscape: '\"",
-                            "start": 2328,
-                            "end": 2362
+                            "start": 2451,
+                            "end": 2485
                           },
                           "operator": "+",
                           "right": {
                             "type": "Identifier",
                             "name": "s",
-                            "start": 2365,
-                            "end": 2366
+                            "start": 2488,
+                            "end": 2489
                           },
-                          "start": 2328,
-                          "end": 2366
+                          "start": 2451,
+                          "end": 2489
                         },
                         "operator": "+",
                         "right": {
                           "type": "Literal",
                           "value": "'",
                           "raw": "\"'\"",
-                          "start": 2369,
-                          "end": 2372
+                          "start": 2492,
+                          "end": 2495
                         },
-                        "start": 2328,
-                        "end": 2372
+                        "start": 2451,
+                        "end": 2495
                       }
                     ],
                     "optional": false,
-                    "start": 2245,
-                    "end": 2373
+                    "start": 2368,
+                    "end": 2496
                   },
-                  "start": 2245,
-                  "end": 2374
+                  "start": 2368,
+                  "end": 2497
                 }
               ],
-              "start": 2239,
-              "end": 2378
+              "start": 2362,
+              "end": 2501
             },
             "alternate": null,
-            "start": 2204,
-            "end": 2378
+            "start": 2327,
+            "end": 2501
           }
         ],
-        "start": 2165,
-        "end": 2380
+        "start": 2288,
+        "end": 2503
       },
-      "start": 2111,
-      "end": 2380
+      "start": 2234,
+      "end": 2503
     },
     {
       "type": "ForStatement",
@@ -1382,41 +1421,41 @@
             "id": {
               "type": "Identifier",
               "name": "cu",
-              "start": 2390,
-              "end": 2392
+              "start": 2513,
+              "end": 2515
             },
             "init": {
               "type": "Literal",
               "value": 97,
               "raw": "0x61",
-              "start": 2395,
-              "end": 2399
+              "start": 2518,
+              "end": 2522
             },
-            "start": 2390,
-            "end": 2399
+            "start": 2513,
+            "end": 2522
           }
         ],
-        "start": 2386,
-        "end": 2399
+        "start": 2509,
+        "end": 2522
       },
       "test": {
         "type": "BinaryExpression",
         "left": {
           "type": "Identifier",
           "name": "cu",
-          "start": 2409,
-          "end": 2411
+          "start": 2532,
+          "end": 2534
         },
         "operator": "<=",
         "right": {
           "type": "Literal",
           "value": 122,
           "raw": "0x7a",
-          "start": 2415,
-          "end": 2419
+          "start": 2538,
+          "end": 2542
         },
-        "start": 2409,
-        "end": 2419
+        "start": 2532,
+        "end": 2542
       },
       "update": {
         "type": "UpdateExpression",
@@ -1425,11 +1464,11 @@
         "argument": {
           "type": "Identifier",
           "name": "cu",
-          "start": 2431,
-          "end": 2433
+          "start": 2554,
+          "end": 2556
         },
-        "start": 2429,
-        "end": 2433
+        "start": 2552,
+        "end": 2556
       },
       "body": {
         "type": "BlockStatement",
@@ -1443,8 +1482,8 @@
                 "id": {
                   "type": "Identifier",
                   "name": "s",
-                  "start": 2443,
-                  "end": 2444
+                  "start": 2566,
+                  "end": 2567
                 },
                 "init": {
                   "type": "CallExpression",
@@ -1453,38 +1492,38 @@
                     "object": {
                       "type": "Identifier",
                       "name": "String",
-                      "start": 2447,
-                      "end": 2453
+                      "start": 2570,
+                      "end": 2576
                     },
                     "property": {
                       "type": "Identifier",
                       "name": "fromCharCode",
-                      "start": 2454,
-                      "end": 2466
+                      "start": 2577,
+                      "end": 2589
                     },
                     "optional": false,
                     "computed": false,
-                    "start": 2447,
-                    "end": 2466
+                    "start": 2570,
+                    "end": 2589
                   },
                   "arguments": [
                     {
                       "type": "Identifier",
                       "name": "cu",
-                      "start": 2467,
-                      "end": 2469
+                      "start": 2590,
+                      "end": 2592
                     }
                   ],
                   "optional": false,
-                  "start": 2447,
-                  "end": 2470
+                  "start": 2570,
+                  "end": 2593
                 },
-                "start": 2443,
-                "end": 2470
+                "start": 2566,
+                "end": 2593
               }
             ],
-            "start": 2439,
-            "end": 2471
+            "start": 2562,
+            "end": 2594
           },
           {
             "type": "IfStatement",
@@ -1496,24 +1535,24 @@
                 "callee": {
                   "type": "Identifier",
                   "name": "isValidAlphaEscapeInClass",
-                  "start": 2479,
-                  "end": 2504
+                  "start": 2602,
+                  "end": 2627
                 },
                 "arguments": [
                   {
                     "type": "Identifier",
                     "name": "s",
-                    "start": 2505,
-                    "end": 2506
+                    "start": 2628,
+                    "end": 2629
                   }
                 ],
                 "optional": false,
-                "start": 2479,
-                "end": 2507
+                "start": 2602,
+                "end": 2630
               },
               "prefix": true,
-              "start": 2478,
-              "end": 2507
+              "start": 2601,
+              "end": 2630
             },
             "consequent": {
               "type": "BlockStatement",
@@ -1527,26 +1566,26 @@
                       "object": {
                         "type": "Identifier",
                         "name": "assert",
-                        "start": 2515,
-                        "end": 2521
+                        "start": 2638,
+                        "end": 2644
                       },
                       "property": {
                         "type": "Identifier",
                         "name": "throws",
-                        "start": 2522,
-                        "end": 2528
+                        "start": 2645,
+                        "end": 2651
                       },
                       "optional": false,
                       "computed": false,
-                      "start": 2515,
-                      "end": 2528
+                      "start": 2638,
+                      "end": 2651
                     },
                     "arguments": [
                       {
                         "type": "Identifier",
                         "name": "SyntaxError",
-                        "start": 2529,
-                        "end": 2540
+                        "start": 2652,
+                        "end": 2663
                       },
                       {
                         "type": "FunctionExpression",
@@ -1564,8 +1603,8 @@
                                 "callee": {
                                   "type": "Identifier",
                                   "name": "RegExp",
-                                  "start": 2561,
-                                  "end": 2567
+                                  "start": 2684,
+                                  "end": 2690
                                 },
                                 "arguments": [
                                   {
@@ -1576,52 +1615,52 @@
                                         "type": "Literal",
                                         "value": "[\\",
                                         "raw": "\"[\\\\\"",
-                                        "start": 2568,
-                                        "end": 2573
+                                        "start": 2691,
+                                        "end": 2696
                                       },
                                       "operator": "+",
                                       "right": {
                                         "type": "Identifier",
                                         "name": "s",
-                                        "start": 2576,
-                                        "end": 2577
+                                        "start": 2699,
+                                        "end": 2700
                                       },
-                                      "start": 2568,
-                                      "end": 2577
+                                      "start": 2691,
+                                      "end": 2700
                                     },
                                     "operator": "+",
                                     "right": {
                                       "type": "Literal",
                                       "value": "]",
                                       "raw": "\"]\"",
-                                      "start": 2580,
-                                      "end": 2583
+                                      "start": 2703,
+                                      "end": 2706
                                     },
-                                    "start": 2568,
-                                    "end": 2583
+                                    "start": 2691,
+                                    "end": 2706
                                   },
                                   {
                                     "type": "Literal",
                                     "value": "u",
                                     "raw": "\"u\"",
-                                    "start": 2585,
-                                    "end": 2588
+                                    "start": 2708,
+                                    "end": 2711
                                   }
                                 ],
                                 "optional": false,
-                                "start": 2561,
-                                "end": 2589
+                                "start": 2684,
+                                "end": 2712
                               },
-                              "start": 2561,
-                              "end": 2590
+                              "start": 2684,
+                              "end": 2713
                             }
                           ],
-                          "start": 2553,
-                          "end": 2596
+                          "start": 2676,
+                          "end": 2719
                         },
                         "expression": false,
-                        "start": 2542,
-                        "end": 2596
+                        "start": 2665,
+                        "end": 2719
                       },
                       {
                         "type": "BinaryExpression",
@@ -1631,56 +1670,56 @@
                             "type": "Literal",
                             "value": "IdentityEscape in ClassEscape: '",
                             "raw": "\"IdentityEscape in ClassEscape: '\"",
-                            "start": 2598,
-                            "end": 2632
+                            "start": 2721,
+                            "end": 2755
                           },
                           "operator": "+",
                           "right": {
                             "type": "Identifier",
                             "name": "s",
-                            "start": 2635,
-                            "end": 2636
+                            "start": 2758,
+                            "end": 2759
                           },
-                          "start": 2598,
-                          "end": 2636
+                          "start": 2721,
+                          "end": 2759
                         },
                         "operator": "+",
                         "right": {
                           "type": "Literal",
                           "value": "'",
                           "raw": "\"'\"",
-                          "start": 2639,
-                          "end": 2642
+                          "start": 2762,
+                          "end": 2765
                         },
-                        "start": 2598,
-                        "end": 2642
+                        "start": 2721,
+                        "end": 2765
                       }
                     ],
                     "optional": false,
-                    "start": 2515,
-                    "end": 2643
+                    "start": 2638,
+                    "end": 2766
                   },
-                  "start": 2515,
-                  "end": 2644
+                  "start": 2638,
+                  "end": 2767
                 }
               ],
-              "start": 2509,
-              "end": 2648
+              "start": 2632,
+              "end": 2771
             },
             "alternate": null,
-            "start": 2474,
-            "end": 2648
+            "start": 2597,
+            "end": 2771
           }
         ],
-        "start": 2435,
-        "end": 2650
+        "start": 2558,
+        "end": 2773
       },
-      "start": 2381,
-      "end": 2650
+      "start": 2504,
+      "end": 2773
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 2651
+  "end": 2774
 }

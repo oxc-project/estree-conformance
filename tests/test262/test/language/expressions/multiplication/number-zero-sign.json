@@ -1,0 +1,169 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 568,
+            "end": 574
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 575,
+            "end": 584
+          },
+          "optional": false,
+          "computed": false,
+          "start": 568,
+          "end": 584
+        },
+        "arguments": [
+          {
+            "type": "BinaryExpression",
+            "left": {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "start": 585,
+              "end": 586
+            },
+            "operator": "*",
+            "right": {
+              "type": "UnaryExpression",
+              "operator": "-",
+              "argument": {
+                "type": "Literal",
+                "value": 5,
+                "raw": "5",
+                "start": 590,
+                "end": 591
+              },
+              "prefix": true,
+              "start": 589,
+              "end": 591
+            },
+            "start": 585,
+            "end": 591
+          },
+          {
+            "type": "UnaryExpression",
+            "operator": "-",
+            "argument": {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "start": 594,
+              "end": 595
+            },
+            "prefix": true,
+            "start": 593,
+            "end": 595
+          },
+          {
+            "type": "Literal",
+            "value": "A positive zero multiplied by a negative number is negative zero",
+            "raw": "\"A positive zero multiplied by a negative number is negative zero\"",
+            "start": 597,
+            "end": 663
+          }
+        ],
+        "optional": false,
+        "start": 568,
+        "end": 664
+      },
+      "start": 568,
+      "end": 665
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 666,
+            "end": 672
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 673,
+            "end": 682
+          },
+          "optional": false,
+          "computed": false,
+          "start": 666,
+          "end": 682
+        },
+        "arguments": [
+          {
+            "type": "BinaryExpression",
+            "left": {
+              "type": "UnaryExpression",
+              "operator": "-",
+              "argument": {
+                "type": "Literal",
+                "value": 5,
+                "raw": "5",
+                "start": 684,
+                "end": 685
+              },
+              "prefix": true,
+              "start": 683,
+              "end": 685
+            },
+            "operator": "*",
+            "right": {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "start": 688,
+              "end": 689
+            },
+            "start": 683,
+            "end": 689
+          },
+          {
+            "type": "UnaryExpression",
+            "operator": "-",
+            "argument": {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "start": 692,
+              "end": 693
+            },
+            "prefix": true,
+            "start": 691,
+            "end": 693
+          },
+          {
+            "type": "Literal",
+            "value": "A negative number multiplied by a positive zero is negative zero",
+            "raw": "\"A negative number multiplied by a positive zero is negative zero\"",
+            "start": 695,
+            "end": 761
+          }
+        ],
+        "optional": false,
+        "start": 666,
+        "end": 762
+      },
+      "start": 666,
+      "end": 763
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 764
+}

@@ -1,0 +1,44 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "asyncTest",
+          "start": 264,
+          "end": 273
+        },
+        "arguments": [
+          {
+            "type": "FunctionExpression",
+            "id": null,
+            "generator": false,
+            "async": true,
+            "params": [],
+            "body": {
+              "type": "BlockStatement",
+              "body": [],
+              "start": 292,
+              "end": 294
+            },
+            "expression": false,
+            "start": 274,
+            "end": 294
+          }
+        ],
+        "optional": false,
+        "start": 264,
+        "end": 295
+      },
+      "start": 264,
+      "end": 296
+    }
+  ],
+  "sourceType": "module",
+  "hashbang": null,
+  "start": 0,
+  "end": 297
+}

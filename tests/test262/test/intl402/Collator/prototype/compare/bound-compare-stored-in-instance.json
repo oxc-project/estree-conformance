@@ -1,0 +1,322 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "collator",
+            "start": 536,
+            "end": 544
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Intl",
+                "start": 551,
+                "end": 555
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "Collator",
+                "start": 556,
+                "end": 564
+              },
+              "optional": false,
+              "computed": false,
+              "start": 551,
+              "end": 564
+            },
+            "arguments": [],
+            "start": 547,
+            "end": 566
+          },
+          "start": 536,
+          "end": 566
+        }
+      ],
+      "start": 532,
+      "end": 567
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "compare",
+            "start": 572,
+            "end": 579
+          },
+          "init": {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "collator",
+              "start": 582,
+              "end": 590
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "compare",
+              "start": 591,
+              "end": 598
+            },
+            "optional": false,
+            "computed": false,
+            "start": 582,
+            "end": 598
+          },
+          "start": 572,
+          "end": 598
+        }
+      ],
+      "start": 568,
+      "end": 599
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 601,
+            "end": 607
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 608,
+            "end": 617
+          },
+          "optional": false,
+          "computed": false,
+          "start": 601,
+          "end": 617
+        },
+        "arguments": [
+          {
+            "type": "UnaryExpression",
+            "operator": "typeof",
+            "argument": {
+              "type": "Identifier",
+              "name": "compare",
+              "start": 628,
+              "end": 635
+            },
+            "prefix": true,
+            "start": 621,
+            "end": 635
+          },
+          {
+            "type": "Literal",
+            "value": "function",
+            "raw": "\"function\"",
+            "start": 639,
+            "end": 649
+          },
+          {
+            "type": "Literal",
+            "value": "compare getter returns a function object",
+            "raw": "\"compare getter returns a function object\"",
+            "start": 653,
+            "end": 695
+          }
+        ],
+        "optional": false,
+        "start": 601,
+        "end": 697
+      },
+      "start": 601,
+      "end": 698
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 700,
+            "end": 706
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 707,
+            "end": 716
+          },
+          "optional": false,
+          "computed": false,
+          "start": 700,
+          "end": 716
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "collator",
+              "start": 720,
+              "end": 728
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "compare",
+              "start": 729,
+              "end": 736
+            },
+            "optional": false,
+            "computed": false,
+            "start": 720,
+            "end": 736
+          },
+          {
+            "type": "Identifier",
+            "name": "compare",
+            "start": 740,
+            "end": 747
+          },
+          {
+            "type": "Literal",
+            "value": "compare getter returns the same bound compare function",
+            "raw": "\"compare getter returns the same bound compare function\"",
+            "start": 751,
+            "end": 807
+          }
+        ],
+        "optional": false,
+        "start": 700,
+        "end": 809
+      },
+      "start": 700,
+      "end": 810
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "otherCollator",
+            "start": 816,
+            "end": 829
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Intl",
+                "start": 836,
+                "end": 840
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "Collator",
+                "start": 841,
+                "end": 849
+              },
+              "optional": false,
+              "computed": false,
+              "start": 836,
+              "end": 849
+            },
+            "arguments": [],
+            "start": 832,
+            "end": 851
+          },
+          "start": 816,
+          "end": 851
+        }
+      ],
+      "start": 812,
+      "end": 852
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 854,
+            "end": 860
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "notSameValue",
+            "start": 861,
+            "end": 873
+          },
+          "optional": false,
+          "computed": false,
+          "start": 854,
+          "end": 873
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "otherCollator",
+              "start": 877,
+              "end": 890
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "compare",
+              "start": 891,
+              "end": 898
+            },
+            "optional": false,
+            "computed": false,
+            "start": 877,
+            "end": 898
+          },
+          {
+            "type": "Identifier",
+            "name": "compare",
+            "start": 902,
+            "end": 909
+          },
+          {
+            "type": "Literal",
+            "value": "compare functions are bound to a single collator",
+            "raw": "\"compare functions are bound to a single collator\"",
+            "start": 913,
+            "end": 963
+          }
+        ],
+        "optional": false,
+        "start": 854,
+        "end": 965
+      },
+      "start": 854,
+      "end": 966
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 967
+}

@@ -1302,12 +1302,333 @@
       "end": 1806
     },
     {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 1808,
+            "end": 1814
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 1815,
+            "end": 1824
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1808,
+          "end": 1824
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Atomics",
+                "start": 1828,
+                "end": 1835
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "isLockFree",
+                "start": 1836,
+                "end": 1846
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1828,
+              "end": 1846
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 2.1,
+                "raw": "2.1",
+                "start": 1847,
+                "end": 1850
+              }
+            ],
+            "optional": false,
+            "start": 1828,
+            "end": 1851
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Atomics",
+                "start": 1855,
+                "end": 1862
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "isLockFree",
+                "start": 1863,
+                "end": 1873
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1855,
+              "end": 1873
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 2,
+                "raw": "2",
+                "start": 1874,
+                "end": 1875
+              }
+            ],
+            "optional": false,
+            "start": 1855,
+            "end": 1876
+          },
+          {
+            "type": "Literal",
+            "value": "Atomics.isLockFree(2.1) returns Atomics.isLockFree(2)",
+            "raw": "'Atomics.isLockFree(2.1) returns Atomics.isLockFree(2)'",
+            "start": 1880,
+            "end": 1935
+          }
+        ],
+        "optional": false,
+        "start": 1808,
+        "end": 1937
+      },
+      "start": 1808,
+      "end": 1938
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 1939,
+            "end": 1945
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 1946,
+            "end": 1955
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1939,
+          "end": 1955
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Atomics",
+                "start": 1959,
+                "end": 1966
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "isLockFree",
+                "start": 1967,
+                "end": 1977
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1959,
+              "end": 1977
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 2.9,
+                "raw": "2.9",
+                "start": 1978,
+                "end": 1981
+              }
+            ],
+            "optional": false,
+            "start": 1959,
+            "end": 1982
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Atomics",
+                "start": 1986,
+                "end": 1993
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "isLockFree",
+                "start": 1994,
+                "end": 2004
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1986,
+              "end": 2004
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 2,
+                "raw": "2",
+                "start": 2005,
+                "end": 2006
+              }
+            ],
+            "optional": false,
+            "start": 1986,
+            "end": 2007
+          },
+          {
+            "type": "Literal",
+            "value": "Atomics.isLockFree(2.9) returns Atomics.isLockFree(2)",
+            "raw": "'Atomics.isLockFree(2.9) returns Atomics.isLockFree(2)'",
+            "start": 2011,
+            "end": 2066
+          }
+        ],
+        "optional": false,
+        "start": 1939,
+        "end": 2068
+      },
+      "start": 1939,
+      "end": 2069
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 2070,
+            "end": 2076
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 2077,
+            "end": 2086
+          },
+          "optional": false,
+          "computed": false,
+          "start": 2070,
+          "end": 2086
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Atomics",
+                "start": 2090,
+                "end": 2097
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "isLockFree",
+                "start": 2098,
+                "end": 2108
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2090,
+              "end": 2108
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 4.5,
+                "raw": "4.5",
+                "start": 2109,
+                "end": 2112
+              }
+            ],
+            "optional": false,
+            "start": 2090,
+            "end": 2113
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Atomics",
+                "start": 2117,
+                "end": 2124
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "isLockFree",
+                "start": 2125,
+                "end": 2135
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2117,
+              "end": 2135
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 4,
+                "raw": "4",
+                "start": 2136,
+                "end": 2137
+              }
+            ],
+            "optional": false,
+            "start": 2117,
+            "end": 2138
+          },
+          {
+            "type": "Literal",
+            "value": "Atomics.isLockFree(4.5) returns Atomics.isLockFree(4)",
+            "raw": "'Atomics.isLockFree(4.5) returns Atomics.isLockFree(4)'",
+            "start": 2142,
+            "end": 2197
+          }
+        ],
+        "optional": false,
+        "start": 2070,
+        "end": 2199
+      },
+      "start": 2070,
+      "end": 2200
+    },
+    {
       "type": "FunctionDeclaration",
       "id": {
         "type": "Identifier",
         "name": "hide",
-        "start": 1817,
-        "end": 1821
+        "start": 2211,
+        "end": 2215
       },
       "generator": false,
       "async": false,
@@ -1315,14 +1636,14 @@
         {
           "type": "Identifier",
           "name": "k",
-          "start": 1822,
-          "end": 1823
+          "start": 2216,
+          "end": 2217
         },
         {
           "type": "Identifier",
           "name": "x",
-          "start": 1825,
-          "end": 1826
+          "start": 2219,
+          "end": 2220
         }
       ],
       "body": {
@@ -1333,8 +1654,8 @@
             "test": {
               "type": "Identifier",
               "name": "k",
-              "start": 1836,
-              "end": 1837
+              "start": 2230,
+              "end": 2231
             },
             "consequent": {
               "type": "BlockStatement",
@@ -1348,8 +1669,8 @@
                       "callee": {
                         "type": "Identifier",
                         "name": "hide",
-                        "start": 1852,
-                        "end": 1856
+                        "start": 2246,
+                        "end": 2250
                       },
                       "arguments": [
                         {
@@ -1357,51 +1678,51 @@
                           "left": {
                             "type": "Identifier",
                             "name": "k",
-                            "start": 1857,
-                            "end": 1858
+                            "start": 2251,
+                            "end": 2252
                           },
                           "operator": "-",
                           "right": {
                             "type": "Literal",
                             "value": 3,
                             "raw": "3",
-                            "start": 1861,
-                            "end": 1862
+                            "start": 2255,
+                            "end": 2256
                           },
-                          "start": 1857,
-                          "end": 1862
+                          "start": 2251,
+                          "end": 2256
                         },
                         {
                           "type": "Identifier",
                           "name": "x",
-                          "start": 1864,
-                          "end": 1865
+                          "start": 2258,
+                          "end": 2259
                         }
                       ],
                       "optional": false,
-                      "start": 1852,
-                      "end": 1866
+                      "start": 2246,
+                      "end": 2260
                     },
                     "operator": "+",
                     "right": {
                       "type": "Identifier",
                       "name": "x",
-                      "start": 1869,
-                      "end": 1870
+                      "start": 2263,
+                      "end": 2264
                     },
-                    "start": 1852,
-                    "end": 1870
+                    "start": 2246,
+                    "end": 2264
                   },
-                  "start": 1845,
-                  "end": 1871
+                  "start": 2239,
+                  "end": 2265
                 }
               ],
-              "start": 1839,
-              "end": 1875
+              "start": 2233,
+              "end": 2269
             },
             "alternate": null,
-            "start": 1832,
-            "end": 1875
+            "start": 2226,
+            "end": 2269
           },
           {
             "type": "ReturnStatement",
@@ -1409,23 +1730,23 @@
               "type": "Literal",
               "value": 0,
               "raw": "0",
-              "start": 1885,
-              "end": 1886
+              "start": 2279,
+              "end": 2280
             },
-            "start": 1878,
-            "end": 1887
+            "start": 2272,
+            "end": 2281
           }
         ],
-        "start": 1828,
-        "end": 1889
+        "start": 2222,
+        "end": 2283
       },
       "expression": false,
-      "start": 1808,
-      "end": 1889
+      "start": 2202,
+      "end": 2283
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 1890
+  "end": 2284
 }

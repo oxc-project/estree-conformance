@@ -1,0 +1,125 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [],
+      "source": {
+        "type": "Literal",
+        "value": "./import-attribute-1_FIXTURE.js",
+        "raw": "'./import-attribute-1_FIXTURE.js'",
+        "start": 450,
+        "end": 483
+      },
+      "phase": null,
+      "attributes": [],
+      "start": 443,
+      "end": 492
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportDefaultSpecifier",
+          "local": {
+            "type": "Identifier",
+            "name": "x",
+            "start": 501,
+            "end": 502
+          },
+          "start": 501,
+          "end": 502
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "./import-attribute-1_FIXTURE.js",
+        "raw": "'./import-attribute-1_FIXTURE.js'",
+        "start": 508,
+        "end": 541
+      },
+      "phase": null,
+      "attributes": [],
+      "start": 494,
+      "end": 550
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 551,
+            "end": 557
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 558,
+            "end": 567
+          },
+          "optional": false,
+          "computed": false,
+          "start": 551,
+          "end": 567
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "x",
+            "start": 568,
+            "end": 569
+          },
+          {
+            "type": "Literal",
+            "value": 262.1,
+            "raw": "262.1",
+            "start": 571,
+            "end": 576
+          }
+        ],
+        "optional": false,
+        "start": 551,
+        "end": 577
+      },
+      "start": 551,
+      "end": 578
+    },
+    {
+      "type": "ExportAllDeclaration",
+      "exported": null,
+      "source": {
+        "type": "Literal",
+        "value": "./import-attribute-3_FIXTURE.js",
+        "raw": "'./import-attribute-3_FIXTURE.js'",
+        "start": 594,
+        "end": 627
+      },
+      "attributes": [],
+      "start": 580,
+      "end": 636
+    },
+    {
+      "type": "ExportNamedDeclaration",
+      "declaration": null,
+      "specifiers": [],
+      "source": {
+        "type": "Literal",
+        "value": "./import-attribute-3_FIXTURE.js",
+        "raw": "'./import-attribute-3_FIXTURE.js'",
+        "start": 653,
+        "end": 686
+      },
+      "attributes": [],
+      "start": 638,
+      "end": 695
+    }
+  ],
+  "sourceType": "module",
+  "hashbang": null,
+  "start": 0,
+  "end": 696
+}

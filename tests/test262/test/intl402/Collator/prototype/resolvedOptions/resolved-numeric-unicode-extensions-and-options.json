@@ -142,21 +142,21 @@
                     "key": {
                       "type": "Identifier",
                       "name": "locale",
-                      "start": 831,
-                      "end": 837
+                      "start": 616,
+                      "end": 622
                     },
                     "value": {
                       "type": "Literal",
                       "value": "en-u-kn-true",
                       "raw": "\"en-u-kn-true\"",
-                      "start": 839,
-                      "end": 853
+                      "start": 624,
+                      "end": 638
                     },
                     "method": false,
                     "shorthand": false,
                     "computed": false,
-                    "start": 831,
-                    "end": 853
+                    "start": 616,
+                    "end": 638
                   },
                   {
                     "type": "Property",
@@ -164,21 +164,21 @@
                     "key": {
                       "type": "Identifier",
                       "name": "numeric",
-                      "start": 859,
-                      "end": 866
+                      "start": 644,
+                      "end": 651
                     },
                     "value": {
                       "type": "Literal",
-                      "value": true,
-                      "raw": "true",
-                      "start": 868,
-                      "end": 872
+                      "value": false,
+                      "raw": "false",
+                      "start": 653,
+                      "end": 658
                     },
                     "method": false,
                     "shorthand": false,
                     "computed": false,
-                    "start": 859,
-                    "end": 872
+                    "start": 644,
+                    "end": 658
                   },
                   {
                     "type": "Property",
@@ -186,8 +186,8 @@
                     "key": {
                       "type": "Identifier",
                       "name": "resolved",
-                      "start": 878,
-                      "end": 886
+                      "start": 664,
+                      "end": 672
                     },
                     "value": {
                       "type": "ObjectExpression",
@@ -198,21 +198,21 @@
                           "key": {
                             "type": "Identifier",
                             "name": "locale",
-                            "start": 896,
-                            "end": 902
+                            "start": 682,
+                            "end": 688
                           },
                           "value": {
                             "type": "Literal",
-                            "value": "en-u-kn",
-                            "raw": "\"en-u-kn\"",
-                            "start": 904,
-                            "end": 913
+                            "value": "en",
+                            "raw": "\"en\"",
+                            "start": 690,
+                            "end": 694
                           },
                           "method": false,
                           "shorthand": false,
                           "computed": false,
-                          "start": 896,
-                          "end": 913
+                          "start": 682,
+                          "end": 694
                         },
                         {
                           "type": "Property",
@@ -220,46 +220,514 @@
                           "key": {
                             "type": "Identifier",
                             "name": "numeric",
-                            "start": 921,
-                            "end": 928
+                            "start": 702,
+                            "end": 709
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": false,
+                            "raw": "false",
+                            "start": 711,
+                            "end": 716
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 702,
+                          "end": 716
+                        }
+                      ],
+                      "start": 674,
+                      "end": 723
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 664,
+                    "end": 723
+                  }
+                ],
+                "start": 610,
+                "end": 727
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 737,
+                      "end": 743
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kn",
+                      "raw": "\"en-u-kn\"",
+                      "start": 745,
+                      "end": 754
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 737,
+                    "end": 754
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "numeric",
+                      "start": 760,
+                      "end": 767
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": false,
+                      "raw": "false",
+                      "start": 769,
+                      "end": 774
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 760,
+                    "end": 774
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 780,
+                      "end": 788
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 798,
+                            "end": 804
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en",
+                            "raw": "\"en\"",
+                            "start": 806,
+                            "end": 810
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 798,
+                          "end": 810
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "numeric",
+                            "start": 818,
+                            "end": 825
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": false,
+                            "raw": "false",
+                            "start": 827,
+                            "end": 832
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 818,
+                          "end": 832
+                        }
+                      ],
+                      "start": 790,
+                      "end": 839
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 780,
+                    "end": 839
+                  }
+                ],
+                "start": 731,
+                "end": 843
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 1068,
+                      "end": 1074
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kn-true",
+                      "raw": "\"en-u-kn-true\"",
+                      "start": 1076,
+                      "end": 1090
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1068,
+                    "end": 1090
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "numeric",
+                      "start": 1096,
+                      "end": 1103
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": true,
+                      "raw": "true",
+                      "start": 1105,
+                      "end": 1109
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1096,
+                    "end": 1109
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 1115,
+                      "end": 1123
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 1133,
+                            "end": 1139
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en-u-kn",
+                            "raw": "\"en-u-kn\"",
+                            "start": 1141,
+                            "end": 1150
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1133,
+                          "end": 1150
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "numeric",
+                            "start": 1158,
+                            "end": 1165
                           },
                           "value": {
                             "type": "Literal",
                             "value": true,
                             "raw": "true",
-                            "start": 930,
-                            "end": 934
+                            "start": 1167,
+                            "end": 1171
                           },
                           "method": false,
                           "shorthand": false,
                           "computed": false,
-                          "start": 921,
-                          "end": 934
+                          "start": 1158,
+                          "end": 1171
                         }
                       ],
-                      "start": 888,
-                      "end": 941
+                      "start": 1125,
+                      "end": 1178
                     },
                     "method": false,
                     "shorthand": false,
                     "computed": false,
-                    "start": 878,
-                    "end": 941
+                    "start": 1115,
+                    "end": 1178
                   }
                 ],
-                "start": 825,
-                "end": 945
+                "start": 1062,
+                "end": 1182
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 1192,
+                      "end": 1198
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kn",
+                      "raw": "\"en-u-kn\"",
+                      "start": 1200,
+                      "end": 1209
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1192,
+                    "end": 1209
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "numeric",
+                      "start": 1215,
+                      "end": 1222
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": true,
+                      "raw": "true",
+                      "start": 1224,
+                      "end": 1228
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1215,
+                    "end": 1228
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 1234,
+                      "end": 1242
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 1252,
+                            "end": 1258
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en-u-kn",
+                            "raw": "\"en-u-kn\"",
+                            "start": 1260,
+                            "end": 1269
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1252,
+                          "end": 1269
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "numeric",
+                            "start": 1277,
+                            "end": 1284
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": true,
+                            "raw": "true",
+                            "start": 1286,
+                            "end": 1290
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1277,
+                          "end": 1290
+                        }
+                      ],
+                      "start": 1244,
+                      "end": 1297
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1234,
+                    "end": 1297
+                  }
+                ],
+                "start": 1186,
+                "end": 1301
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 1311,
+                      "end": 1317
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kn-false",
+                      "raw": "\"en-u-kn-false\"",
+                      "start": 1319,
+                      "end": 1334
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1311,
+                    "end": 1334
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "numeric",
+                      "start": 1340,
+                      "end": 1347
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": false,
+                      "raw": "false",
+                      "start": 1349,
+                      "end": 1354
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1340,
+                    "end": 1354
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 1360,
+                      "end": 1368
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 1378,
+                            "end": 1384
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en-u-kn-false",
+                            "raw": "\"en-u-kn-false\"",
+                            "start": 1386,
+                            "end": 1401
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1378,
+                          "end": 1401
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "numeric",
+                            "start": 1409,
+                            "end": 1416
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": false,
+                            "raw": "false",
+                            "start": 1418,
+                            "end": 1423
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1409,
+                          "end": 1423
+                        }
+                      ],
+                      "start": 1370,
+                      "end": 1430
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1360,
+                    "end": 1430
+                  }
+                ],
+                "start": 1305,
+                "end": 1434
               }
             ],
             "start": 297,
-            "end": 948
+            "end": 1437
           },
           "start": 289,
-          "end": 948
+          "end": 1437
         }
       ],
       "start": 285,
-      "end": 949
+      "end": 1438
     },
     {
       "type": "ForOfStatement",
@@ -279,20 +747,20 @@
                   "key": {
                     "type": "Identifier",
                     "name": "locale",
-                    "start": 961,
-                    "end": 967
+                    "start": 1450,
+                    "end": 1456
                   },
                   "value": {
                     "type": "Identifier",
                     "name": "locale",
-                    "start": 961,
-                    "end": 967
+                    "start": 1450,
+                    "end": 1456
                   },
                   "method": false,
                   "shorthand": true,
                   "computed": false,
-                  "start": 961,
-                  "end": 967
+                  "start": 1450,
+                  "end": 1456
                 },
                 {
                   "type": "Property",
@@ -300,20 +768,20 @@
                   "key": {
                     "type": "Identifier",
                     "name": "numeric",
-                    "start": 969,
-                    "end": 976
+                    "start": 1458,
+                    "end": 1465
                   },
                   "value": {
                     "type": "Identifier",
                     "name": "numeric",
-                    "start": 969,
-                    "end": 976
+                    "start": 1458,
+                    "end": 1465
                   },
                   "method": false,
                   "shorthand": true,
                   "computed": false,
-                  "start": 969,
-                  "end": 976
+                  "start": 1458,
+                  "end": 1465
                 },
                 {
                   "type": "Property",
@@ -321,38 +789,38 @@
                   "key": {
                     "type": "Identifier",
                     "name": "resolved",
-                    "start": 978,
-                    "end": 986
+                    "start": 1467,
+                    "end": 1475
                   },
                   "value": {
                     "type": "Identifier",
                     "name": "resolved",
-                    "start": 978,
-                    "end": 986
+                    "start": 1467,
+                    "end": 1475
                   },
                   "method": false,
                   "shorthand": true,
                   "computed": false,
-                  "start": 978,
-                  "end": 986
+                  "start": 1467,
+                  "end": 1475
                 }
               ],
-              "start": 960,
-              "end": 987
+              "start": 1449,
+              "end": 1476
             },
             "init": null,
-            "start": 960,
-            "end": 987
+            "start": 1449,
+            "end": 1476
           }
         ],
-        "start": 956,
-        "end": 987
+        "start": 1445,
+        "end": 1476
       },
       "right": {
         "type": "Identifier",
         "name": "tests",
-        "start": 991,
-        "end": 996
+        "start": 1480,
+        "end": 1485
       },
       "body": {
         "type": "BlockStatement",
@@ -366,8 +834,8 @@
                 "id": {
                   "type": "Identifier",
                   "name": "coll",
-                  "start": 1006,
-                  "end": 1010
+                  "start": 1495,
+                  "end": 1499
                 },
                 "init": {
                   "type": "NewExpression",
@@ -376,26 +844,26 @@
                     "object": {
                       "type": "Identifier",
                       "name": "Intl",
-                      "start": 1017,
-                      "end": 1021
+                      "start": 1506,
+                      "end": 1510
                     },
                     "property": {
                       "type": "Identifier",
                       "name": "Collator",
-                      "start": 1022,
-                      "end": 1030
+                      "start": 1511,
+                      "end": 1519
                     },
                     "optional": false,
                     "computed": false,
-                    "start": 1017,
-                    "end": 1030
+                    "start": 1506,
+                    "end": 1519
                   },
                   "arguments": [
                     {
                       "type": "Identifier",
                       "name": "locale",
-                      "start": 1031,
-                      "end": 1037
+                      "start": 1520,
+                      "end": 1526
                     },
                     {
                       "type": "ObjectExpression",
@@ -406,35 +874,35 @@
                           "key": {
                             "type": "Identifier",
                             "name": "numeric",
-                            "start": 1040,
-                            "end": 1047
+                            "start": 1529,
+                            "end": 1536
                           },
                           "value": {
                             "type": "Identifier",
                             "name": "numeric",
-                            "start": 1040,
-                            "end": 1047
+                            "start": 1529,
+                            "end": 1536
                           },
                           "method": false,
                           "shorthand": true,
                           "computed": false,
-                          "start": 1040,
-                          "end": 1047
+                          "start": 1529,
+                          "end": 1536
                         }
                       ],
-                      "start": 1039,
-                      "end": 1048
+                      "start": 1528,
+                      "end": 1537
                     }
                   ],
-                  "start": 1013,
-                  "end": 1049
+                  "start": 1502,
+                  "end": 1538
                 },
-                "start": 1006,
-                "end": 1049
+                "start": 1495,
+                "end": 1538
               }
             ],
-            "start": 1002,
-            "end": 1050
+            "start": 1491,
+            "end": 1539
           },
           {
             "type": "VariableDeclaration",
@@ -445,8 +913,8 @@
                 "id": {
                   "type": "Identifier",
                   "name": "resolvedOptions",
-                  "start": 1057,
-                  "end": 1072
+                  "start": 1546,
+                  "end": 1561
                 },
                 "init": {
                   "type": "CallExpression",
@@ -455,31 +923,31 @@
                     "object": {
                       "type": "Identifier",
                       "name": "coll",
-                      "start": 1075,
-                      "end": 1079
+                      "start": 1564,
+                      "end": 1568
                     },
                     "property": {
                       "type": "Identifier",
                       "name": "resolvedOptions",
-                      "start": 1080,
-                      "end": 1095
+                      "start": 1569,
+                      "end": 1584
                     },
                     "optional": false,
                     "computed": false,
-                    "start": 1075,
-                    "end": 1095
+                    "start": 1564,
+                    "end": 1584
                   },
                   "arguments": [],
                   "optional": false,
-                  "start": 1075,
-                  "end": 1097
+                  "start": 1564,
+                  "end": 1586
                 },
-                "start": 1057,
-                "end": 1097
+                "start": 1546,
+                "end": 1586
               }
             ],
-            "start": 1053,
-            "end": 1098
+            "start": 1542,
+            "end": 1587
           },
           {
             "type": "IfStatement",
@@ -493,36 +961,36 @@
                   "object": {
                     "type": "Identifier",
                     "name": "resolvedOptions",
-                    "start": 1189,
-                    "end": 1204
+                    "start": 1678,
+                    "end": 1693
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "hasOwnProperty",
-                    "start": 1205,
-                    "end": 1219
+                    "start": 1694,
+                    "end": 1708
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1189,
-                  "end": 1219
+                  "start": 1678,
+                  "end": 1708
                 },
                 "arguments": [
                   {
                     "type": "Literal",
                     "value": "numeric",
                     "raw": "\"numeric\"",
-                    "start": 1220,
-                    "end": 1229
+                    "start": 1709,
+                    "end": 1718
                   }
                 ],
                 "optional": false,
-                "start": 1189,
-                "end": 1230
+                "start": 1678,
+                "end": 1719
               },
               "prefix": true,
-              "start": 1188,
-              "end": 1230
+              "start": 1677,
+              "end": 1719
             },
             "consequent": {
               "type": "BlockStatement",
@@ -530,16 +998,16 @@
                 {
                   "type": "ContinueStatement",
                   "label": null,
-                  "start": 1238,
-                  "end": 1247
+                  "start": 1727,
+                  "end": 1736
                 }
               ],
-              "start": 1232,
-              "end": 1251
+              "start": 1721,
+              "end": 1740
             },
             "alternate": null,
-            "start": 1184,
-            "end": 1251
+            "start": 1673,
+            "end": 1740
           },
           {
             "type": "ExpressionStatement",
@@ -550,19 +1018,19 @@
                 "object": {
                   "type": "Identifier",
                   "name": "assert",
-                  "start": 1255,
-                  "end": 1261
+                  "start": 1744,
+                  "end": 1750
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "sameValue",
-                  "start": 1262,
-                  "end": 1271
+                  "start": 1751,
+                  "end": 1760
                 },
                 "optional": false,
                 "computed": false,
-                "start": 1255,
-                "end": 1271
+                "start": 1744,
+                "end": 1760
               },
               "arguments": [
                 {
@@ -570,38 +1038,38 @@
                   "object": {
                     "type": "Identifier",
                     "name": "resolvedOptions",
-                    "start": 1277,
-                    "end": 1292
+                    "start": 1766,
+                    "end": 1781
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "locale",
-                    "start": 1293,
-                    "end": 1299
+                    "start": 1782,
+                    "end": 1788
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1277,
-                  "end": 1299
+                  "start": 1766,
+                  "end": 1788
                 },
                 {
                   "type": "MemberExpression",
                   "object": {
                     "type": "Identifier",
                     "name": "resolved",
-                    "start": 1305,
-                    "end": 1313
+                    "start": 1794,
+                    "end": 1802
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "locale",
-                    "start": 1314,
-                    "end": 1320
+                    "start": 1803,
+                    "end": 1809
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1305,
-                  "end": 1320
+                  "start": 1794,
+                  "end": 1809
                 },
                 {
                   "type": "TemplateLiteral",
@@ -613,8 +1081,8 @@
                         "cooked": "Resolved locale for locale="
                       },
                       "tail": false,
-                      "start": 1327,
-                      "end": 1354
+                      "start": 1816,
+                      "end": 1843
                     },
                     {
                       "type": "TemplateElement",
@@ -623,8 +1091,8 @@
                         "cooked": " with numeric="
                       },
                       "tail": false,
-                      "start": 1363,
-                      "end": 1377
+                      "start": 1852,
+                      "end": 1866
                     },
                     {
                       "type": "TemplateElement",
@@ -633,34 +1101,34 @@
                         "cooked": ""
                       },
                       "tail": true,
-                      "start": 1387,
-                      "end": 1387
+                      "start": 1876,
+                      "end": 1876
                     }
                   ],
                   "expressions": [
                     {
                       "type": "Identifier",
                       "name": "locale",
-                      "start": 1356,
-                      "end": 1362
+                      "start": 1845,
+                      "end": 1851
                     },
                     {
                       "type": "Identifier",
                       "name": "numeric",
-                      "start": 1379,
-                      "end": 1386
+                      "start": 1868,
+                      "end": 1875
                     }
                   ],
-                  "start": 1326,
-                  "end": 1388
+                  "start": 1815,
+                  "end": 1877
                 }
               ],
               "optional": false,
-              "start": 1255,
-              "end": 1392
+              "start": 1744,
+              "end": 1881
             },
-            "start": 1255,
-            "end": 1393
+            "start": 1744,
+            "end": 1882
           },
           {
             "type": "ExpressionStatement",
@@ -671,19 +1139,19 @@
                 "object": {
                   "type": "Identifier",
                   "name": "assert",
-                  "start": 1396,
-                  "end": 1402
+                  "start": 1885,
+                  "end": 1891
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "sameValue",
-                  "start": 1403,
-                  "end": 1412
+                  "start": 1892,
+                  "end": 1901
                 },
                 "optional": false,
                 "computed": false,
-                "start": 1396,
-                "end": 1412
+                "start": 1885,
+                "end": 1901
               },
               "arguments": [
                 {
@@ -691,38 +1159,38 @@
                   "object": {
                     "type": "Identifier",
                     "name": "resolvedOptions",
-                    "start": 1418,
-                    "end": 1433
+                    "start": 1907,
+                    "end": 1922
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "numeric",
-                    "start": 1434,
-                    "end": 1441
+                    "start": 1923,
+                    "end": 1930
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1418,
-                  "end": 1441
+                  "start": 1907,
+                  "end": 1930
                 },
                 {
                   "type": "MemberExpression",
                   "object": {
                     "type": "Identifier",
                     "name": "resolved",
-                    "start": 1447,
-                    "end": 1455
+                    "start": 1936,
+                    "end": 1944
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "numeric",
-                    "start": 1456,
-                    "end": 1463
+                    "start": 1945,
+                    "end": 1952
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1447,
-                  "end": 1463
+                  "start": 1936,
+                  "end": 1952
                 },
                 {
                   "type": "TemplateLiteral",
@@ -734,8 +1202,8 @@
                         "cooked": "Resolved numeric for locale="
                       },
                       "tail": false,
-                      "start": 1470,
-                      "end": 1498
+                      "start": 1959,
+                      "end": 1987
                     },
                     {
                       "type": "TemplateElement",
@@ -744,8 +1212,8 @@
                         "cooked": " with numeric="
                       },
                       "tail": false,
-                      "start": 1507,
-                      "end": 1521
+                      "start": 1996,
+                      "end": 2010
                     },
                     {
                       "type": "TemplateElement",
@@ -754,45 +1222,45 @@
                         "cooked": ""
                       },
                       "tail": true,
-                      "start": 1531,
-                      "end": 1531
+                      "start": 2020,
+                      "end": 2020
                     }
                   ],
                   "expressions": [
                     {
                       "type": "Identifier",
                       "name": "locale",
-                      "start": 1500,
-                      "end": 1506
+                      "start": 1989,
+                      "end": 1995
                     },
                     {
                       "type": "Identifier",
                       "name": "numeric",
-                      "start": 1523,
-                      "end": 1530
+                      "start": 2012,
+                      "end": 2019
                     }
                   ],
-                  "start": 1469,
-                  "end": 1532
+                  "start": 1958,
+                  "end": 2021
                 }
               ],
               "optional": false,
-              "start": 1396,
-              "end": 1536
+              "start": 1885,
+              "end": 2025
             },
-            "start": 1396,
-            "end": 1537
+            "start": 1885,
+            "end": 2026
           }
         ],
-        "start": 998,
-        "end": 1539
+        "start": 1487,
+        "end": 2028
       },
-      "start": 951,
-      "end": 1539
+      "start": 1440,
+      "end": 2028
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 1540
+  "end": 2029
 }

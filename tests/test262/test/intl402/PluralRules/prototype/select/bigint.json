@@ -1,0 +1,465 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "locales",
+            "start": 594,
+            "end": 601
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": "en",
+                "raw": "\"en\"",
+                "start": 636,
+                "end": 640
+              },
+              {
+                "type": "Literal",
+                "value": "fr",
+                "raw": "\"fr\"",
+                "start": 679,
+                "end": 683
+              },
+              {
+                "type": "Literal",
+                "value": "pl",
+                "raw": "\"pl\"",
+                "start": 726,
+                "end": 730
+              },
+              {
+                "type": "Literal",
+                "value": "zh",
+                "raw": "\"zh\"",
+                "start": 758,
+                "end": 762
+              }
+            ],
+            "start": 604,
+            "end": 765
+          },
+          "start": 594,
+          "end": 765
+        }
+      ],
+      "start": 588,
+      "end": 766
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "numbers",
+            "start": 844,
+            "end": 851
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": 0,
+                "raw": "0",
+                "start": 858,
+                "end": 859
+              },
+              {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1",
+                "start": 861,
+                "end": 862
+              },
+              {
+                "type": "Literal",
+                "value": 2,
+                "raw": "2",
+                "start": 864,
+                "end": 865
+              },
+              {
+                "type": "Literal",
+                "value": 3,
+                "raw": "3",
+                "start": 867,
+                "end": 868
+              },
+              {
+                "type": "Literal",
+                "value": 4,
+                "raw": "4",
+                "start": 870,
+                "end": 871
+              },
+              {
+                "type": "Literal",
+                "value": 5,
+                "raw": "5",
+                "start": 873,
+                "end": 874
+              },
+              {
+                "type": "Literal",
+                "value": 10,
+                "raw": "10",
+                "start": 876,
+                "end": 878
+              },
+              {
+                "type": "Literal",
+                "value": 100,
+                "raw": "100",
+                "start": 880,
+                "end": 883
+              },
+              {
+                "type": "Literal",
+                "value": 1000,
+                "raw": "1e3",
+                "start": 885,
+                "end": 888
+              },
+              {
+                "type": "Literal",
+                "value": 10000,
+                "raw": "1e4",
+                "start": 890,
+                "end": 893
+              },
+              {
+                "type": "Literal",
+                "value": 100000,
+                "raw": "1e5",
+                "start": 895,
+                "end": 898
+              },
+              {
+                "type": "Literal",
+                "value": 1000000,
+                "raw": "1e6",
+                "start": 900,
+                "end": 903
+              }
+            ],
+            "start": 854,
+            "end": 906
+          },
+          "start": 844,
+          "end": 906
+        }
+      ],
+      "start": 838,
+      "end": 907
+    },
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "let",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "locale",
+              "start": 918,
+              "end": 924
+            },
+            "init": null,
+            "start": 918,
+            "end": 924
+          }
+        ],
+        "start": 914,
+        "end": 924
+      },
+      "right": {
+        "type": "Identifier",
+        "name": "locales",
+        "start": 928,
+        "end": 935
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "VariableDeclaration",
+            "kind": "let",
+            "declarations": [
+              {
+                "type": "VariableDeclarator",
+                "id": {
+                  "type": "Identifier",
+                  "name": "pl",
+                  "start": 945,
+                  "end": 947
+                },
+                "init": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Intl",
+                      "start": 954,
+                      "end": 958
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "PluralRules",
+                      "start": 959,
+                      "end": 970
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 954,
+                    "end": 970
+                  },
+                  "arguments": [
+                    {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 971,
+                      "end": 977
+                    }
+                  ],
+                  "start": 950,
+                  "end": 978
+                },
+                "start": 945,
+                "end": 978
+              }
+            ],
+            "start": 941,
+            "end": 979
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "let",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "Identifier",
+                    "name": "number",
+                    "start": 992,
+                    "end": 998
+                  },
+                  "init": null,
+                  "start": 992,
+                  "end": 998
+                }
+              ],
+              "start": 988,
+              "end": 998
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "numbers",
+              "start": 1002,
+              "end": 1009
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 1017,
+                        "end": 1023
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 1024,
+                        "end": 1033
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 1017,
+                      "end": 1033
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "pl",
+                            "start": 1041,
+                            "end": 1043
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "select",
+                            "start": 1044,
+                            "end": 1050
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 1041,
+                          "end": 1050
+                        },
+                        "arguments": [
+                          {
+                            "type": "CallExpression",
+                            "callee": {
+                              "type": "Identifier",
+                              "name": "BigInt",
+                              "start": 1051,
+                              "end": 1057
+                            },
+                            "arguments": [
+                              {
+                                "type": "Identifier",
+                                "name": "number",
+                                "start": 1058,
+                                "end": 1064
+                              }
+                            ],
+                            "optional": false,
+                            "start": 1051,
+                            "end": 1065
+                          }
+                        ],
+                        "optional": false,
+                        "start": 1041,
+                        "end": 1066
+                      },
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "pl",
+                            "start": 1074,
+                            "end": 1076
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "select",
+                            "start": 1077,
+                            "end": 1083
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 1074,
+                          "end": 1083
+                        },
+                        "arguments": [
+                          {
+                            "type": "Identifier",
+                            "name": "number",
+                            "start": 1084,
+                            "end": 1090
+                          }
+                        ],
+                        "optional": false,
+                        "start": 1074,
+                        "end": 1091
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 1100,
+                            "end": 1100
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": ": ",
+                              "cooked": ": "
+                            },
+                            "tail": false,
+                            "start": 1109,
+                            "end": 1111
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " as a BigInt resolves to the same category",
+                              "cooked": " as a BigInt resolves to the same category"
+                            },
+                            "tail": true,
+                            "start": 1120,
+                            "end": 1162
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 1102,
+                            "end": 1108
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "number",
+                            "start": 1113,
+                            "end": 1119
+                          }
+                        ],
+                        "start": 1099,
+                        "end": 1163
+                      }
+                    ],
+                    "optional": false,
+                    "start": 1017,
+                    "end": 1169
+                  },
+                  "start": 1017,
+                  "end": 1170
+                }
+              ],
+              "start": 1011,
+              "end": 1174
+            },
+            "start": 983,
+            "end": 1174
+          }
+        ],
+        "start": 937,
+        "end": 1176
+      },
+      "start": 909,
+      "end": 1176
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1177
+}

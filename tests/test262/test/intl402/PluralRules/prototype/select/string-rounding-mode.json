@@ -1,0 +1,643 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "plCeil",
+            "start": 480,
+            "end": 486
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Intl",
+                "start": 493,
+                "end": 497
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PluralRules",
+                "start": 498,
+                "end": 509
+              },
+              "optional": false,
+              "computed": false,
+              "start": 493,
+              "end": 509
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "en",
+                "raw": "\"en\"",
+                "start": 510,
+                "end": 514
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 520,
+                      "end": 532
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "ceil",
+                      "raw": "\"ceil\"",
+                      "start": 534,
+                      "end": 540
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 520,
+                    "end": 540
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "maximumFractionDigits",
+                      "start": 544,
+                      "end": 565
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 567,
+                      "end": 568
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 544,
+                    "end": 568
+                  }
+                ],
+                "start": 516,
+                "end": 571
+              }
+            ],
+            "start": 489,
+            "end": 572
+          },
+          "start": 480,
+          "end": 572
+        }
+      ],
+      "start": 474,
+      "end": 573
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 575,
+            "end": 581
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 582,
+            "end": 591
+          },
+          "optional": false,
+          "computed": false,
+          "start": 575,
+          "end": 591
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "plCeil",
+                "start": 595,
+                "end": 601
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "select",
+                "start": 602,
+                "end": 608
+              },
+              "optional": false,
+              "computed": false,
+              "start": 595,
+              "end": 608
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1.0000000000000001",
+                "start": 609,
+                "end": 627
+              }
+            ],
+            "optional": false,
+            "start": 595,
+            "end": 628
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "plCeil",
+                "start": 632,
+                "end": 638
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "select",
+                "start": 639,
+                "end": 645
+              },
+              "optional": false,
+              "computed": false,
+              "start": 632,
+              "end": 645
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1",
+                "start": 646,
+                "end": 647
+              }
+            ],
+            "optional": false,
+            "start": 632,
+            "end": 648
+          },
+          {
+            "type": "Literal",
+            "value": "1.0000000000000001 as a Number rounds down to 1",
+            "raw": "\"1.0000000000000001 as a Number rounds down to 1\"",
+            "start": 652,
+            "end": 701
+          }
+        ],
+        "optional": false,
+        "start": 575,
+        "end": 703
+      },
+      "start": 575,
+      "end": 704
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 706,
+            "end": 712
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 713,
+            "end": 722
+          },
+          "optional": false,
+          "computed": false,
+          "start": 706,
+          "end": 722
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "plCeil",
+                "start": 726,
+                "end": 732
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "select",
+                "start": 733,
+                "end": 739
+              },
+              "optional": false,
+              "computed": false,
+              "start": 726,
+              "end": 739
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "1.0000000000000001",
+                "raw": "\"1.0000000000000001\"",
+                "start": 740,
+                "end": 760
+              }
+            ],
+            "optional": false,
+            "start": 726,
+            "end": 761
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "plCeil",
+                "start": 765,
+                "end": 771
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "select",
+                "start": 772,
+                "end": 778
+              },
+              "optional": false,
+              "computed": false,
+              "start": 765,
+              "end": 778
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 2,
+                "raw": "2",
+                "start": 779,
+                "end": 780
+              }
+            ],
+            "optional": false,
+            "start": 765,
+            "end": 781
+          },
+          {
+            "type": "Literal",
+            "value": "1.0000000000000001 as a String rounds up to 2",
+            "raw": "\"1.0000000000000001 as a String rounds up to 2\"",
+            "start": 785,
+            "end": 832
+          }
+        ],
+        "optional": false,
+        "start": 706,
+        "end": 834
+      },
+      "start": 706,
+      "end": 835
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "plFloor",
+            "start": 843,
+            "end": 850
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Intl",
+                "start": 857,
+                "end": 861
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PluralRules",
+                "start": 862,
+                "end": 873
+              },
+              "optional": false,
+              "computed": false,
+              "start": 857,
+              "end": 873
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "en",
+                "raw": "\"en\"",
+                "start": 874,
+                "end": 878
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 884,
+                      "end": 896
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "floor",
+                      "raw": "\"floor\"",
+                      "start": 898,
+                      "end": 905
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 884,
+                    "end": 905
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "maximumFractionDigits",
+                      "start": 909,
+                      "end": 930
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 932,
+                      "end": 933
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 909,
+                    "end": 933
+                  }
+                ],
+                "start": 880,
+                "end": 936
+              }
+            ],
+            "start": 853,
+            "end": 937
+          },
+          "start": 843,
+          "end": 937
+        }
+      ],
+      "start": 837,
+      "end": 938
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 940,
+            "end": 946
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 947,
+            "end": 956
+          },
+          "optional": false,
+          "computed": false,
+          "start": 940,
+          "end": 956
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "plFloor",
+                "start": 960,
+                "end": 967
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "select",
+                "start": 968,
+                "end": 974
+              },
+              "optional": false,
+              "computed": false,
+              "start": 960,
+              "end": 974
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 1,
+                "raw": "0.99999999999999999",
+                "start": 975,
+                "end": 994
+              }
+            ],
+            "optional": false,
+            "start": 960,
+            "end": 995
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "plFloor",
+                "start": 999,
+                "end": 1006
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "select",
+                "start": 1007,
+                "end": 1013
+              },
+              "optional": false,
+              "computed": false,
+              "start": 999,
+              "end": 1013
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1",
+                "start": 1014,
+                "end": 1015
+              }
+            ],
+            "optional": false,
+            "start": 999,
+            "end": 1016
+          },
+          {
+            "type": "Literal",
+            "value": "0.99999999999999999 as a Number rounds up to 1",
+            "raw": "\"0.99999999999999999 as a Number rounds up to 1\"",
+            "start": 1020,
+            "end": 1068
+          }
+        ],
+        "optional": false,
+        "start": 940,
+        "end": 1070
+      },
+      "start": 940,
+      "end": 1071
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 1073,
+            "end": 1079
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 1080,
+            "end": 1089
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1073,
+          "end": 1089
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "plFloor",
+                "start": 1093,
+                "end": 1100
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "select",
+                "start": 1101,
+                "end": 1107
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1093,
+              "end": 1107
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "0.99999999999999999",
+                "raw": "\"0.99999999999999999\"",
+                "start": 1108,
+                "end": 1129
+              }
+            ],
+            "optional": false,
+            "start": 1093,
+            "end": 1130
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "plFloor",
+                "start": 1134,
+                "end": 1141
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "select",
+                "start": 1142,
+                "end": 1148
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1134,
+              "end": 1148
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 0,
+                "raw": "0",
+                "start": 1149,
+                "end": 1150
+              }
+            ],
+            "optional": false,
+            "start": 1134,
+            "end": 1151
+          },
+          {
+            "type": "Literal",
+            "value": "0.99999999999999999 as a String rounds down to 0",
+            "raw": "\"0.99999999999999999 as a String rounds down to 0\"",
+            "start": 1155,
+            "end": 1205
+          }
+        ],
+        "optional": false,
+        "start": 1073,
+        "end": 1207
+      },
+      "start": 1073,
+      "end": 1208
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1209
+}

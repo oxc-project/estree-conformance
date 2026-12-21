@@ -142,21 +142,21 @@
                     "key": {
                       "type": "Identifier",
                       "name": "locale",
-                      "start": 843,
-                      "end": 849
+                      "start": 628,
+                      "end": 634
                     },
                     "value": {
                       "type": "Literal",
                       "value": "en-u-kf-lower",
                       "raw": "\"en-u-kf-lower\"",
-                      "start": 851,
-                      "end": 866
+                      "start": 636,
+                      "end": 651
                     },
                     "method": false,
                     "shorthand": false,
                     "computed": false,
-                    "start": 843,
-                    "end": 866
+                    "start": 628,
+                    "end": 651
                   },
                   {
                     "type": "Property",
@@ -164,21 +164,21 @@
                     "key": {
                       "type": "Identifier",
                       "name": "caseFirst",
-                      "start": 872,
-                      "end": 881
+                      "start": 657,
+                      "end": 666
                     },
                     "value": {
                       "type": "Literal",
-                      "value": "lower",
-                      "raw": "\"lower\"",
-                      "start": 883,
-                      "end": 890
+                      "value": "false",
+                      "raw": "\"false\"",
+                      "start": 668,
+                      "end": 675
                     },
                     "method": false,
                     "shorthand": false,
                     "computed": false,
-                    "start": 872,
-                    "end": 890
+                    "start": 657,
+                    "end": 675
                   },
                   {
                     "type": "Property",
@@ -186,8 +186,8 @@
                     "key": {
                       "type": "Identifier",
                       "name": "resolved",
-                      "start": 896,
-                      "end": 904
+                      "start": 681,
+                      "end": 689
                     },
                     "value": {
                       "type": "ObjectExpression",
@@ -198,21 +198,21 @@
                           "key": {
                             "type": "Identifier",
                             "name": "locale",
-                            "start": 914,
-                            "end": 920
+                            "start": 699,
+                            "end": 705
                           },
                           "value": {
                             "type": "Literal",
-                            "value": "en-u-kf-lower",
-                            "raw": "\"en-u-kf-lower\"",
-                            "start": 922,
-                            "end": 937
+                            "value": "en",
+                            "raw": "\"en\"",
+                            "start": 707,
+                            "end": 711
                           },
                           "method": false,
                           "shorthand": false,
                           "computed": false,
-                          "start": 914,
-                          "end": 937
+                          "start": 699,
+                          "end": 711
                         },
                         {
                           "type": "Property",
@@ -220,46 +220,865 @@
                           "key": {
                             "type": "Identifier",
                             "name": "caseFirst",
-                            "start": 945,
-                            "end": 954
+                            "start": 719,
+                            "end": 728
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "false",
+                            "raw": "\"false\"",
+                            "start": 730,
+                            "end": 737
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 719,
+                          "end": 737
+                        }
+                      ],
+                      "start": 691,
+                      "end": 744
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 681,
+                    "end": 744
+                  }
+                ],
+                "start": 622,
+                "end": 748
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 758,
+                      "end": 764
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kf-upper",
+                      "raw": "\"en-u-kf-upper\"",
+                      "start": 766,
+                      "end": 781
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 758,
+                    "end": 781
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "caseFirst",
+                      "start": 787,
+                      "end": 796
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "lower",
+                      "raw": "\"lower\"",
+                      "start": 798,
+                      "end": 805
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 787,
+                    "end": 805
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 811,
+                      "end": 819
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 829,
+                            "end": 835
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en",
+                            "raw": "\"en\"",
+                            "start": 837,
+                            "end": 841
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 829,
+                          "end": 841
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "caseFirst",
+                            "start": 849,
+                            "end": 858
                           },
                           "value": {
                             "type": "Literal",
                             "value": "lower",
                             "raw": "\"lower\"",
-                            "start": 956,
-                            "end": 963
+                            "start": 860,
+                            "end": 867
                           },
                           "method": false,
                           "shorthand": false,
                           "computed": false,
-                          "start": 945,
-                          "end": 963
+                          "start": 849,
+                          "end": 867
                         }
                       ],
-                      "start": 906,
-                      "end": 970
+                      "start": 821,
+                      "end": 874
                     },
                     "method": false,
                     "shorthand": false,
                     "computed": false,
-                    "start": 896,
-                    "end": 970
+                    "start": 811,
+                    "end": 874
                   }
                 ],
-                "start": 837,
-                "end": 974
+                "start": 752,
+                "end": 878
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 888,
+                      "end": 894
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kf-upper",
+                      "raw": "\"en-u-kf-upper\"",
+                      "start": 896,
+                      "end": 911
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 888,
+                    "end": 911
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "caseFirst",
+                      "start": 917,
+                      "end": 926
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "false",
+                      "raw": "\"false\"",
+                      "start": 928,
+                      "end": 935
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 917,
+                    "end": 935
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 941,
+                      "end": 949
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 959,
+                            "end": 965
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en",
+                            "raw": "\"en\"",
+                            "start": 967,
+                            "end": 971
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 959,
+                          "end": 971
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "caseFirst",
+                            "start": 979,
+                            "end": 988
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "false",
+                            "raw": "\"false\"",
+                            "start": 990,
+                            "end": 997
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 979,
+                          "end": 997
+                        }
+                      ],
+                      "start": 951,
+                      "end": 1004
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 941,
+                    "end": 1004
+                  }
+                ],
+                "start": 882,
+                "end": 1008
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 1018,
+                      "end": 1024
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kf-false",
+                      "raw": "\"en-u-kf-false\"",
+                      "start": 1026,
+                      "end": 1041
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1018,
+                    "end": 1041
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "caseFirst",
+                      "start": 1047,
+                      "end": 1056
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "upper",
+                      "raw": "\"upper\"",
+                      "start": 1058,
+                      "end": 1065
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1047,
+                    "end": 1065
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 1071,
+                      "end": 1079
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 1089,
+                            "end": 1095
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en",
+                            "raw": "\"en\"",
+                            "start": 1097,
+                            "end": 1101
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1089,
+                          "end": 1101
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "caseFirst",
+                            "start": 1109,
+                            "end": 1118
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "upper",
+                            "raw": "\"upper\"",
+                            "start": 1120,
+                            "end": 1127
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1109,
+                          "end": 1127
+                        }
+                      ],
+                      "start": 1081,
+                      "end": 1134
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1071,
+                    "end": 1134
+                  }
+                ],
+                "start": 1012,
+                "end": 1138
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 1148,
+                      "end": 1154
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kf-false",
+                      "raw": "\"en-u-kf-false\"",
+                      "start": 1156,
+                      "end": 1171
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1148,
+                    "end": 1171
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "caseFirst",
+                      "start": 1177,
+                      "end": 1186
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "lower",
+                      "raw": "\"lower\"",
+                      "start": 1188,
+                      "end": 1195
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1177,
+                    "end": 1195
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 1201,
+                      "end": 1209
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 1219,
+                            "end": 1225
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en",
+                            "raw": "\"en\"",
+                            "start": 1227,
+                            "end": 1231
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1219,
+                          "end": 1231
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "caseFirst",
+                            "start": 1239,
+                            "end": 1248
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "lower",
+                            "raw": "\"lower\"",
+                            "start": 1250,
+                            "end": 1257
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1239,
+                          "end": 1257
+                        }
+                      ],
+                      "start": 1211,
+                      "end": 1264
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1201,
+                    "end": 1264
+                  }
+                ],
+                "start": 1142,
+                "end": 1268
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 1493,
+                      "end": 1499
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kf-lower",
+                      "raw": "\"en-u-kf-lower\"",
+                      "start": 1501,
+                      "end": 1516
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1493,
+                    "end": 1516
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "caseFirst",
+                      "start": 1522,
+                      "end": 1531
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "lower",
+                      "raw": "\"lower\"",
+                      "start": 1533,
+                      "end": 1540
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1522,
+                    "end": 1540
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 1546,
+                      "end": 1554
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 1564,
+                            "end": 1570
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en-u-kf-lower",
+                            "raw": "\"en-u-kf-lower\"",
+                            "start": 1572,
+                            "end": 1587
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1564,
+                          "end": 1587
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "caseFirst",
+                            "start": 1595,
+                            "end": 1604
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "lower",
+                            "raw": "\"lower\"",
+                            "start": 1606,
+                            "end": 1613
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1595,
+                          "end": 1613
+                        }
+                      ],
+                      "start": 1556,
+                      "end": 1620
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1546,
+                    "end": 1620
+                  }
+                ],
+                "start": 1487,
+                "end": 1624
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 1634,
+                      "end": 1640
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kf-upper",
+                      "raw": "\"en-u-kf-upper\"",
+                      "start": 1642,
+                      "end": 1657
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1634,
+                    "end": 1657
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "caseFirst",
+                      "start": 1663,
+                      "end": 1672
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "upper",
+                      "raw": "\"upper\"",
+                      "start": 1674,
+                      "end": 1681
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1663,
+                    "end": 1681
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 1687,
+                      "end": 1695
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 1705,
+                            "end": 1711
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en-u-kf-upper",
+                            "raw": "\"en-u-kf-upper\"",
+                            "start": 1713,
+                            "end": 1728
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1705,
+                          "end": 1728
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "caseFirst",
+                            "start": 1736,
+                            "end": 1745
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "upper",
+                            "raw": "\"upper\"",
+                            "start": 1747,
+                            "end": 1754
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1736,
+                          "end": 1754
+                        }
+                      ],
+                      "start": 1697,
+                      "end": 1761
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1687,
+                    "end": 1761
+                  }
+                ],
+                "start": 1628,
+                "end": 1765
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "locale",
+                      "start": 1775,
+                      "end": 1781
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "en-u-kf-false",
+                      "raw": "\"en-u-kf-false\"",
+                      "start": 1783,
+                      "end": 1798
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1775,
+                    "end": 1798
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "caseFirst",
+                      "start": 1804,
+                      "end": 1813
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "false",
+                      "raw": "\"false\"",
+                      "start": 1815,
+                      "end": 1822
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1804,
+                    "end": 1822
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "resolved",
+                      "start": 1828,
+                      "end": 1836
+                    },
+                    "value": {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "locale",
+                            "start": 1846,
+                            "end": 1852
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "en-u-kf-false",
+                            "raw": "\"en-u-kf-false\"",
+                            "start": 1854,
+                            "end": 1869
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1846,
+                          "end": 1869
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "caseFirst",
+                            "start": 1877,
+                            "end": 1886
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "false",
+                            "raw": "\"false\"",
+                            "start": 1888,
+                            "end": 1895
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1877,
+                          "end": 1895
+                        }
+                      ],
+                      "start": 1838,
+                      "end": 1902
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1828,
+                    "end": 1902
+                  }
+                ],
+                "start": 1769,
+                "end": 1906
               }
             ],
             "start": 299,
-            "end": 977
+            "end": 1909
           },
           "start": 291,
-          "end": 977
+          "end": 1909
         }
       ],
       "start": 287,
-      "end": 978
+      "end": 1910
     },
     {
       "type": "ForOfStatement",
@@ -279,20 +1098,20 @@
                   "key": {
                     "type": "Identifier",
                     "name": "locale",
-                    "start": 990,
-                    "end": 996
+                    "start": 1922,
+                    "end": 1928
                   },
                   "value": {
                     "type": "Identifier",
                     "name": "locale",
-                    "start": 990,
-                    "end": 996
+                    "start": 1922,
+                    "end": 1928
                   },
                   "method": false,
                   "shorthand": true,
                   "computed": false,
-                  "start": 990,
-                  "end": 996
+                  "start": 1922,
+                  "end": 1928
                 },
                 {
                   "type": "Property",
@@ -300,20 +1119,20 @@
                   "key": {
                     "type": "Identifier",
                     "name": "caseFirst",
-                    "start": 998,
-                    "end": 1007
+                    "start": 1930,
+                    "end": 1939
                   },
                   "value": {
                     "type": "Identifier",
                     "name": "caseFirst",
-                    "start": 998,
-                    "end": 1007
+                    "start": 1930,
+                    "end": 1939
                   },
                   "method": false,
                   "shorthand": true,
                   "computed": false,
-                  "start": 998,
-                  "end": 1007
+                  "start": 1930,
+                  "end": 1939
                 },
                 {
                   "type": "Property",
@@ -321,38 +1140,38 @@
                   "key": {
                     "type": "Identifier",
                     "name": "resolved",
-                    "start": 1009,
-                    "end": 1017
+                    "start": 1941,
+                    "end": 1949
                   },
                   "value": {
                     "type": "Identifier",
                     "name": "resolved",
-                    "start": 1009,
-                    "end": 1017
+                    "start": 1941,
+                    "end": 1949
                   },
                   "method": false,
                   "shorthand": true,
                   "computed": false,
-                  "start": 1009,
-                  "end": 1017
+                  "start": 1941,
+                  "end": 1949
                 }
               ],
-              "start": 989,
-              "end": 1018
+              "start": 1921,
+              "end": 1950
             },
             "init": null,
-            "start": 989,
-            "end": 1018
+            "start": 1921,
+            "end": 1950
           }
         ],
-        "start": 985,
-        "end": 1018
+        "start": 1917,
+        "end": 1950
       },
       "right": {
         "type": "Identifier",
         "name": "tests",
-        "start": 1022,
-        "end": 1027
+        "start": 1954,
+        "end": 1959
       },
       "body": {
         "type": "BlockStatement",
@@ -366,8 +1185,8 @@
                 "id": {
                   "type": "Identifier",
                   "name": "coll",
-                  "start": 1037,
-                  "end": 1041
+                  "start": 1969,
+                  "end": 1973
                 },
                 "init": {
                   "type": "NewExpression",
@@ -376,26 +1195,26 @@
                     "object": {
                       "type": "Identifier",
                       "name": "Intl",
-                      "start": 1048,
-                      "end": 1052
+                      "start": 1980,
+                      "end": 1984
                     },
                     "property": {
                       "type": "Identifier",
                       "name": "Collator",
-                      "start": 1053,
-                      "end": 1061
+                      "start": 1985,
+                      "end": 1993
                     },
                     "optional": false,
                     "computed": false,
-                    "start": 1048,
-                    "end": 1061
+                    "start": 1980,
+                    "end": 1993
                   },
                   "arguments": [
                     {
                       "type": "Identifier",
                       "name": "locale",
-                      "start": 1062,
-                      "end": 1068
+                      "start": 1994,
+                      "end": 2000
                     },
                     {
                       "type": "ObjectExpression",
@@ -406,35 +1225,35 @@
                           "key": {
                             "type": "Identifier",
                             "name": "caseFirst",
-                            "start": 1071,
-                            "end": 1080
+                            "start": 2003,
+                            "end": 2012
                           },
                           "value": {
                             "type": "Identifier",
                             "name": "caseFirst",
-                            "start": 1071,
-                            "end": 1080
+                            "start": 2003,
+                            "end": 2012
                           },
                           "method": false,
                           "shorthand": true,
                           "computed": false,
-                          "start": 1071,
-                          "end": 1080
+                          "start": 2003,
+                          "end": 2012
                         }
                       ],
-                      "start": 1070,
-                      "end": 1081
+                      "start": 2002,
+                      "end": 2013
                     }
                   ],
-                  "start": 1044,
-                  "end": 1082
+                  "start": 1976,
+                  "end": 2014
                 },
-                "start": 1037,
-                "end": 1082
+                "start": 1969,
+                "end": 2014
               }
             ],
-            "start": 1033,
-            "end": 1083
+            "start": 1965,
+            "end": 2015
           },
           {
             "type": "VariableDeclaration",
@@ -445,8 +1264,8 @@
                 "id": {
                   "type": "Identifier",
                   "name": "resolvedOptions",
-                  "start": 1090,
-                  "end": 1105
+                  "start": 2022,
+                  "end": 2037
                 },
                 "init": {
                   "type": "CallExpression",
@@ -455,31 +1274,31 @@
                     "object": {
                       "type": "Identifier",
                       "name": "coll",
-                      "start": 1108,
-                      "end": 1112
+                      "start": 2040,
+                      "end": 2044
                     },
                     "property": {
                       "type": "Identifier",
                       "name": "resolvedOptions",
-                      "start": 1113,
-                      "end": 1128
+                      "start": 2045,
+                      "end": 2060
                     },
                     "optional": false,
                     "computed": false,
-                    "start": 1108,
-                    "end": 1128
+                    "start": 2040,
+                    "end": 2060
                   },
                   "arguments": [],
                   "optional": false,
-                  "start": 1108,
-                  "end": 1130
+                  "start": 2040,
+                  "end": 2062
                 },
-                "start": 1090,
-                "end": 1130
+                "start": 2022,
+                "end": 2062
               }
             ],
-            "start": 1086,
-            "end": 1131
+            "start": 2018,
+            "end": 2063
           },
           {
             "type": "IfStatement",
@@ -493,36 +1312,36 @@
                   "object": {
                     "type": "Identifier",
                     "name": "resolvedOptions",
-                    "start": 1222,
-                    "end": 1237
+                    "start": 2154,
+                    "end": 2169
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "hasOwnProperty",
-                    "start": 1238,
-                    "end": 1252
+                    "start": 2170,
+                    "end": 2184
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1222,
-                  "end": 1252
+                  "start": 2154,
+                  "end": 2184
                 },
                 "arguments": [
                   {
                     "type": "Literal",
                     "value": "caseFirst",
                     "raw": "\"caseFirst\"",
-                    "start": 1253,
-                    "end": 1264
+                    "start": 2185,
+                    "end": 2196
                   }
                 ],
                 "optional": false,
-                "start": 1222,
-                "end": 1265
+                "start": 2154,
+                "end": 2197
               },
               "prefix": true,
-              "start": 1221,
-              "end": 1265
+              "start": 2153,
+              "end": 2197
             },
             "consequent": {
               "type": "BlockStatement",
@@ -530,16 +1349,16 @@
                 {
                   "type": "ContinueStatement",
                   "label": null,
-                  "start": 1273,
-                  "end": 1282
+                  "start": 2205,
+                  "end": 2214
                 }
               ],
-              "start": 1267,
-              "end": 1286
+              "start": 2199,
+              "end": 2218
             },
             "alternate": null,
-            "start": 1217,
-            "end": 1286
+            "start": 2149,
+            "end": 2218
           },
           {
             "type": "ExpressionStatement",
@@ -550,19 +1369,19 @@
                 "object": {
                   "type": "Identifier",
                   "name": "assert",
-                  "start": 1290,
-                  "end": 1296
+                  "start": 2222,
+                  "end": 2228
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "sameValue",
-                  "start": 1297,
-                  "end": 1306
+                  "start": 2229,
+                  "end": 2238
                 },
                 "optional": false,
                 "computed": false,
-                "start": 1290,
-                "end": 1306
+                "start": 2222,
+                "end": 2238
               },
               "arguments": [
                 {
@@ -570,38 +1389,38 @@
                   "object": {
                     "type": "Identifier",
                     "name": "resolvedOptions",
-                    "start": 1312,
-                    "end": 1327
+                    "start": 2244,
+                    "end": 2259
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "locale",
-                    "start": 1328,
-                    "end": 1334
+                    "start": 2260,
+                    "end": 2266
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1312,
-                  "end": 1334
+                  "start": 2244,
+                  "end": 2266
                 },
                 {
                   "type": "MemberExpression",
                   "object": {
                     "type": "Identifier",
                     "name": "resolved",
-                    "start": 1340,
-                    "end": 1348
+                    "start": 2272,
+                    "end": 2280
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "locale",
-                    "start": 1349,
-                    "end": 1355
+                    "start": 2281,
+                    "end": 2287
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1340,
-                  "end": 1355
+                  "start": 2272,
+                  "end": 2287
                 },
                 {
                   "type": "TemplateLiteral",
@@ -613,8 +1432,8 @@
                         "cooked": "Resolved locale for locale="
                       },
                       "tail": false,
-                      "start": 1362,
-                      "end": 1389
+                      "start": 2294,
+                      "end": 2321
                     },
                     {
                       "type": "TemplateElement",
@@ -623,8 +1442,8 @@
                         "cooked": " with caseFirst="
                       },
                       "tail": false,
-                      "start": 1398,
-                      "end": 1414
+                      "start": 2330,
+                      "end": 2346
                     },
                     {
                       "type": "TemplateElement",
@@ -633,34 +1452,34 @@
                         "cooked": ""
                       },
                       "tail": true,
-                      "start": 1426,
-                      "end": 1426
+                      "start": 2358,
+                      "end": 2358
                     }
                   ],
                   "expressions": [
                     {
                       "type": "Identifier",
                       "name": "locale",
-                      "start": 1391,
-                      "end": 1397
+                      "start": 2323,
+                      "end": 2329
                     },
                     {
                       "type": "Identifier",
                       "name": "caseFirst",
-                      "start": 1416,
-                      "end": 1425
+                      "start": 2348,
+                      "end": 2357
                     }
                   ],
-                  "start": 1361,
-                  "end": 1427
+                  "start": 2293,
+                  "end": 2359
                 }
               ],
               "optional": false,
-              "start": 1290,
-              "end": 1431
+              "start": 2222,
+              "end": 2363
             },
-            "start": 1290,
-            "end": 1432
+            "start": 2222,
+            "end": 2364
           },
           {
             "type": "ExpressionStatement",
@@ -671,19 +1490,19 @@
                 "object": {
                   "type": "Identifier",
                   "name": "assert",
-                  "start": 1435,
-                  "end": 1441
+                  "start": 2367,
+                  "end": 2373
                 },
                 "property": {
                   "type": "Identifier",
                   "name": "sameValue",
-                  "start": 1442,
-                  "end": 1451
+                  "start": 2374,
+                  "end": 2383
                 },
                 "optional": false,
                 "computed": false,
-                "start": 1435,
-                "end": 1451
+                "start": 2367,
+                "end": 2383
               },
               "arguments": [
                 {
@@ -691,38 +1510,38 @@
                   "object": {
                     "type": "Identifier",
                     "name": "resolvedOptions",
-                    "start": 1457,
-                    "end": 1472
+                    "start": 2389,
+                    "end": 2404
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "caseFirst",
-                    "start": 1473,
-                    "end": 1482
+                    "start": 2405,
+                    "end": 2414
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1457,
-                  "end": 1482
+                  "start": 2389,
+                  "end": 2414
                 },
                 {
                   "type": "MemberExpression",
                   "object": {
                     "type": "Identifier",
                     "name": "resolved",
-                    "start": 1488,
-                    "end": 1496
+                    "start": 2420,
+                    "end": 2428
                   },
                   "property": {
                     "type": "Identifier",
                     "name": "caseFirst",
-                    "start": 1497,
-                    "end": 1506
+                    "start": 2429,
+                    "end": 2438
                   },
                   "optional": false,
                   "computed": false,
-                  "start": 1488,
-                  "end": 1506
+                  "start": 2420,
+                  "end": 2438
                 },
                 {
                   "type": "TemplateLiteral",
@@ -730,12 +1549,12 @@
                     {
                       "type": "TemplateElement",
                       "value": {
-                        "raw": "Resolved numeric for locale=",
-                        "cooked": "Resolved numeric for locale="
+                        "raw": "Resolved caseFirst for locale=",
+                        "cooked": "Resolved caseFirst for locale="
                       },
                       "tail": false,
-                      "start": 1513,
-                      "end": 1541
+                      "start": 2445,
+                      "end": 2475
                     },
                     {
                       "type": "TemplateElement",
@@ -744,8 +1563,8 @@
                         "cooked": " with caseFirst="
                       },
                       "tail": false,
-                      "start": 1550,
-                      "end": 1566
+                      "start": 2484,
+                      "end": 2500
                     },
                     {
                       "type": "TemplateElement",
@@ -754,45 +1573,45 @@
                         "cooked": ""
                       },
                       "tail": true,
-                      "start": 1578,
-                      "end": 1578
+                      "start": 2512,
+                      "end": 2512
                     }
                   ],
                   "expressions": [
                     {
                       "type": "Identifier",
                       "name": "locale",
-                      "start": 1543,
-                      "end": 1549
+                      "start": 2477,
+                      "end": 2483
                     },
                     {
                       "type": "Identifier",
                       "name": "caseFirst",
-                      "start": 1568,
-                      "end": 1577
+                      "start": 2502,
+                      "end": 2511
                     }
                   ],
-                  "start": 1512,
-                  "end": 1579
+                  "start": 2444,
+                  "end": 2513
                 }
               ],
               "optional": false,
-              "start": 1435,
-              "end": 1583
+              "start": 2367,
+              "end": 2517
             },
-            "start": 1435,
-            "end": 1584
+            "start": 2367,
+            "end": 2518
           }
         ],
-        "start": 1029,
-        "end": 1586
+        "start": 1961,
+        "end": 2520
       },
-      "start": 980,
-      "end": 1586
+      "start": 1912,
+      "end": 2520
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 1587
+  "end": 2521
 }
