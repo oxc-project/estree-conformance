@@ -1,0 +1,125 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 248,
+            "end": 254
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 255,
+            "end": 261
+          },
+          "optional": false,
+          "computed": false,
+          "start": 248,
+          "end": 261
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "Test262Error",
+            "start": 262,
+            "end": 274
+          },
+          {
+            "type": "FunctionExpression",
+            "id": null,
+            "generator": false,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "Identifier",
+                      "name": "asyncTest",
+                      "start": 292,
+                      "end": 301
+                    },
+                    "arguments": [
+                      {
+                        "type": "FunctionExpression",
+                        "id": null,
+                        "generator": false,
+                        "async": false,
+                        "params": [],
+                        "body": {
+                          "type": "BlockStatement",
+                          "body": [
+                            {
+                              "type": "ThrowStatement",
+                              "argument": {
+                                "type": "NewExpression",
+                                "callee": {
+                                  "type": "Identifier",
+                                  "name": "Error",
+                                  "start": 330,
+                                  "end": 335
+                                },
+                                "arguments": [
+                                  {
+                                    "type": "Literal",
+                                    "value": "this should not be called",
+                                    "raw": "\"this should not be called\"",
+                                    "start": 336,
+                                    "end": 363
+                                  }
+                                ],
+                                "start": 326,
+                                "end": 364
+                              },
+                              "start": 320,
+                              "end": 365
+                            }
+                          ],
+                          "start": 314,
+                          "end": 369
+                        },
+                        "expression": false,
+                        "start": 302,
+                        "end": 369
+                      }
+                    ],
+                    "optional": false,
+                    "start": 292,
+                    "end": 370
+                  },
+                  "start": 292,
+                  "end": 371
+                }
+              ],
+              "start": 288,
+              "end": 373
+            },
+            "expression": false,
+            "start": 276,
+            "end": 373
+          }
+        ],
+        "optional": false,
+        "start": 248,
+        "end": 374
+      },
+      "start": 248,
+      "end": 375
+    }
+  ],
+  "sourceType": "module",
+  "hashbang": null,
+  "start": 0,
+  "end": 376
+}

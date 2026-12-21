@@ -1,0 +1,1408 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "nf",
+            "start": 2291,
+            "end": 2293
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Intl",
+                "start": 2300,
+                "end": 2304
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "NumberFormat",
+                "start": 2305,
+                "end": 2317
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2300,
+              "end": 2317
+            },
+            "arguments": [],
+            "start": 2296,
+            "end": 2319
+          },
+          "start": 2291,
+          "end": 2319
+        }
+      ],
+      "start": 2287,
+      "end": 2320
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "infinityStr",
+            "start": 2325,
+            "end": 2336
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 2339,
+                "end": 2341
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 2342,
+                "end": 2348
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2339,
+              "end": 2348
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "Infinity",
+                "start": 2349,
+                "end": 2357
+              }
+            ],
+            "optional": false,
+            "start": 2339,
+            "end": 2358
+          },
+          "start": 2325,
+          "end": 2358
+        }
+      ],
+      "start": 2321,
+      "end": 2359
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "negInfinityStr",
+            "start": 2364,
+            "end": 2378
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 2381,
+                "end": 2383
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 2384,
+                "end": 2390
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2381,
+              "end": 2390
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Identifier",
+                  "name": "Infinity",
+                  "start": 2392,
+                  "end": 2400
+                },
+                "prefix": true,
+                "start": 2391,
+                "end": 2400
+              }
+            ],
+            "optional": false,
+            "start": 2381,
+            "end": 2401
+          },
+          "start": 2364,
+          "end": 2401
+        }
+      ],
+      "start": 2360,
+      "end": 2402
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "barelyTooBigBase10",
+            "start": 2660,
+            "end": 2678
+          },
+          "init": {
+            "type": "Literal",
+            "value": "179769313486231580793728971405303415079934132710037826936173778980444968292764750946649017977587207096330286416692887910946555547851940402630657488671505820681908902000708383676273854845817711531764475730270069855571366959622842914819860834936475292719074168444365510704342711559699508093042880177904174497792",
+            "raw": "\"179769313486231580793728971405303415079934132710037826936173778980444968292764750946649017977587207096330286416692887910946555547851940402630657488671505820681908902000708383676273854845817711531764475730270069855571366959622842914819860834936475292719074168444365510704342711559699508093042880177904174497792\"",
+            "start": 2681,
+            "end": 2992
+          },
+          "start": 2660,
+          "end": 2992
+        }
+      ],
+      "start": 2656,
+      "end": 2993
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "almostTooBigBase10",
+            "start": 2998,
+            "end": 3016
+          },
+          "init": {
+            "type": "Literal",
+            "value": "179769313486231580793728971405303415079934132710037826936173778980444968292764750946649017977587207096330286416692887910946555547851940402630657488671505820681908902000708383676273854845817711531764475730270069855571366959622842914819860834936475292719074168444365510704342711559699508093042880177904174497791",
+            "raw": "\"179769313486231580793728971405303415079934132710037826936173778980444968292764750946649017977587207096330286416692887910946555547851940402630657488671505820681908902000708383676273854845817711531764475730270069855571366959622842914819860834936475292719074168444365510704342711559699508093042880177904174497791\"",
+            "start": 3019,
+            "end": 3330
+          },
+          "start": 2998,
+          "end": 3330
+        }
+      ],
+      "start": 2994,
+      "end": 3331
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "barelyTooBigBase16",
+            "start": 3336,
+            "end": 3354
+          },
+          "init": {
+            "type": "Literal",
+            "value": "0xfffffffffffffc00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "raw": "\"0xfffffffffffffc00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\"",
+            "start": 3357,
+            "end": 3617
+          },
+          "start": 3336,
+          "end": 3617
+        }
+      ],
+      "start": 3332,
+      "end": 3618
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "almostTooBigBase16",
+            "start": 3623,
+            "end": 3641
+          },
+          "init": {
+            "type": "Literal",
+            "value": "0xfffffffffffffbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "raw": "\"0xfffffffffffffbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\"",
+            "start": 3644,
+            "end": 3904
+          },
+          "start": 3623,
+          "end": 3904
+        }
+      ],
+      "start": 3619,
+      "end": 3905
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "barelyTooBigBase2",
+            "start": 3910,
+            "end": 3927
+          },
+          "init": {
+            "type": "Literal",
+            "value": "0b1111111111111111111111111111111111111111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "raw": "\"0b1111111111111111111111111111111111111111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\"",
+            "start": 3930,
+            "end": 4958
+          },
+          "start": 3910,
+          "end": 4958
+        }
+      ],
+      "start": 3906,
+      "end": 4959
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "almostTooBigBase2",
+            "start": 4964,
+            "end": 4981
+          },
+          "init": {
+            "type": "Literal",
+            "value": "0b1111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+            "raw": "\"0b1111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111\"",
+            "start": 4984,
+            "end": 6012
+          },
+          "start": 4964,
+          "end": 6012
+        }
+      ],
+      "start": 4960,
+      "end": 6013
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "barelyTooBigBase8",
+            "start": 6018,
+            "end": 6035
+          },
+          "init": {
+            "type": "Literal",
+            "value": "0o177777777777777777600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "raw": "\"0o177777777777777777600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\"",
+            "start": 6038,
+            "end": 6384
+          },
+          "start": 6018,
+          "end": 6384
+        }
+      ],
+      "start": 6014,
+      "end": 6385
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "almostTooBigBase8",
+            "start": 6390,
+            "end": 6407
+          },
+          "init": {
+            "type": "Literal",
+            "value": "0o177777777777777777577777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777",
+            "raw": "\"0o177777777777777777577777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777\"",
+            "start": 6410,
+            "end": 6756
+          },
+          "start": 6390,
+          "end": 6756
+        }
+      ],
+      "start": 6386,
+      "end": 6757
+    },
+    {
+      "type": "IfStatement",
+      "test": {
+        "type": "BinaryExpression",
+        "left": {
+          "type": "UnaryExpression",
+          "operator": "typeof",
+          "argument": {
+            "type": "Identifier",
+            "name": "BigInt",
+            "start": 6770,
+            "end": 6776
+          },
+          "prefix": true,
+          "start": 6763,
+          "end": 6776
+        },
+        "operator": "!==",
+        "right": {
+          "type": "Literal",
+          "value": "undefined",
+          "raw": "\"undefined\"",
+          "start": 6781,
+          "end": 6792
+        },
+        "start": 6763,
+        "end": 6792
+      },
+      "consequent": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 6798,
+                  "end": 6804
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "notSameValue",
+                  "start": 6805,
+                  "end": 6817
+                },
+                "optional": false,
+                "computed": false,
+                "start": 6798,
+                "end": 6817
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "nf",
+                      "start": 6823,
+                      "end": 6825
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "format",
+                      "start": 6826,
+                      "end": 6832
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 6823,
+                    "end": 6832
+                  },
+                  "arguments": [
+                    {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "Identifier",
+                        "name": "BigInt",
+                        "start": 6833,
+                        "end": 6839
+                      },
+                      "arguments": [
+                        {
+                          "type": "Identifier",
+                          "name": "barelyTooBigBase10",
+                          "start": 6840,
+                          "end": 6858
+                        }
+                      ],
+                      "optional": false,
+                      "start": 6833,
+                      "end": 6859
+                    }
+                  ],
+                  "optional": false,
+                  "start": 6823,
+                  "end": 6860
+                },
+                {
+                  "type": "Identifier",
+                  "name": "infinityStr",
+                  "start": 6866,
+                  "end": 6877
+                },
+                {
+                  "type": "Literal",
+                  "value": "BigInt values are not constrained",
+                  "raw": "\"BigInt values are not constrained\"",
+                  "start": 6883,
+                  "end": 6918
+                }
+              ],
+              "optional": false,
+              "start": 6798,
+              "end": 6922
+            },
+            "start": 6798,
+            "end": 6923
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 6926,
+                  "end": 6932
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "notSameValue",
+                  "start": 6933,
+                  "end": 6945
+                },
+                "optional": false,
+                "computed": false,
+                "start": 6926,
+                "end": 6945
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "nf",
+                      "start": 6951,
+                      "end": 6953
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "format",
+                      "start": 6954,
+                      "end": 6960
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 6951,
+                    "end": 6960
+                  },
+                  "arguments": [
+                    {
+                      "type": "UnaryExpression",
+                      "operator": "-",
+                      "argument": {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "Identifier",
+                          "name": "BigInt",
+                          "start": 6962,
+                          "end": 6968
+                        },
+                        "arguments": [
+                          {
+                            "type": "Identifier",
+                            "name": "barelyTooBigBase10",
+                            "start": 6969,
+                            "end": 6987
+                          }
+                        ],
+                        "optional": false,
+                        "start": 6962,
+                        "end": 6988
+                      },
+                      "prefix": true,
+                      "start": 6961,
+                      "end": 6988
+                    }
+                  ],
+                  "optional": false,
+                  "start": 6951,
+                  "end": 6989
+                },
+                {
+                  "type": "Identifier",
+                  "name": "negInfinityStr",
+                  "start": 6995,
+                  "end": 7009
+                },
+                {
+                  "type": "Literal",
+                  "value": "negative BigInt values are not constrained",
+                  "raw": "\"negative BigInt values are not constrained\"",
+                  "start": 7015,
+                  "end": 7059
+                }
+              ],
+              "optional": false,
+              "start": 6926,
+              "end": 7063
+            },
+            "start": 6926,
+            "end": 7064
+          }
+        ],
+        "start": 6794,
+        "end": 7066
+      },
+      "alternate": null,
+      "start": 6759,
+      "end": 7066
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 7096,
+            "end": 7102
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 7103,
+            "end": 7112
+          },
+          "optional": false,
+          "computed": false,
+          "start": 7096,
+          "end": 7112
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 7116,
+                "end": 7118
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 7119,
+                "end": 7125
+              },
+              "optional": false,
+              "computed": false,
+              "start": 7116,
+              "end": 7125
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "barelyTooBigBase10",
+                "start": 7126,
+                "end": 7144
+              }
+            ],
+            "optional": false,
+            "start": 7116,
+            "end": 7145
+          },
+          {
+            "type": "Identifier",
+            "name": "infinityStr",
+            "start": 7149,
+            "end": 7160
+          },
+          {
+            "type": "Literal",
+            "value": "giant decimal string values round to infinity",
+            "raw": "\"giant decimal string values round to infinity\"",
+            "start": 7164,
+            "end": 7211
+          }
+        ],
+        "optional": false,
+        "start": 7096,
+        "end": 7213
+      },
+      "start": 7096,
+      "end": 7214
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 7215,
+            "end": 7221
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "notSameValue",
+            "start": 7222,
+            "end": 7234
+          },
+          "optional": false,
+          "computed": false,
+          "start": 7215,
+          "end": 7234
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 7238,
+                "end": 7240
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 7241,
+                "end": 7247
+              },
+              "optional": false,
+              "computed": false,
+              "start": 7238,
+              "end": 7247
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "almostTooBigBase10",
+                "start": 7248,
+                "end": 7266
+              }
+            ],
+            "optional": false,
+            "start": 7238,
+            "end": 7267
+          },
+          {
+            "type": "Identifier",
+            "name": "infinityStr",
+            "start": 7271,
+            "end": 7282
+          },
+          {
+            "type": "Literal",
+            "value": "big decimal string values do not round to infinity",
+            "raw": "\"big decimal string values do not round to infinity\"",
+            "start": 7286,
+            "end": 7338
+          }
+        ],
+        "optional": false,
+        "start": 7215,
+        "end": 7340
+      },
+      "start": 7215,
+      "end": 7341
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 7371,
+            "end": 7377
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 7378,
+            "end": 7387
+          },
+          "optional": false,
+          "computed": false,
+          "start": 7371,
+          "end": 7387
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 7391,
+                "end": 7393
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 7394,
+                "end": 7400
+              },
+              "optional": false,
+              "computed": false,
+              "start": 7391,
+              "end": 7400
+            },
+            "arguments": [
+              {
+                "type": "BinaryExpression",
+                "left": {
+                  "type": "Literal",
+                  "value": "-",
+                  "raw": "\"-\"",
+                  "start": 7401,
+                  "end": 7404
+                },
+                "operator": "+",
+                "right": {
+                  "type": "Identifier",
+                  "name": "barelyTooBigBase10",
+                  "start": 7407,
+                  "end": 7425
+                },
+                "start": 7401,
+                "end": 7425
+              }
+            ],
+            "optional": false,
+            "start": 7391,
+            "end": 7426
+          },
+          {
+            "type": "Identifier",
+            "name": "negInfinityStr",
+            "start": 7430,
+            "end": 7444
+          },
+          {
+            "type": "Literal",
+            "value": "giant negative decimal string values round to negative infinity",
+            "raw": "\"giant negative decimal string values round to negative infinity\"",
+            "start": 7448,
+            "end": 7513
+          }
+        ],
+        "optional": false,
+        "start": 7371,
+        "end": 7515
+      },
+      "start": 7371,
+      "end": 7516
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 7517,
+            "end": 7523
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "notSameValue",
+            "start": 7524,
+            "end": 7536
+          },
+          "optional": false,
+          "computed": false,
+          "start": 7517,
+          "end": 7536
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 7540,
+                "end": 7542
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 7543,
+                "end": 7549
+              },
+              "optional": false,
+              "computed": false,
+              "start": 7540,
+              "end": 7549
+            },
+            "arguments": [
+              {
+                "type": "BinaryExpression",
+                "left": {
+                  "type": "Literal",
+                  "value": "-",
+                  "raw": "\"-\"",
+                  "start": 7550,
+                  "end": 7553
+                },
+                "operator": "+",
+                "right": {
+                  "type": "Identifier",
+                  "name": "almostTooBigBase10",
+                  "start": 7556,
+                  "end": 7574
+                },
+                "start": 7550,
+                "end": 7574
+              }
+            ],
+            "optional": false,
+            "start": 7540,
+            "end": 7575
+          },
+          {
+            "type": "Identifier",
+            "name": "negInfinityStr",
+            "start": 7579,
+            "end": 7593
+          },
+          {
+            "type": "Literal",
+            "value": "big negative decimal string values do not round to negative infinity",
+            "raw": "\"big negative decimal string values do not round to negative infinity\"",
+            "start": 7597,
+            "end": 7667
+          }
+        ],
+        "optional": false,
+        "start": 7517,
+        "end": 7669
+      },
+      "start": 7517,
+      "end": 7670
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 7793,
+            "end": 7799
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 7800,
+            "end": 7809
+          },
+          "optional": false,
+          "computed": false,
+          "start": 7793,
+          "end": 7809
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 7813,
+                "end": 7815
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 7816,
+                "end": 7822
+              },
+              "optional": false,
+              "computed": false,
+              "start": 7813,
+              "end": 7822
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "barelyTooBigBase16",
+                "start": 7823,
+                "end": 7841
+              }
+            ],
+            "optional": false,
+            "start": 7813,
+            "end": 7842
+          },
+          {
+            "type": "Identifier",
+            "name": "infinityStr",
+            "start": 7846,
+            "end": 7857
+          },
+          {
+            "type": "Literal",
+            "value": "giant hexadecimal string values round to infinity",
+            "raw": "\"giant hexadecimal string values round to infinity\"",
+            "start": 7861,
+            "end": 7912
+          }
+        ],
+        "optional": false,
+        "start": 7793,
+        "end": 7914
+      },
+      "start": 7793,
+      "end": 7915
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 7916,
+            "end": 7922
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "notSameValue",
+            "start": 7923,
+            "end": 7935
+          },
+          "optional": false,
+          "computed": false,
+          "start": 7916,
+          "end": 7935
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 7939,
+                "end": 7941
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 7942,
+                "end": 7948
+              },
+              "optional": false,
+              "computed": false,
+              "start": 7939,
+              "end": 7948
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "almostTooBigBase16",
+                "start": 7949,
+                "end": 7967
+              }
+            ],
+            "optional": false,
+            "start": 7939,
+            "end": 7968
+          },
+          {
+            "type": "Identifier",
+            "name": "infinityStr",
+            "start": 7972,
+            "end": 7983
+          },
+          {
+            "type": "Literal",
+            "value": "big hexadecimal string values do not round to infinity",
+            "raw": "\"big hexadecimal string values do not round to infinity\"",
+            "start": 7987,
+            "end": 8043
+          }
+        ],
+        "optional": false,
+        "start": 7916,
+        "end": 8045
+      },
+      "start": 7916,
+      "end": 8046
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 8066,
+            "end": 8072
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 8073,
+            "end": 8082
+          },
+          "optional": false,
+          "computed": false,
+          "start": 8066,
+          "end": 8082
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 8086,
+                "end": 8088
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 8089,
+                "end": 8095
+              },
+              "optional": false,
+              "computed": false,
+              "start": 8086,
+              "end": 8095
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "barelyTooBigBase2",
+                "start": 8096,
+                "end": 8113
+              }
+            ],
+            "optional": false,
+            "start": 8086,
+            "end": 8114
+          },
+          {
+            "type": "Identifier",
+            "name": "infinityStr",
+            "start": 8118,
+            "end": 8129
+          },
+          {
+            "type": "Literal",
+            "value": "giant binary string values round to infinity",
+            "raw": "\"giant binary string values round to infinity\"",
+            "start": 8133,
+            "end": 8179
+          }
+        ],
+        "optional": false,
+        "start": 8066,
+        "end": 8181
+      },
+      "start": 8066,
+      "end": 8182
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 8183,
+            "end": 8189
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "notSameValue",
+            "start": 8190,
+            "end": 8202
+          },
+          "optional": false,
+          "computed": false,
+          "start": 8183,
+          "end": 8202
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 8206,
+                "end": 8208
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 8209,
+                "end": 8215
+              },
+              "optional": false,
+              "computed": false,
+              "start": 8206,
+              "end": 8215
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "almostTooBigBase2",
+                "start": 8216,
+                "end": 8233
+              }
+            ],
+            "optional": false,
+            "start": 8206,
+            "end": 8234
+          },
+          {
+            "type": "Identifier",
+            "name": "infinityStr",
+            "start": 8238,
+            "end": 8249
+          },
+          {
+            "type": "Literal",
+            "value": "big binary string values do not round to infinity",
+            "raw": "\"big binary string values do not round to infinity\"",
+            "start": 8253,
+            "end": 8304
+          }
+        ],
+        "optional": false,
+        "start": 8183,
+        "end": 8306
+      },
+      "start": 8183,
+      "end": 8307
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 8326,
+            "end": 8332
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 8333,
+            "end": 8342
+          },
+          "optional": false,
+          "computed": false,
+          "start": 8326,
+          "end": 8342
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 8346,
+                "end": 8348
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 8349,
+                "end": 8355
+              },
+              "optional": false,
+              "computed": false,
+              "start": 8346,
+              "end": 8355
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "barelyTooBigBase8",
+                "start": 8356,
+                "end": 8373
+              }
+            ],
+            "optional": false,
+            "start": 8346,
+            "end": 8374
+          },
+          {
+            "type": "Identifier",
+            "name": "infinityStr",
+            "start": 8378,
+            "end": 8389
+          },
+          {
+            "type": "Literal",
+            "value": "giant octal string values round to infinity",
+            "raw": "\"giant octal string values round to infinity\"",
+            "start": 8393,
+            "end": 8438
+          }
+        ],
+        "optional": false,
+        "start": 8326,
+        "end": 8440
+      },
+      "start": 8326,
+      "end": 8441
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 8442,
+            "end": 8448
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "notSameValue",
+            "start": 8449,
+            "end": 8461
+          },
+          "optional": false,
+          "computed": false,
+          "start": 8442,
+          "end": 8461
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nf",
+                "start": 8465,
+                "end": 8467
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "format",
+                "start": 8468,
+                "end": 8474
+              },
+              "optional": false,
+              "computed": false,
+              "start": 8465,
+              "end": 8474
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "almostTooBigBase8",
+                "start": 8475,
+                "end": 8492
+              }
+            ],
+            "optional": false,
+            "start": 8465,
+            "end": 8493
+          },
+          {
+            "type": "Identifier",
+            "name": "infinityStr",
+            "start": 8497,
+            "end": 8508
+          },
+          {
+            "type": "Literal",
+            "value": "big octal string values do not round to infinity",
+            "raw": "\"big octal string values do not round to infinity\"",
+            "start": 8512,
+            "end": 8562
+          }
+        ],
+        "optional": false,
+        "start": 8442,
+        "end": 8564
+      },
+      "start": 8442,
+      "end": 8565
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 8566
+}

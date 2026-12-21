@@ -1,0 +1,1421 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 939,
+          "end": 945
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/^\\A$/",
+                "regex": {
+                  "pattern": "^\\A$",
+                  "flags": ""
+                },
+                "start": 946,
+                "end": 952
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 953,
+                "end": 957
+              },
+              "optional": false,
+              "computed": false,
+              "start": 946,
+              "end": 957
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "A",
+                "raw": "\"A\"",
+                "start": 958,
+                "end": 961
+              }
+            ],
+            "optional": false,
+            "start": 946,
+            "end": 962
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\A to match literal 'A' outside of unicode mode. (literal)",
+            "raw": "\"Expected \\\\A to match literal 'A' outside of unicode mode. (literal)\"",
+            "start": 964,
+            "end": 1034
+          }
+        ],
+        "optional": false,
+        "start": 939,
+        "end": 1035
+      },
+      "start": 939,
+      "end": 1036
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 1038,
+          "end": 1044
+        },
+        "arguments": [
+          {
+            "type": "UnaryExpression",
+            "operator": "!",
+            "argument": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Literal",
+                  "value": null,
+                  "raw": "/\\Ax/",
+                  "regex": {
+                    "pattern": "\\Ax",
+                    "flags": ""
+                  },
+                  "start": 1046,
+                  "end": 1051
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "test",
+                  "start": 1052,
+                  "end": 1056
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1046,
+                "end": 1056
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "x",
+                  "raw": "\"x\"",
+                  "start": 1057,
+                  "end": 1060
+                }
+              ],
+              "optional": false,
+              "start": 1046,
+              "end": 1061
+            },
+            "prefix": true,
+            "start": 1045,
+            "end": 1061
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\A to not match start-of-buffer outside of unicode mode. (literal)",
+            "raw": "\"Expected \\\\A to not match start-of-buffer outside of unicode mode. (literal)\"",
+            "start": 1063,
+            "end": 1141
+          }
+        ],
+        "optional": false,
+        "start": 1038,
+        "end": 1142
+      },
+      "start": 1038,
+      "end": 1143
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 1145,
+          "end": 1151
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "Identifier",
+                  "name": "RegExp",
+                  "start": 1156,
+                  "end": 1162
+                },
+                "arguments": [
+                  {
+                    "type": "Literal",
+                    "value": "^\\A$",
+                    "raw": "\"^\\\\A$\"",
+                    "start": 1163,
+                    "end": 1170
+                  }
+                ],
+                "start": 1152,
+                "end": 1171
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 1172,
+                "end": 1176
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1152,
+              "end": 1176
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "A",
+                "raw": "\"A\"",
+                "start": 1177,
+                "end": 1180
+              }
+            ],
+            "optional": false,
+            "start": 1152,
+            "end": 1181
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\A to match literal 'A' outside of unicode mode. (constructed)",
+            "raw": "\"Expected \\\\A to match literal 'A' outside of unicode mode. (constructed)\"",
+            "start": 1183,
+            "end": 1257
+          }
+        ],
+        "optional": false,
+        "start": 1145,
+        "end": 1258
+      },
+      "start": 1145,
+      "end": 1259
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 1261,
+          "end": 1267
+        },
+        "arguments": [
+          {
+            "type": "UnaryExpression",
+            "operator": "!",
+            "argument": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "Identifier",
+                    "name": "RegExp",
+                    "start": 1273,
+                    "end": 1279
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": "\\Ax",
+                      "raw": "\"\\\\Ax\"",
+                      "start": 1280,
+                      "end": 1286
+                    }
+                  ],
+                  "start": 1269,
+                  "end": 1287
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "test",
+                  "start": 1288,
+                  "end": 1292
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1269,
+                "end": 1292
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "x",
+                  "raw": "\"x\"",
+                  "start": 1293,
+                  "end": 1296
+                }
+              ],
+              "optional": false,
+              "start": 1269,
+              "end": 1297
+            },
+            "prefix": true,
+            "start": 1268,
+            "end": 1297
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\A to not match at start-of-buffer outside of unicode mode. (constructed)",
+            "raw": "\"Expected \\\\A to not match at start-of-buffer outside of unicode mode. (constructed)\"",
+            "start": 1299,
+            "end": 1384
+          }
+        ],
+        "optional": false,
+        "start": 1261,
+        "end": 1385
+      },
+      "start": 1261,
+      "end": 1386
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 1447,
+          "end": 1453
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/^\\z$/",
+                "regex": {
+                  "pattern": "^\\z$",
+                  "flags": ""
+                },
+                "start": 1454,
+                "end": 1460
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 1461,
+                "end": 1465
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1454,
+              "end": 1465
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "z",
+                "raw": "\"z\"",
+                "start": 1466,
+                "end": 1469
+              }
+            ],
+            "optional": false,
+            "start": 1454,
+            "end": 1470
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\z to match literal 'z' outside of unicode mode. (literal)",
+            "raw": "\"Expected \\\\z to match literal 'z' outside of unicode mode. (literal)\"",
+            "start": 1472,
+            "end": 1542
+          }
+        ],
+        "optional": false,
+        "start": 1447,
+        "end": 1543
+      },
+      "start": 1447,
+      "end": 1544
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 1546,
+          "end": 1552
+        },
+        "arguments": [
+          {
+            "type": "UnaryExpression",
+            "operator": "!",
+            "argument": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Literal",
+                  "value": null,
+                  "raw": "/x\\z/",
+                  "regex": {
+                    "pattern": "x\\z",
+                    "flags": ""
+                  },
+                  "start": 1554,
+                  "end": 1559
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "test",
+                  "start": 1560,
+                  "end": 1564
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1554,
+                "end": 1564
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "x",
+                  "raw": "\"x\"",
+                  "start": 1565,
+                  "end": 1568
+                }
+              ],
+              "optional": false,
+              "start": 1554,
+              "end": 1569
+            },
+            "prefix": true,
+            "start": 1553,
+            "end": 1569
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\z to not match end-of-buffer outside of unicode mode. (literal)",
+            "raw": "\"Expected \\\\z to not match end-of-buffer outside of unicode mode. (literal)\"",
+            "start": 1571,
+            "end": 1647
+          }
+        ],
+        "optional": false,
+        "start": 1546,
+        "end": 1648
+      },
+      "start": 1546,
+      "end": 1649
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 1651,
+          "end": 1657
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "Identifier",
+                  "name": "RegExp",
+                  "start": 1662,
+                  "end": 1668
+                },
+                "arguments": [
+                  {
+                    "type": "Literal",
+                    "value": "^\\z$",
+                    "raw": "\"^\\\\z$\"",
+                    "start": 1669,
+                    "end": 1676
+                  }
+                ],
+                "start": 1658,
+                "end": 1677
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 1678,
+                "end": 1682
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1658,
+              "end": 1682
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "z",
+                "raw": "\"z\"",
+                "start": 1683,
+                "end": 1686
+              }
+            ],
+            "optional": false,
+            "start": 1658,
+            "end": 1687
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\z to match literal 'z' outside of unicode mode. (constructed)",
+            "raw": "\"Expected \\\\z to match literal 'z' outside of unicode mode. (constructed)\"",
+            "start": 1689,
+            "end": 1763
+          }
+        ],
+        "optional": false,
+        "start": 1651,
+        "end": 1764
+      },
+      "start": 1651,
+      "end": 1765
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 1767,
+          "end": 1773
+        },
+        "arguments": [
+          {
+            "type": "UnaryExpression",
+            "operator": "!",
+            "argument": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "Identifier",
+                    "name": "RegExp",
+                    "start": 1779,
+                    "end": 1785
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": "x\\z",
+                      "raw": "\"x\\\\z\"",
+                      "start": 1786,
+                      "end": 1792
+                    }
+                  ],
+                  "start": 1775,
+                  "end": 1793
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "test",
+                  "start": 1794,
+                  "end": 1798
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1775,
+                "end": 1798
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "x",
+                  "raw": "\"x\"",
+                  "start": 1799,
+                  "end": 1802
+                }
+              ],
+              "optional": false,
+              "start": 1775,
+              "end": 1803
+            },
+            "prefix": true,
+            "start": 1774,
+            "end": 1803
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\z to not match at end-of-buffer outside of unicode mode. (constructed)",
+            "raw": "\"Expected \\\\z to not match at end-of-buffer outside of unicode mode. (constructed)\"",
+            "start": 1805,
+            "end": 1888
+          }
+        ],
+        "optional": false,
+        "start": 1767,
+        "end": 1889
+      },
+      "start": 1767,
+      "end": 1890
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 1951,
+          "end": 1957
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Literal",
+                "value": null,
+                "raw": "/^\\Z$/",
+                "regex": {
+                  "pattern": "^\\Z$",
+                  "flags": ""
+                },
+                "start": 1958,
+                "end": 1964
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 1965,
+                "end": 1969
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1958,
+              "end": 1969
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "Z",
+                "raw": "\"Z\"",
+                "start": 1970,
+                "end": 1973
+              }
+            ],
+            "optional": false,
+            "start": 1958,
+            "end": 1974
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\Z to match literal 'Z' outside of unicode mode. (literal)",
+            "raw": "\"Expected \\\\Z to match literal 'Z' outside of unicode mode. (literal)\"",
+            "start": 1976,
+            "end": 2046
+          }
+        ],
+        "optional": false,
+        "start": 1951,
+        "end": 2047
+      },
+      "start": 1951,
+      "end": 2048
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 2050,
+          "end": 2056
+        },
+        "arguments": [
+          {
+            "type": "UnaryExpression",
+            "operator": "!",
+            "argument": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Literal",
+                  "value": null,
+                  "raw": "/^x\\Z$/",
+                  "regex": {
+                    "pattern": "^x\\Z$",
+                    "flags": ""
+                  },
+                  "start": 2058,
+                  "end": 2065
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "test",
+                  "start": 2066,
+                  "end": 2070
+                },
+                "optional": false,
+                "computed": false,
+                "start": 2058,
+                "end": 2070
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "x",
+                  "raw": "\"x\"",
+                  "start": 2071,
+                  "end": 2074
+                }
+              ],
+              "optional": false,
+              "start": 2058,
+              "end": 2075
+            },
+            "prefix": true,
+            "start": 2057,
+            "end": 2075
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\Z to not match end-of-buffer outside of unicode mode. (literal)",
+            "raw": "\"Expected \\\\Z to not match end-of-buffer outside of unicode mode. (literal)\"",
+            "start": 2077,
+            "end": 2153
+          }
+        ],
+        "optional": false,
+        "start": 2050,
+        "end": 2154
+      },
+      "start": 2050,
+      "end": 2155
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 2157,
+          "end": 2163
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "Identifier",
+                  "name": "RegExp",
+                  "start": 2168,
+                  "end": 2174
+                },
+                "arguments": [
+                  {
+                    "type": "Literal",
+                    "value": "^\\Z$",
+                    "raw": "\"^\\\\Z$\"",
+                    "start": 2175,
+                    "end": 2182
+                  }
+                ],
+                "start": 2164,
+                "end": 2183
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "test",
+                "start": 2184,
+                "end": 2188
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2164,
+              "end": 2188
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": "Z",
+                "raw": "\"Z\"",
+                "start": 2189,
+                "end": 2192
+              }
+            ],
+            "optional": false,
+            "start": 2164,
+            "end": 2193
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\Z to match literal 'Z' outside of unicode mode. (constructed)",
+            "raw": "\"Expected \\\\Z to match literal 'Z' outside of unicode mode. (constructed)\"",
+            "start": 2195,
+            "end": 2269
+          }
+        ],
+        "optional": false,
+        "start": 2157,
+        "end": 2270
+      },
+      "start": 2157,
+      "end": 2271
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "assert",
+          "start": 2273,
+          "end": 2279
+        },
+        "arguments": [
+          {
+            "type": "UnaryExpression",
+            "operator": "!",
+            "argument": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "Identifier",
+                    "name": "RegExp",
+                    "start": 2285,
+                    "end": 2291
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": "^x\\Z$",
+                      "raw": "\"^x\\\\Z$\"",
+                      "start": 2292,
+                      "end": 2300
+                    }
+                  ],
+                  "start": 2281,
+                  "end": 2301
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "test",
+                  "start": 2302,
+                  "end": 2306
+                },
+                "optional": false,
+                "computed": false,
+                "start": 2281,
+                "end": 2306
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "x",
+                  "raw": "\"x\"",
+                  "start": 2307,
+                  "end": 2310
+                }
+              ],
+              "optional": false,
+              "start": 2281,
+              "end": 2311
+            },
+            "prefix": true,
+            "start": 2280,
+            "end": 2311
+          },
+          {
+            "type": "Literal",
+            "value": "Expected \\Z to not match at end-of-buffer outside of unicode mode. (constructed)",
+            "raw": "\"Expected \\\\Z to not match at end-of-buffer outside of unicode mode. (constructed)\"",
+            "start": 2313,
+            "end": 2396
+          }
+        ],
+        "optional": false,
+        "start": 2273,
+        "end": 2397
+      },
+      "start": 2273,
+      "end": 2398
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "terminators",
+            "start": 2406,
+            "end": 2417
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "\n",
+                    "raw": "\"\\n\"",
+                    "start": 2426,
+                    "end": 2430
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "<LF>",
+                    "raw": "\"<LF>\"",
+                    "start": 2432,
+                    "end": 2438
+                  }
+                ],
+                "start": 2425,
+                "end": 2439
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "\r",
+                    "raw": "\"\\r\"",
+                    "start": 2445,
+                    "end": 2449
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "<CR>",
+                    "raw": "\"<CR>\"",
+                    "start": 2451,
+                    "end": 2457
+                  }
+                ],
+                "start": 2444,
+                "end": 2458
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": " ",
+                    "raw": "\"\\u2028\"",
+                    "start": 2464,
+                    "end": 2472
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "<LS>",
+                    "raw": "\"<LS>\"",
+                    "start": 2474,
+                    "end": 2480
+                  }
+                ],
+                "start": 2463,
+                "end": 2481
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": " ",
+                    "raw": "\"\\u2029\"",
+                    "start": 2487,
+                    "end": 2495
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "<PS>",
+                    "raw": "\"<PS>\"",
+                    "start": 2497,
+                    "end": 2503
+                  }
+                ],
+                "start": 2486,
+                "end": 2504
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "\r\n",
+                    "raw": "\"\\r\\n\"",
+                    "start": 2510,
+                    "end": 2516
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "<CRLF>",
+                    "raw": "\"<CRLF>\"",
+                    "start": 2518,
+                    "end": 2526
+                  }
+                ],
+                "start": 2509,
+                "end": 2527
+              }
+            ],
+            "start": 2420,
+            "end": 2531
+          },
+          "start": 2406,
+          "end": 2531
+        }
+      ],
+      "start": 2402,
+      "end": 2532
+    },
+    {
+      "type": "ForStatement",
+      "init": {
+        "type": "VariableDeclaration",
+        "kind": "var",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "i",
+              "start": 2545,
+              "end": 2546
+            },
+            "init": {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "start": 2549,
+              "end": 2550
+            },
+            "start": 2545,
+            "end": 2550
+          }
+        ],
+        "start": 2541,
+        "end": 2550
+      },
+      "test": {
+        "type": "BinaryExpression",
+        "left": {
+          "type": "Identifier",
+          "name": "i",
+          "start": 2552,
+          "end": 2553
+        },
+        "operator": "<",
+        "right": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "terminators",
+            "start": 2556,
+            "end": 2567
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "length",
+            "start": 2568,
+            "end": 2574
+          },
+          "optional": false,
+          "computed": false,
+          "start": 2556,
+          "end": 2574
+        },
+        "start": 2552,
+        "end": 2574
+      },
+      "update": {
+        "type": "UpdateExpression",
+        "operator": "++",
+        "prefix": false,
+        "argument": {
+          "type": "Identifier",
+          "name": "i",
+          "start": 2576,
+          "end": 2577
+        },
+        "start": 2576,
+        "end": 2579
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "VariableDeclaration",
+            "kind": "var",
+            "declarations": [
+              {
+                "type": "VariableDeclarator",
+                "id": {
+                  "type": "Identifier",
+                  "name": "lts",
+                  "start": 2590,
+                  "end": 2593
+                },
+                "init": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "terminators",
+                      "start": 2596,
+                      "end": 2607
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "i",
+                      "start": 2608,
+                      "end": 2609
+                    },
+                    "optional": false,
+                    "computed": true,
+                    "start": 2596,
+                    "end": 2610
+                  },
+                  "property": {
+                    "type": "Literal",
+                    "value": 0,
+                    "raw": "0",
+                    "start": 2611,
+                    "end": 2612
+                  },
+                  "optional": false,
+                  "computed": true,
+                  "start": 2596,
+                  "end": 2613
+                },
+                "start": 2590,
+                "end": 2613
+              },
+              {
+                "type": "VariableDeclarator",
+                "id": {
+                  "type": "Identifier",
+                  "name": "desc",
+                  "start": 2615,
+                  "end": 2619
+                },
+                "init": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "terminators",
+                      "start": 2622,
+                      "end": 2633
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "i",
+                      "start": 2634,
+                      "end": 2635
+                    },
+                    "optional": false,
+                    "computed": true,
+                    "start": 2622,
+                    "end": 2636
+                  },
+                  "property": {
+                    "type": "Literal",
+                    "value": 1,
+                    "raw": "1",
+                    "start": 2637,
+                    "end": 2638
+                  },
+                  "optional": false,
+                  "computed": true,
+                  "start": 2622,
+                  "end": 2639
+                },
+                "start": 2615,
+                "end": 2639
+              }
+            ],
+            "start": 2586,
+            "end": 2640
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "Identifier",
+                "name": "assert",
+                "start": 2644,
+                "end": 2650
+              },
+              "arguments": [
+                {
+                  "type": "UnaryExpression",
+                  "operator": "!",
+                  "argument": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Literal",
+                        "value": null,
+                        "raw": "/^x\\Z/",
+                        "regex": {
+                          "pattern": "^x\\Z",
+                          "flags": ""
+                        },
+                        "start": 2652,
+                        "end": 2658
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "test",
+                        "start": 2659,
+                        "end": 2663
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 2652,
+                      "end": 2663
+                    },
+                    "arguments": [
+                      {
+                        "type": "BinaryExpression",
+                        "left": {
+                          "type": "Literal",
+                          "value": "x",
+                          "raw": "\"x\"",
+                          "start": 2664,
+                          "end": 2667
+                        },
+                        "operator": "+",
+                        "right": {
+                          "type": "Identifier",
+                          "name": "lts",
+                          "start": 2670,
+                          "end": 2673
+                        },
+                        "start": 2664,
+                        "end": 2673
+                      }
+                    ],
+                    "optional": false,
+                    "start": 2652,
+                    "end": 2674
+                  },
+                  "prefix": true,
+                  "start": 2651,
+                  "end": 2674
+                },
+                {
+                  "type": "BinaryExpression",
+                  "left": {
+                    "type": "BinaryExpression",
+                    "left": {
+                      "type": "Literal",
+                      "value": "Expected \\Z to not match at ",
+                      "raw": "\"Expected \\\\Z to not match at \"",
+                      "start": 2676,
+                      "end": 2707
+                    },
+                    "operator": "+",
+                    "right": {
+                      "type": "Identifier",
+                      "name": "desc",
+                      "start": 2710,
+                      "end": 2714
+                    },
+                    "start": 2676,
+                    "end": 2714
+                  },
+                  "operator": "+",
+                  "right": {
+                    "type": "Literal",
+                    "value": " before end-of-buffer outside of unicode mode. (literal)",
+                    "raw": "\" before end-of-buffer outside of unicode mode. (literal)\"",
+                    "start": 2717,
+                    "end": 2775
+                  },
+                  "start": 2676,
+                  "end": 2775
+                }
+              ],
+              "optional": false,
+              "start": 2644,
+              "end": 2776
+            },
+            "start": 2644,
+            "end": 2777
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "Identifier",
+                "name": "assert",
+                "start": 2781,
+                "end": 2787
+              },
+              "arguments": [
+                {
+                  "type": "UnaryExpression",
+                  "operator": "!",
+                  "argument": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "NewExpression",
+                        "callee": {
+                          "type": "Identifier",
+                          "name": "RegExp",
+                          "start": 2793,
+                          "end": 2799
+                        },
+                        "arguments": [
+                          {
+                            "type": "Literal",
+                            "value": "^x\\Z",
+                            "raw": "\"^x\\\\Z\"",
+                            "start": 2800,
+                            "end": 2807
+                          }
+                        ],
+                        "start": 2789,
+                        "end": 2808
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "test",
+                        "start": 2809,
+                        "end": 2813
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 2789,
+                      "end": 2813
+                    },
+                    "arguments": [
+                      {
+                        "type": "BinaryExpression",
+                        "left": {
+                          "type": "Literal",
+                          "value": "x",
+                          "raw": "\"x\"",
+                          "start": 2814,
+                          "end": 2817
+                        },
+                        "operator": "+",
+                        "right": {
+                          "type": "Identifier",
+                          "name": "lts",
+                          "start": 2820,
+                          "end": 2823
+                        },
+                        "start": 2814,
+                        "end": 2823
+                      }
+                    ],
+                    "optional": false,
+                    "start": 2789,
+                    "end": 2824
+                  },
+                  "prefix": true,
+                  "start": 2788,
+                  "end": 2824
+                },
+                {
+                  "type": "BinaryExpression",
+                  "left": {
+                    "type": "BinaryExpression",
+                    "left": {
+                      "type": "Literal",
+                      "value": "Expected \\Z to not match at ",
+                      "raw": "\"Expected \\\\Z to not match at \"",
+                      "start": 2826,
+                      "end": 2857
+                    },
+                    "operator": "+",
+                    "right": {
+                      "type": "Identifier",
+                      "name": "desc",
+                      "start": 2860,
+                      "end": 2864
+                    },
+                    "start": 2826,
+                    "end": 2864
+                  },
+                  "operator": "+",
+                  "right": {
+                    "type": "Literal",
+                    "value": " before end-of-buffer outside of unicode mode. (constructed)",
+                    "raw": "\" before end-of-buffer outside of unicode mode. (constructed)\"",
+                    "start": 2867,
+                    "end": 2929
+                  },
+                  "start": 2826,
+                  "end": 2929
+                }
+              ],
+              "optional": false,
+              "start": 2781,
+              "end": 2930
+            },
+            "start": 2781,
+            "end": 2931
+          }
+        ],
+        "start": 2581,
+        "end": 2934
+      },
+      "start": 2536,
+      "end": 2934
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 2936
+}

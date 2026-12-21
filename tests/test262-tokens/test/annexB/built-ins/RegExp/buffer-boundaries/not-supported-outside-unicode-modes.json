@@ -1,0 +1,1776 @@
+[
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 939,
+    "end": 945
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 945,
+    "end": 946
+  },
+  {
+    "type": "RegularExpression",
+    "value": "/^\\A$/",
+    "regex": {
+      "pattern": "^\\A$",
+      "flags": ""
+    },
+    "start": 946,
+    "end": 952
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 952,
+    "end": 953
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 953,
+    "end": 957
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 957,
+    "end": 958
+  },
+  {
+    "type": "String",
+    "value": "\"A\"",
+    "start": 958,
+    "end": 961
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 961,
+    "end": 962
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 962,
+    "end": 963
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\A to match literal 'A' outside of unicode mode. (literal)\"",
+    "start": 964,
+    "end": 1034
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1034,
+    "end": 1035
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 1035,
+    "end": 1036
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 1038,
+    "end": 1044
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1044,
+    "end": 1045
+  },
+  {
+    "type": "Punctuator",
+    "value": "!",
+    "start": 1045,
+    "end": 1046
+  },
+  {
+    "type": "RegularExpression",
+    "value": "/\\Ax/",
+    "regex": {
+      "pattern": "\\Ax",
+      "flags": ""
+    },
+    "start": 1046,
+    "end": 1051
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1051,
+    "end": 1052
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 1052,
+    "end": 1056
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1056,
+    "end": 1057
+  },
+  {
+    "type": "String",
+    "value": "\"x\"",
+    "start": 1057,
+    "end": 1060
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1060,
+    "end": 1061
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1061,
+    "end": 1062
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\A to not match start-of-buffer outside of unicode mode. (literal)\"",
+    "start": 1063,
+    "end": 1141
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1141,
+    "end": 1142
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 1142,
+    "end": 1143
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 1145,
+    "end": 1151
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1151,
+    "end": 1152
+  },
+  {
+    "type": "Keyword",
+    "value": "new",
+    "start": 1152,
+    "end": 1155
+  },
+  {
+    "type": "Identifier",
+    "value": "RegExp",
+    "start": 1156,
+    "end": 1162
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1162,
+    "end": 1163
+  },
+  {
+    "type": "String",
+    "value": "\"^\\\\A$\"",
+    "start": 1163,
+    "end": 1170
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1170,
+    "end": 1171
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1171,
+    "end": 1172
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 1172,
+    "end": 1176
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1176,
+    "end": 1177
+  },
+  {
+    "type": "String",
+    "value": "\"A\"",
+    "start": 1177,
+    "end": 1180
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1180,
+    "end": 1181
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1181,
+    "end": 1182
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\A to match literal 'A' outside of unicode mode. (constructed)\"",
+    "start": 1183,
+    "end": 1257
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1257,
+    "end": 1258
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 1258,
+    "end": 1259
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 1261,
+    "end": 1267
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1267,
+    "end": 1268
+  },
+  {
+    "type": "Punctuator",
+    "value": "!",
+    "start": 1268,
+    "end": 1269
+  },
+  {
+    "type": "Keyword",
+    "value": "new",
+    "start": 1269,
+    "end": 1272
+  },
+  {
+    "type": "Identifier",
+    "value": "RegExp",
+    "start": 1273,
+    "end": 1279
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1279,
+    "end": 1280
+  },
+  {
+    "type": "String",
+    "value": "\"\\\\Ax\"",
+    "start": 1280,
+    "end": 1286
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1286,
+    "end": 1287
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1287,
+    "end": 1288
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 1288,
+    "end": 1292
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1292,
+    "end": 1293
+  },
+  {
+    "type": "String",
+    "value": "\"x\"",
+    "start": 1293,
+    "end": 1296
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1296,
+    "end": 1297
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1297,
+    "end": 1298
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\A to not match at start-of-buffer outside of unicode mode. (constructed)\"",
+    "start": 1299,
+    "end": 1384
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1384,
+    "end": 1385
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 1385,
+    "end": 1386
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 1447,
+    "end": 1453
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1453,
+    "end": 1454
+  },
+  {
+    "type": "RegularExpression",
+    "value": "/^\\z$/",
+    "regex": {
+      "pattern": "^\\z$",
+      "flags": ""
+    },
+    "start": 1454,
+    "end": 1460
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1460,
+    "end": 1461
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 1461,
+    "end": 1465
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1465,
+    "end": 1466
+  },
+  {
+    "type": "String",
+    "value": "\"z\"",
+    "start": 1466,
+    "end": 1469
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1469,
+    "end": 1470
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1470,
+    "end": 1471
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\z to match literal 'z' outside of unicode mode. (literal)\"",
+    "start": 1472,
+    "end": 1542
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1542,
+    "end": 1543
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 1543,
+    "end": 1544
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 1546,
+    "end": 1552
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1552,
+    "end": 1553
+  },
+  {
+    "type": "Punctuator",
+    "value": "!",
+    "start": 1553,
+    "end": 1554
+  },
+  {
+    "type": "RegularExpression",
+    "value": "/x\\z/",
+    "regex": {
+      "pattern": "x\\z",
+      "flags": ""
+    },
+    "start": 1554,
+    "end": 1559
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1559,
+    "end": 1560
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 1560,
+    "end": 1564
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1564,
+    "end": 1565
+  },
+  {
+    "type": "String",
+    "value": "\"x\"",
+    "start": 1565,
+    "end": 1568
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1568,
+    "end": 1569
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1569,
+    "end": 1570
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\z to not match end-of-buffer outside of unicode mode. (literal)\"",
+    "start": 1571,
+    "end": 1647
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1647,
+    "end": 1648
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 1648,
+    "end": 1649
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 1651,
+    "end": 1657
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1657,
+    "end": 1658
+  },
+  {
+    "type": "Keyword",
+    "value": "new",
+    "start": 1658,
+    "end": 1661
+  },
+  {
+    "type": "Identifier",
+    "value": "RegExp",
+    "start": 1662,
+    "end": 1668
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1668,
+    "end": 1669
+  },
+  {
+    "type": "String",
+    "value": "\"^\\\\z$\"",
+    "start": 1669,
+    "end": 1676
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1676,
+    "end": 1677
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1677,
+    "end": 1678
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 1678,
+    "end": 1682
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1682,
+    "end": 1683
+  },
+  {
+    "type": "String",
+    "value": "\"z\"",
+    "start": 1683,
+    "end": 1686
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1686,
+    "end": 1687
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1687,
+    "end": 1688
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\z to match literal 'z' outside of unicode mode. (constructed)\"",
+    "start": 1689,
+    "end": 1763
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1763,
+    "end": 1764
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 1764,
+    "end": 1765
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 1767,
+    "end": 1773
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1773,
+    "end": 1774
+  },
+  {
+    "type": "Punctuator",
+    "value": "!",
+    "start": 1774,
+    "end": 1775
+  },
+  {
+    "type": "Keyword",
+    "value": "new",
+    "start": 1775,
+    "end": 1778
+  },
+  {
+    "type": "Identifier",
+    "value": "RegExp",
+    "start": 1779,
+    "end": 1785
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1785,
+    "end": 1786
+  },
+  {
+    "type": "String",
+    "value": "\"x\\\\z\"",
+    "start": 1786,
+    "end": 1792
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1792,
+    "end": 1793
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1793,
+    "end": 1794
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 1794,
+    "end": 1798
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1798,
+    "end": 1799
+  },
+  {
+    "type": "String",
+    "value": "\"x\"",
+    "start": 1799,
+    "end": 1802
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1802,
+    "end": 1803
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1803,
+    "end": 1804
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\z to not match at end-of-buffer outside of unicode mode. (constructed)\"",
+    "start": 1805,
+    "end": 1888
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1888,
+    "end": 1889
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 1889,
+    "end": 1890
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 1951,
+    "end": 1957
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1957,
+    "end": 1958
+  },
+  {
+    "type": "RegularExpression",
+    "value": "/^\\Z$/",
+    "regex": {
+      "pattern": "^\\Z$",
+      "flags": ""
+    },
+    "start": 1958,
+    "end": 1964
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 1964,
+    "end": 1965
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 1965,
+    "end": 1969
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 1969,
+    "end": 1970
+  },
+  {
+    "type": "String",
+    "value": "\"Z\"",
+    "start": 1970,
+    "end": 1973
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 1973,
+    "end": 1974
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 1974,
+    "end": 1975
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\Z to match literal 'Z' outside of unicode mode. (literal)\"",
+    "start": 1976,
+    "end": 2046
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2046,
+    "end": 2047
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2047,
+    "end": 2048
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 2050,
+    "end": 2056
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2056,
+    "end": 2057
+  },
+  {
+    "type": "Punctuator",
+    "value": "!",
+    "start": 2057,
+    "end": 2058
+  },
+  {
+    "type": "RegularExpression",
+    "value": "/^x\\Z$/",
+    "regex": {
+      "pattern": "^x\\Z$",
+      "flags": ""
+    },
+    "start": 2058,
+    "end": 2065
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2065,
+    "end": 2066
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 2066,
+    "end": 2070
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2070,
+    "end": 2071
+  },
+  {
+    "type": "String",
+    "value": "\"x\"",
+    "start": 2071,
+    "end": 2074
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2074,
+    "end": 2075
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2075,
+    "end": 2076
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\Z to not match end-of-buffer outside of unicode mode. (literal)\"",
+    "start": 2077,
+    "end": 2153
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2153,
+    "end": 2154
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2154,
+    "end": 2155
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 2157,
+    "end": 2163
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2163,
+    "end": 2164
+  },
+  {
+    "type": "Keyword",
+    "value": "new",
+    "start": 2164,
+    "end": 2167
+  },
+  {
+    "type": "Identifier",
+    "value": "RegExp",
+    "start": 2168,
+    "end": 2174
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2174,
+    "end": 2175
+  },
+  {
+    "type": "String",
+    "value": "\"^\\\\Z$\"",
+    "start": 2175,
+    "end": 2182
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2182,
+    "end": 2183
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2183,
+    "end": 2184
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 2184,
+    "end": 2188
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2188,
+    "end": 2189
+  },
+  {
+    "type": "String",
+    "value": "\"Z\"",
+    "start": 2189,
+    "end": 2192
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2192,
+    "end": 2193
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2193,
+    "end": 2194
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\Z to match literal 'Z' outside of unicode mode. (constructed)\"",
+    "start": 2195,
+    "end": 2269
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2269,
+    "end": 2270
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2270,
+    "end": 2271
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 2273,
+    "end": 2279
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2279,
+    "end": 2280
+  },
+  {
+    "type": "Punctuator",
+    "value": "!",
+    "start": 2280,
+    "end": 2281
+  },
+  {
+    "type": "Keyword",
+    "value": "new",
+    "start": 2281,
+    "end": 2284
+  },
+  {
+    "type": "Identifier",
+    "value": "RegExp",
+    "start": 2285,
+    "end": 2291
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2291,
+    "end": 2292
+  },
+  {
+    "type": "String",
+    "value": "\"^x\\\\Z$\"",
+    "start": 2292,
+    "end": 2300
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2300,
+    "end": 2301
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2301,
+    "end": 2302
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 2302,
+    "end": 2306
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2306,
+    "end": 2307
+  },
+  {
+    "type": "String",
+    "value": "\"x\"",
+    "start": 2307,
+    "end": 2310
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2310,
+    "end": 2311
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2311,
+    "end": 2312
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\Z to not match at end-of-buffer outside of unicode mode. (constructed)\"",
+    "start": 2313,
+    "end": 2396
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2396,
+    "end": 2397
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2397,
+    "end": 2398
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2402,
+    "end": 2405
+  },
+  {
+    "type": "Identifier",
+    "value": "terminators",
+    "start": 2406,
+    "end": 2417
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2418,
+    "end": 2419
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2420,
+    "end": 2421
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2425,
+    "end": 2426
+  },
+  {
+    "type": "String",
+    "value": "\"\\n\"",
+    "start": 2426,
+    "end": 2430
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2430,
+    "end": 2431
+  },
+  {
+    "type": "String",
+    "value": "\"<LF>\"",
+    "start": 2432,
+    "end": 2438
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2438,
+    "end": 2439
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2439,
+    "end": 2440
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2444,
+    "end": 2445
+  },
+  {
+    "type": "String",
+    "value": "\"\\r\"",
+    "start": 2445,
+    "end": 2449
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2449,
+    "end": 2450
+  },
+  {
+    "type": "String",
+    "value": "\"<CR>\"",
+    "start": 2451,
+    "end": 2457
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2457,
+    "end": 2458
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2458,
+    "end": 2459
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2463,
+    "end": 2464
+  },
+  {
+    "type": "String",
+    "value": "\"\\u2028\"",
+    "start": 2464,
+    "end": 2472
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2472,
+    "end": 2473
+  },
+  {
+    "type": "String",
+    "value": "\"<LS>\"",
+    "start": 2474,
+    "end": 2480
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2480,
+    "end": 2481
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2481,
+    "end": 2482
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2486,
+    "end": 2487
+  },
+  {
+    "type": "String",
+    "value": "\"\\u2029\"",
+    "start": 2487,
+    "end": 2495
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2495,
+    "end": 2496
+  },
+  {
+    "type": "String",
+    "value": "\"<PS>\"",
+    "start": 2497,
+    "end": 2503
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2503,
+    "end": 2504
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2504,
+    "end": 2505
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2509,
+    "end": 2510
+  },
+  {
+    "type": "String",
+    "value": "\"\\r\\n\"",
+    "start": 2510,
+    "end": 2516
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2516,
+    "end": 2517
+  },
+  {
+    "type": "String",
+    "value": "\"<CRLF>\"",
+    "start": 2518,
+    "end": 2526
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2526,
+    "end": 2527
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2527,
+    "end": 2528
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2530,
+    "end": 2531
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2531,
+    "end": 2532
+  },
+  {
+    "type": "Keyword",
+    "value": "for",
+    "start": 2536,
+    "end": 2539
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2540,
+    "end": 2541
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2541,
+    "end": 2544
+  },
+  {
+    "type": "Identifier",
+    "value": "i",
+    "start": 2545,
+    "end": 2546
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2547,
+    "end": 2548
+  },
+  {
+    "type": "Numeric",
+    "value": "0",
+    "start": 2549,
+    "end": 2550
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2550,
+    "end": 2551
+  },
+  {
+    "type": "Identifier",
+    "value": "i",
+    "start": 2552,
+    "end": 2553
+  },
+  {
+    "type": "Punctuator",
+    "value": "<",
+    "start": 2554,
+    "end": 2555
+  },
+  {
+    "type": "Identifier",
+    "value": "terminators",
+    "start": 2556,
+    "end": 2567
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2567,
+    "end": 2568
+  },
+  {
+    "type": "Identifier",
+    "value": "length",
+    "start": 2568,
+    "end": 2574
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2574,
+    "end": 2575
+  },
+  {
+    "type": "Identifier",
+    "value": "i",
+    "start": 2576,
+    "end": 2577
+  },
+  {
+    "type": "Punctuator",
+    "value": "++",
+    "start": 2577,
+    "end": 2579
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2579,
+    "end": 2580
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 2581,
+    "end": 2582
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2586,
+    "end": 2589
+  },
+  {
+    "type": "Identifier",
+    "value": "lts",
+    "start": 2590,
+    "end": 2593
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2594,
+    "end": 2595
+  },
+  {
+    "type": "Identifier",
+    "value": "terminators",
+    "start": 2596,
+    "end": 2607
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2607,
+    "end": 2608
+  },
+  {
+    "type": "Identifier",
+    "value": "i",
+    "start": 2608,
+    "end": 2609
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2609,
+    "end": 2610
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2610,
+    "end": 2611
+  },
+  {
+    "type": "Numeric",
+    "value": "0",
+    "start": 2611,
+    "end": 2612
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2612,
+    "end": 2613
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2613,
+    "end": 2614
+  },
+  {
+    "type": "Identifier",
+    "value": "desc",
+    "start": 2615,
+    "end": 2619
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2620,
+    "end": 2621
+  },
+  {
+    "type": "Identifier",
+    "value": "terminators",
+    "start": 2622,
+    "end": 2633
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2633,
+    "end": 2634
+  },
+  {
+    "type": "Identifier",
+    "value": "i",
+    "start": 2634,
+    "end": 2635
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2635,
+    "end": 2636
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 2636,
+    "end": 2637
+  },
+  {
+    "type": "Numeric",
+    "value": "1",
+    "start": 2637,
+    "end": 2638
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 2638,
+    "end": 2639
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2639,
+    "end": 2640
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 2644,
+    "end": 2650
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2650,
+    "end": 2651
+  },
+  {
+    "type": "Punctuator",
+    "value": "!",
+    "start": 2651,
+    "end": 2652
+  },
+  {
+    "type": "RegularExpression",
+    "value": "/^x\\Z/",
+    "regex": {
+      "pattern": "^x\\Z",
+      "flags": ""
+    },
+    "start": 2652,
+    "end": 2658
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2658,
+    "end": 2659
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 2659,
+    "end": 2663
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2663,
+    "end": 2664
+  },
+  {
+    "type": "String",
+    "value": "\"x\"",
+    "start": 2664,
+    "end": 2667
+  },
+  {
+    "type": "Punctuator",
+    "value": "+",
+    "start": 2668,
+    "end": 2669
+  },
+  {
+    "type": "Identifier",
+    "value": "lts",
+    "start": 2670,
+    "end": 2673
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2673,
+    "end": 2674
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2674,
+    "end": 2675
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\Z to not match at \"",
+    "start": 2676,
+    "end": 2707
+  },
+  {
+    "type": "Punctuator",
+    "value": "+",
+    "start": 2708,
+    "end": 2709
+  },
+  {
+    "type": "Identifier",
+    "value": "desc",
+    "start": 2710,
+    "end": 2714
+  },
+  {
+    "type": "Punctuator",
+    "value": "+",
+    "start": 2715,
+    "end": 2716
+  },
+  {
+    "type": "String",
+    "value": "\" before end-of-buffer outside of unicode mode. (literal)\"",
+    "start": 2717,
+    "end": 2775
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2775,
+    "end": 2776
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2776,
+    "end": 2777
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 2781,
+    "end": 2787
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2787,
+    "end": 2788
+  },
+  {
+    "type": "Punctuator",
+    "value": "!",
+    "start": 2788,
+    "end": 2789
+  },
+  {
+    "type": "Keyword",
+    "value": "new",
+    "start": 2789,
+    "end": 2792
+  },
+  {
+    "type": "Identifier",
+    "value": "RegExp",
+    "start": 2793,
+    "end": 2799
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2799,
+    "end": 2800
+  },
+  {
+    "type": "String",
+    "value": "\"^x\\\\Z\"",
+    "start": 2800,
+    "end": 2807
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2807,
+    "end": 2808
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2808,
+    "end": 2809
+  },
+  {
+    "type": "Identifier",
+    "value": "test",
+    "start": 2809,
+    "end": 2813
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2813,
+    "end": 2814
+  },
+  {
+    "type": "String",
+    "value": "\"x\"",
+    "start": 2814,
+    "end": 2817
+  },
+  {
+    "type": "Punctuator",
+    "value": "+",
+    "start": 2818,
+    "end": 2819
+  },
+  {
+    "type": "Identifier",
+    "value": "lts",
+    "start": 2820,
+    "end": 2823
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2823,
+    "end": 2824
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 2824,
+    "end": 2825
+  },
+  {
+    "type": "String",
+    "value": "\"Expected \\\\Z to not match at \"",
+    "start": 2826,
+    "end": 2857
+  },
+  {
+    "type": "Punctuator",
+    "value": "+",
+    "start": 2858,
+    "end": 2859
+  },
+  {
+    "type": "Identifier",
+    "value": "desc",
+    "start": 2860,
+    "end": 2864
+  },
+  {
+    "type": "Punctuator",
+    "value": "+",
+    "start": 2865,
+    "end": 2866
+  },
+  {
+    "type": "String",
+    "value": "\" before end-of-buffer outside of unicode mode. (constructed)\"",
+    "start": 2867,
+    "end": 2929
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2929,
+    "end": 2930
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2930,
+    "end": 2931
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 2933,
+    "end": 2934
+  }
+]

@@ -1,0 +1,1515 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "calendarsWithCaseInvalidEras",
+            "start": 283,
+            "end": 311
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 320,
+                      "end": 328
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "buddhist",
+                      "raw": "\"buddhist\"",
+                      "start": 330,
+                      "end": 340
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 320,
+                    "end": 340
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 342,
+                      "end": 345
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "BE",
+                      "raw": "\"BE\"",
+                      "start": 347,
+                      "end": 351
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 342,
+                    "end": 351
+                  }
+                ],
+                "start": 318,
+                "end": 353
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 359,
+                      "end": 367
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "coptic",
+                      "raw": "\"coptic\"",
+                      "start": 369,
+                      "end": 377
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 359,
+                    "end": 377
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 379,
+                      "end": 382
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "aM",
+                      "raw": "\"aM\"",
+                      "start": 384,
+                      "end": 388
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 379,
+                    "end": 388
+                  }
+                ],
+                "start": 357,
+                "end": 390
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 396,
+                      "end": 404
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "ethioaa",
+                      "raw": "\"ethioaa\"",
+                      "start": 406,
+                      "end": 415
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 396,
+                    "end": 415
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 417,
+                      "end": 420
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "Aa",
+                      "raw": "\"Aa\"",
+                      "start": 422,
+                      "end": 426
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 417,
+                    "end": 426
+                  }
+                ],
+                "start": 394,
+                "end": 428
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 434,
+                      "end": 442
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "ethiopic",
+                      "raw": "\"ethiopic\"",
+                      "start": 444,
+                      "end": 454
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 434,
+                    "end": 454
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 456,
+                      "end": 459
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "AA",
+                      "raw": "\"AA\"",
+                      "start": 461,
+                      "end": 465
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 456,
+                    "end": 465
+                  }
+                ],
+                "start": 432,
+                "end": 467
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 473,
+                      "end": 481
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "gregory",
+                      "raw": "\"gregory\"",
+                      "start": 483,
+                      "end": 492
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 473,
+                    "end": 492
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 494,
+                      "end": 497
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "cE",
+                      "raw": "\"cE\"",
+                      "start": 499,
+                      "end": 503
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 494,
+                    "end": 503
+                  }
+                ],
+                "start": 471,
+                "end": 505
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 511,
+                      "end": 519
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "hebrew",
+                      "raw": "\"hebrew\"",
+                      "start": 521,
+                      "end": 529
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 511,
+                    "end": 529
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 531,
+                      "end": 534
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "Am",
+                      "raw": "\"Am\"",
+                      "start": 536,
+                      "end": 540
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 531,
+                    "end": 540
+                  }
+                ],
+                "start": 509,
+                "end": 542
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 548,
+                      "end": 556
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "indian",
+                      "raw": "\"indian\"",
+                      "start": 558,
+                      "end": 566
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 548,
+                    "end": 566
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 568,
+                      "end": 571
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "SHAKA",
+                      "raw": "\"SHAKA\"",
+                      "start": 573,
+                      "end": 580
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 568,
+                    "end": 580
+                  }
+                ],
+                "start": 546,
+                "end": 582
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 588,
+                      "end": 596
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "islamic-civil",
+                      "raw": "\"islamic-civil\"",
+                      "start": 598,
+                      "end": 613
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 588,
+                    "end": 613
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 615,
+                      "end": 618
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "aH",
+                      "raw": "\"aH\"",
+                      "start": 620,
+                      "end": 624
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 615,
+                    "end": 624
+                  }
+                ],
+                "start": 586,
+                "end": 626
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 632,
+                      "end": 640
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "islamic-tbla",
+                      "raw": "\"islamic-tbla\"",
+                      "start": 642,
+                      "end": 656
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 632,
+                    "end": 656
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 658,
+                      "end": 661
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "Bh",
+                      "raw": "\"Bh\"",
+                      "start": 663,
+                      "end": 667
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 658,
+                    "end": 667
+                  }
+                ],
+                "start": 630,
+                "end": 669
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 675,
+                      "end": 683
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "islamic-umalqura",
+                      "raw": "\"islamic-umalqura\"",
+                      "start": 685,
+                      "end": 703
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 675,
+                    "end": 703
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 705,
+                      "end": 708
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "AH",
+                      "raw": "\"AH\"",
+                      "start": 710,
+                      "end": 714
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 705,
+                    "end": 714
+                  }
+                ],
+                "start": 673,
+                "end": 716
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 722,
+                      "end": 730
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "japanese",
+                      "raw": "\"japanese\"",
+                      "start": 732,
+                      "end": 742
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 722,
+                    "end": 742
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 744,
+                      "end": 747
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "reIwa",
+                      "raw": "\"reIwa\"",
+                      "start": 749,
+                      "end": 756
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 744,
+                    "end": 756
+                  }
+                ],
+                "start": 720,
+                "end": 758
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 764,
+                      "end": 772
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "persian",
+                      "raw": "\"persian\"",
+                      "start": 774,
+                      "end": 783
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 764,
+                    "end": 783
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 785,
+                      "end": 788
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "Ap",
+                      "raw": "\"Ap\"",
+                      "start": 790,
+                      "end": 794
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 785,
+                    "end": 794
+                  }
+                ],
+                "start": 762,
+                "end": 796
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 802,
+                      "end": 810
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "roc",
+                      "raw": "\"roc\"",
+                      "start": 812,
+                      "end": 817
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 802,
+                    "end": 817
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 819,
+                      "end": 822
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "RoC",
+                      "raw": "\"RoC\"",
+                      "start": 824,
+                      "end": 829
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 819,
+                    "end": 829
+                  }
+                ],
+                "start": 800,
+                "end": 831
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 854,
+                      "end": 862
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "gregory",
+                      "raw": "\"gregory\"",
+                      "start": 864,
+                      "end": 873
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 854,
+                    "end": 873
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 875,
+                      "end": 878
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "Bc",
+                      "raw": "\"Bc\"",
+                      "start": 880,
+                      "end": 884
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 875,
+                    "end": 884
+                  }
+                ],
+                "start": 852,
+                "end": 886
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 892,
+                      "end": 900
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "japanese",
+                      "raw": "\"japanese\"",
+                      "start": 902,
+                      "end": 912
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 892,
+                    "end": 912
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 914,
+                      "end": 917
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "aD",
+                      "raw": "\"aD\"",
+                      "start": 919,
+                      "end": 923
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 914,
+                    "end": 923
+                  }
+                ],
+                "start": 890,
+                "end": 925
+              }
+            ],
+            "start": 314,
+            "end": 928
+          },
+          "start": 283,
+          "end": 928
+        }
+      ],
+      "start": 277,
+      "end": 929
+    },
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "ObjectPattern",
+              "properties": [
+                {
+                  "type": "Property",
+                  "kind": "init",
+                  "key": {
+                    "type": "Identifier",
+                    "name": "calendar",
+                    "start": 944,
+                    "end": 952
+                  },
+                  "value": {
+                    "type": "Identifier",
+                    "name": "calendar",
+                    "start": 944,
+                    "end": 952
+                  },
+                  "method": false,
+                  "shorthand": true,
+                  "computed": false,
+                  "start": 944,
+                  "end": 952
+                },
+                {
+                  "type": "Property",
+                  "kind": "init",
+                  "key": {
+                    "type": "Identifier",
+                    "name": "era",
+                    "start": 954,
+                    "end": 957
+                  },
+                  "value": {
+                    "type": "Identifier",
+                    "name": "era",
+                    "start": 954,
+                    "end": 957
+                  },
+                  "method": false,
+                  "shorthand": true,
+                  "computed": false,
+                  "start": 954,
+                  "end": 957
+                }
+              ],
+              "start": 942,
+              "end": 959
+            },
+            "init": null,
+            "start": 942,
+            "end": 959
+          }
+        ],
+        "start": 936,
+        "end": 959
+      },
+      "right": {
+        "type": "Identifier",
+        "name": "calendarsWithCaseInvalidEras",
+        "start": 963,
+        "end": 991
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 997,
+                  "end": 1003
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "throws",
+                  "start": 1004,
+                  "end": 1010
+                },
+                "optional": false,
+                "computed": false,
+                "start": 997,
+                "end": 1010
+              },
+              "arguments": [
+                {
+                  "type": "Identifier",
+                  "name": "RangeError",
+                  "start": 1016,
+                  "end": 1026
+                },
+                {
+                  "type": "ArrowFunctionExpression",
+                  "expression": true,
+                  "async": false,
+                  "params": [],
+                  "body": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "MemberExpression",
+                        "object": {
+                          "type": "Identifier",
+                          "name": "Temporal",
+                          "start": 1044,
+                          "end": 1052
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "ZonedDateTime",
+                          "start": 1053,
+                          "end": 1066
+                        },
+                        "optional": false,
+                        "computed": false,
+                        "start": 1044,
+                        "end": 1066
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "from",
+                        "start": 1067,
+                        "end": 1071
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 1044,
+                      "end": 1071
+                    },
+                    "arguments": [
+                      {
+                        "type": "ObjectExpression",
+                        "properties": [
+                          {
+                            "type": "Property",
+                            "kind": "init",
+                            "key": {
+                              "type": "Identifier",
+                              "name": "calendar",
+                              "start": 1082,
+                              "end": 1090
+                            },
+                            "value": {
+                              "type": "Identifier",
+                              "name": "calendar",
+                              "start": 1082,
+                              "end": 1090
+                            },
+                            "method": false,
+                            "shorthand": true,
+                            "computed": false,
+                            "start": 1082,
+                            "end": 1090
+                          },
+                          {
+                            "type": "Property",
+                            "kind": "init",
+                            "key": {
+                              "type": "Identifier",
+                              "name": "era",
+                              "start": 1100,
+                              "end": 1103
+                            },
+                            "value": {
+                              "type": "Identifier",
+                              "name": "era",
+                              "start": 1100,
+                              "end": 1103
+                            },
+                            "method": false,
+                            "shorthand": true,
+                            "computed": false,
+                            "start": 1100,
+                            "end": 1103
+                          },
+                          {
+                            "type": "Property",
+                            "kind": "init",
+                            "key": {
+                              "type": "Identifier",
+                              "name": "eraYear",
+                              "start": 1113,
+                              "end": 1120
+                            },
+                            "value": {
+                              "type": "Literal",
+                              "value": 1,
+                              "raw": "1",
+                              "start": 1122,
+                              "end": 1123
+                            },
+                            "method": false,
+                            "shorthand": false,
+                            "computed": false,
+                            "start": 1113,
+                            "end": 1123
+                          },
+                          {
+                            "type": "Property",
+                            "kind": "init",
+                            "key": {
+                              "type": "Identifier",
+                              "name": "month",
+                              "start": 1133,
+                              "end": 1138
+                            },
+                            "value": {
+                              "type": "Literal",
+                              "value": 1,
+                              "raw": "1",
+                              "start": 1140,
+                              "end": 1141
+                            },
+                            "method": false,
+                            "shorthand": false,
+                            "computed": false,
+                            "start": 1133,
+                            "end": 1141
+                          },
+                          {
+                            "type": "Property",
+                            "kind": "init",
+                            "key": {
+                              "type": "Identifier",
+                              "name": "day",
+                              "start": 1151,
+                              "end": 1154
+                            },
+                            "value": {
+                              "type": "Literal",
+                              "value": 1,
+                              "raw": "1",
+                              "start": 1156,
+                              "end": 1157
+                            },
+                            "method": false,
+                            "shorthand": false,
+                            "computed": false,
+                            "start": 1151,
+                            "end": 1157
+                          },
+                          {
+                            "type": "Property",
+                            "kind": "init",
+                            "key": {
+                              "type": "Identifier",
+                              "name": "timeZone",
+                              "start": 1167,
+                              "end": 1175
+                            },
+                            "value": {
+                              "type": "Literal",
+                              "value": "UTC",
+                              "raw": "\"UTC\"",
+                              "start": 1177,
+                              "end": 1182
+                            },
+                            "method": false,
+                            "shorthand": false,
+                            "computed": false,
+                            "start": 1167,
+                            "end": 1182
+                          }
+                        ],
+                        "start": 1072,
+                        "end": 1191
+                      }
+                    ],
+                    "optional": false,
+                    "start": 1044,
+                    "end": 1192
+                  },
+                  "id": null,
+                  "generator": false,
+                  "start": 1032,
+                  "end": 1192
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "'",
+                        "cooked": "'"
+                      },
+                      "tail": false,
+                      "start": 1199,
+                      "end": 1200
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "' is not a recognized era in calendar '",
+                        "cooked": "' is not a recognized era in calendar '"
+                      },
+                      "tail": false,
+                      "start": 1206,
+                      "end": 1245
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "'",
+                        "cooked": "'"
+                      },
+                      "tail": true,
+                      "start": 1256,
+                      "end": 1257
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "era",
+                      "start": 1202,
+                      "end": 1205
+                    },
+                    {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 1247,
+                      "end": 1255
+                    }
+                  ],
+                  "start": 1198,
+                  "end": 1258
+                }
+              ],
+              "optional": false,
+              "start": 997,
+              "end": 1263
+            },
+            "start": 997,
+            "end": 1264
+          },
+          {
+            "type": "VariableDeclaration",
+            "kind": "const",
+            "declarations": [
+              {
+                "type": "VariableDeclarator",
+                "id": {
+                  "type": "Identifier",
+                  "name": "dateLowerCaseEra",
+                  "start": 1274,
+                  "end": 1290
+                },
+                "init": {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "Temporal",
+                        "start": 1293,
+                        "end": 1301
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "ZonedDateTime",
+                        "start": 1302,
+                        "end": 1315
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 1293,
+                      "end": 1315
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "from",
+                      "start": 1316,
+                      "end": 1320
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 1293,
+                    "end": 1320
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "calendar",
+                            "start": 1327,
+                            "end": 1335
+                          },
+                          "value": {
+                            "type": "Identifier",
+                            "name": "calendar",
+                            "start": 1327,
+                            "end": 1335
+                          },
+                          "method": false,
+                          "shorthand": true,
+                          "computed": false,
+                          "start": 1327,
+                          "end": 1335
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "era",
+                            "start": 1341,
+                            "end": 1344
+                          },
+                          "value": {
+                            "type": "CallExpression",
+                            "callee": {
+                              "type": "MemberExpression",
+                              "object": {
+                                "type": "Identifier",
+                                "name": "era",
+                                "start": 1346,
+                                "end": 1349
+                              },
+                              "property": {
+                                "type": "Identifier",
+                                "name": "toLowerCase",
+                                "start": 1350,
+                                "end": 1361
+                              },
+                              "optional": false,
+                              "computed": false,
+                              "start": 1346,
+                              "end": 1361
+                            },
+                            "arguments": [],
+                            "optional": false,
+                            "start": 1346,
+                            "end": 1363
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1341,
+                          "end": 1363
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "eraYear",
+                            "start": 1369,
+                            "end": 1376
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": 1,
+                            "raw": "1",
+                            "start": 1378,
+                            "end": 1379
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1369,
+                          "end": 1379
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "month",
+                            "start": 1385,
+                            "end": 1390
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": 1,
+                            "raw": "1",
+                            "start": 1392,
+                            "end": 1393
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1385,
+                          "end": 1393
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "day",
+                            "start": 1399,
+                            "end": 1402
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": 1,
+                            "raw": "1",
+                            "start": 1404,
+                            "end": 1405
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1399,
+                          "end": 1405
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "timeZone",
+                            "start": 1411,
+                            "end": 1419
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "UTC",
+                            "raw": "\"UTC\"",
+                            "start": 1421,
+                            "end": 1426
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1411,
+                          "end": 1426
+                        }
+                      ],
+                      "start": 1321,
+                      "end": 1431
+                    }
+                  ],
+                  "optional": false,
+                  "start": 1293,
+                  "end": 1432
+                },
+                "start": 1274,
+                "end": 1432
+              }
+            ],
+            "start": 1268,
+            "end": 1433
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 1436,
+                  "end": 1442
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 1443,
+                  "end": 1452
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1436,
+                "end": 1452
+              },
+              "arguments": [
+                {
+                  "type": "BinaryExpression",
+                  "left": {
+                    "type": "Identifier",
+                    "name": "dateLowerCaseEra",
+                    "start": 1458,
+                    "end": 1474
+                  },
+                  "operator": "instanceof",
+                  "right": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Temporal",
+                      "start": 1486,
+                      "end": 1494
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "ZonedDateTime",
+                      "start": 1495,
+                      "end": 1508
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 1486,
+                    "end": 1508
+                  },
+                  "start": 1458,
+                  "end": 1508
+                },
+                {
+                  "type": "Literal",
+                  "value": true,
+                  "raw": "true",
+                  "start": 1514,
+                  "end": 1518
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "'",
+                        "cooked": "'"
+                      },
+                      "tail": false,
+                      "start": 1525,
+                      "end": 1526
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "' is an era in calendar '",
+                        "cooked": "' is an era in calendar '"
+                      },
+                      "tail": false,
+                      "start": 1546,
+                      "end": 1571
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "'",
+                        "cooked": "'"
+                      },
+                      "tail": true,
+                      "start": 1582,
+                      "end": 1583
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "object": {
+                          "type": "Identifier",
+                          "name": "era",
+                          "start": 1528,
+                          "end": 1531
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "toLowerCase",
+                          "start": 1532,
+                          "end": 1543
+                        },
+                        "optional": false,
+                        "computed": false,
+                        "start": 1528,
+                        "end": 1543
+                      },
+                      "arguments": [],
+                      "optional": false,
+                      "start": 1528,
+                      "end": 1545
+                    },
+                    {
+                      "type": "Identifier",
+                      "name": "calendar",
+                      "start": 1573,
+                      "end": 1581
+                    }
+                  ],
+                  "start": 1524,
+                  "end": 1584
+                }
+              ],
+              "optional": false,
+              "start": 1436,
+              "end": 1589
+            },
+            "start": 1436,
+            "end": 1590
+          }
+        ],
+        "start": 993,
+        "end": 1592
+      },
+      "start": 931,
+      "end": 1592
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1593
+}

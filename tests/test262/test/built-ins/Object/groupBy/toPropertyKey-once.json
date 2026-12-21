@@ -1,0 +1,342 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "calls",
+            "start": 620,
+            "end": 625
+          },
+          "init": {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 628,
+            "end": 629
+          },
+          "start": 620,
+          "end": 629
+        }
+      ],
+      "start": 616,
+      "end": 630
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "key",
+            "start": 635,
+            "end": 638
+          },
+          "init": {
+            "type": "ObjectExpression",
+            "properties": [
+              {
+                "type": "Property",
+                "kind": "init",
+                "key": {
+                  "type": "Identifier",
+                  "name": "toString",
+                  "start": 645,
+                  "end": 653
+                },
+                "value": {
+                  "type": "FunctionExpression",
+                  "id": null,
+                  "generator": false,
+                  "async": false,
+                  "params": [],
+                  "body": {
+                    "type": "BlockStatement",
+                    "body": [
+                      {
+                        "type": "ExpressionStatement",
+                        "expression": {
+                          "type": "UpdateExpression",
+                          "operator": "++",
+                          "prefix": false,
+                          "argument": {
+                            "type": "Identifier",
+                            "name": "calls",
+                            "start": 673,
+                            "end": 678
+                          },
+                          "start": 673,
+                          "end": 680
+                        },
+                        "start": 673,
+                        "end": 681
+                      },
+                      {
+                        "type": "ReturnStatement",
+                        "argument": {
+                          "type": "Literal",
+                          "value": "k",
+                          "raw": "\"k\"",
+                          "start": 693,
+                          "end": 696
+                        },
+                        "start": 686,
+                        "end": 697
+                      }
+                    ],
+                    "start": 667,
+                    "end": 701
+                  },
+                  "expression": false,
+                  "start": 655,
+                  "end": 701
+                },
+                "method": false,
+                "shorthand": false,
+                "computed": false,
+                "start": 645,
+                "end": 701
+              }
+            ],
+            "start": 641,
+            "end": 703
+          },
+          "start": 635,
+          "end": 703
+        }
+      ],
+      "start": 631,
+      "end": 704
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "obj",
+            "start": 710,
+            "end": 713
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Object",
+                "start": 716,
+                "end": 722
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "groupBy",
+                "start": 723,
+                "end": 730
+              },
+              "optional": false,
+              "computed": false,
+              "start": 716,
+              "end": 730
+            },
+            "arguments": [
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": 1,
+                    "raw": "1",
+                    "start": 732,
+                    "end": 733
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 2,
+                    "raw": "2",
+                    "start": 735,
+                    "end": 736
+                  }
+                ],
+                "start": 731,
+                "end": 737
+              },
+              {
+                "type": "FunctionExpression",
+                "id": null,
+                "generator": false,
+                "async": false,
+                "params": [],
+                "body": {
+                  "type": "BlockStatement",
+                  "body": [
+                    {
+                      "type": "ReturnStatement",
+                      "argument": {
+                        "type": "Identifier",
+                        "name": "key",
+                        "start": 762,
+                        "end": 765
+                      },
+                      "start": 755,
+                      "end": 766
+                    }
+                  ],
+                  "start": 751,
+                  "end": 768
+                },
+                "expression": false,
+                "start": 739,
+                "end": 768
+              }
+            ],
+            "optional": false,
+            "start": 716,
+            "end": 769
+          },
+          "start": 710,
+          "end": 769
+        }
+      ],
+      "start": 706,
+      "end": 770
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 772,
+            "end": 778
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 779,
+            "end": 788
+          },
+          "optional": false,
+          "computed": false,
+          "start": 772,
+          "end": 788
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "calls",
+            "start": 789,
+            "end": 794
+          },
+          {
+            "type": "Literal",
+            "value": 2,
+            "raw": "2",
+            "start": 796,
+            "end": 797
+          },
+          {
+            "type": "Literal",
+            "value": "ToPropertyKey called once per element",
+            "raw": "\"ToPropertyKey called once per element\"",
+            "start": 799,
+            "end": 838
+          }
+        ],
+        "optional": false,
+        "start": 772,
+        "end": 839
+      },
+      "start": 772,
+      "end": 840
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 841,
+            "end": 847
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "compareArray",
+            "start": 848,
+            "end": 860
+          },
+          "optional": false,
+          "computed": false,
+          "start": 841,
+          "end": 860
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "obj",
+              "start": 861,
+              "end": 864
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "k",
+              "start": 865,
+              "end": 866
+            },
+            "optional": false,
+            "computed": false,
+            "start": 861,
+            "end": 866
+          },
+          {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1",
+                "start": 869,
+                "end": 870
+              },
+              {
+                "type": "Literal",
+                "value": 2,
+                "raw": "2",
+                "start": 872,
+                "end": 873
+              }
+            ],
+            "start": 868,
+            "end": 874
+          }
+        ],
+        "optional": false,
+        "start": 841,
+        "end": 875
+      },
+      "start": 841,
+      "end": 876
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 877
+}

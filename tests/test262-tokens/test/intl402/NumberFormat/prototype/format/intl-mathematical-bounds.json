@@ -1,0 +1,1700 @@
+[
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2287,
+    "end": 2290
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 2291,
+    "end": 2293
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2294,
+    "end": 2295
+  },
+  {
+    "type": "Keyword",
+    "value": "new",
+    "start": 2296,
+    "end": 2299
+  },
+  {
+    "type": "Identifier",
+    "value": "Intl",
+    "start": 2300,
+    "end": 2304
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2304,
+    "end": 2305
+  },
+  {
+    "type": "Identifier",
+    "value": "NumberFormat",
+    "start": 2305,
+    "end": 2317
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2317,
+    "end": 2318
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2318,
+    "end": 2319
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2319,
+    "end": 2320
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2321,
+    "end": 2324
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 2325,
+    "end": 2336
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2337,
+    "end": 2338
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 2339,
+    "end": 2341
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2341,
+    "end": 2342
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 2342,
+    "end": 2348
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2348,
+    "end": 2349
+  },
+  {
+    "type": "Identifier",
+    "value": "Infinity",
+    "start": 2349,
+    "end": 2357
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2357,
+    "end": 2358
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2358,
+    "end": 2359
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2360,
+    "end": 2363
+  },
+  {
+    "type": "Identifier",
+    "value": "negInfinityStr",
+    "start": 2364,
+    "end": 2378
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2379,
+    "end": 2380
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 2381,
+    "end": 2383
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 2383,
+    "end": 2384
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 2384,
+    "end": 2390
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 2390,
+    "end": 2391
+  },
+  {
+    "type": "Punctuator",
+    "value": "-",
+    "start": 2391,
+    "end": 2392
+  },
+  {
+    "type": "Identifier",
+    "value": "Infinity",
+    "start": 2392,
+    "end": 2400
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 2400,
+    "end": 2401
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2401,
+    "end": 2402
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2656,
+    "end": 2659
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase10",
+    "start": 2660,
+    "end": 2678
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 2679,
+    "end": 2680
+  },
+  {
+    "type": "String",
+    "value": "\"179769313486231580793728971405303415079934132710037826936173778980444968292764750946649017977587207096330286416692887910946555547851940402630657488671505820681908902000708383676273854845817711531764475730270069855571366959622842914819860834936475292719074168444365510704342711559699508093042880177904174497792\"",
+    "start": 2681,
+    "end": 2992
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 2992,
+    "end": 2993
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 2994,
+    "end": 2997
+  },
+  {
+    "type": "Identifier",
+    "value": "almostTooBigBase10",
+    "start": 2998,
+    "end": 3016
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 3017,
+    "end": 3018
+  },
+  {
+    "type": "String",
+    "value": "\"179769313486231580793728971405303415079934132710037826936173778980444968292764750946649017977587207096330286416692887910946555547851940402630657488671505820681908902000708383676273854845817711531764475730270069855571366959622842914819860834936475292719074168444365510704342711559699508093042880177904174497791\"",
+    "start": 3019,
+    "end": 3330
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 3330,
+    "end": 3331
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 3332,
+    "end": 3335
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase16",
+    "start": 3336,
+    "end": 3354
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 3355,
+    "end": 3356
+  },
+  {
+    "type": "String",
+    "value": "\"0xfffffffffffffc00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\"",
+    "start": 3357,
+    "end": 3617
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 3617,
+    "end": 3618
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 3619,
+    "end": 3622
+  },
+  {
+    "type": "Identifier",
+    "value": "almostTooBigBase16",
+    "start": 3623,
+    "end": 3641
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 3642,
+    "end": 3643
+  },
+  {
+    "type": "String",
+    "value": "\"0xfffffffffffffbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\"",
+    "start": 3644,
+    "end": 3904
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 3904,
+    "end": 3905
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 3906,
+    "end": 3909
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase2",
+    "start": 3910,
+    "end": 3927
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 3928,
+    "end": 3929
+  },
+  {
+    "type": "String",
+    "value": "\"0b1111111111111111111111111111111111111111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\"",
+    "start": 3930,
+    "end": 4958
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 4958,
+    "end": 4959
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 4960,
+    "end": 4963
+  },
+  {
+    "type": "Identifier",
+    "value": "almostTooBigBase2",
+    "start": 4964,
+    "end": 4981
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 4982,
+    "end": 4983
+  },
+  {
+    "type": "String",
+    "value": "\"0b1111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111\"",
+    "start": 4984,
+    "end": 6012
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 6012,
+    "end": 6013
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 6014,
+    "end": 6017
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase8",
+    "start": 6018,
+    "end": 6035
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 6036,
+    "end": 6037
+  },
+  {
+    "type": "String",
+    "value": "\"0o177777777777777777600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\"",
+    "start": 6038,
+    "end": 6384
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 6384,
+    "end": 6385
+  },
+  {
+    "type": "Keyword",
+    "value": "var",
+    "start": 6386,
+    "end": 6389
+  },
+  {
+    "type": "Identifier",
+    "value": "almostTooBigBase8",
+    "start": 6390,
+    "end": 6407
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 6408,
+    "end": 6409
+  },
+  {
+    "type": "String",
+    "value": "\"0o177777777777777777577777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777\"",
+    "start": 6410,
+    "end": 6756
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 6756,
+    "end": 6757
+  },
+  {
+    "type": "Keyword",
+    "value": "if",
+    "start": 6759,
+    "end": 6761
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 6762,
+    "end": 6763
+  },
+  {
+    "type": "Keyword",
+    "value": "typeof",
+    "start": 6763,
+    "end": 6769
+  },
+  {
+    "type": "Identifier",
+    "value": "BigInt",
+    "start": 6770,
+    "end": 6776
+  },
+  {
+    "type": "Punctuator",
+    "value": "!==",
+    "start": 6777,
+    "end": 6780
+  },
+  {
+    "type": "String",
+    "value": "\"undefined\"",
+    "start": 6781,
+    "end": 6792
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 6792,
+    "end": 6793
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 6794,
+    "end": 6795
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 6798,
+    "end": 6804
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 6804,
+    "end": 6805
+  },
+  {
+    "type": "Identifier",
+    "value": "notSameValue",
+    "start": 6805,
+    "end": 6817
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 6817,
+    "end": 6818
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 6823,
+    "end": 6825
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 6825,
+    "end": 6826
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 6826,
+    "end": 6832
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 6832,
+    "end": 6833
+  },
+  {
+    "type": "Identifier",
+    "value": "BigInt",
+    "start": 6833,
+    "end": 6839
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 6839,
+    "end": 6840
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase10",
+    "start": 6840,
+    "end": 6858
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 6858,
+    "end": 6859
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 6859,
+    "end": 6860
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 6860,
+    "end": 6861
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 6866,
+    "end": 6877
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 6877,
+    "end": 6878
+  },
+  {
+    "type": "String",
+    "value": "\"BigInt values are not constrained\"",
+    "start": 6883,
+    "end": 6918
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 6921,
+    "end": 6922
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 6922,
+    "end": 6923
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 6926,
+    "end": 6932
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 6932,
+    "end": 6933
+  },
+  {
+    "type": "Identifier",
+    "value": "notSameValue",
+    "start": 6933,
+    "end": 6945
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 6945,
+    "end": 6946
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 6951,
+    "end": 6953
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 6953,
+    "end": 6954
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 6954,
+    "end": 6960
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 6960,
+    "end": 6961
+  },
+  {
+    "type": "Punctuator",
+    "value": "-",
+    "start": 6961,
+    "end": 6962
+  },
+  {
+    "type": "Identifier",
+    "value": "BigInt",
+    "start": 6962,
+    "end": 6968
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 6968,
+    "end": 6969
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase10",
+    "start": 6969,
+    "end": 6987
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 6987,
+    "end": 6988
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 6988,
+    "end": 6989
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 6989,
+    "end": 6990
+  },
+  {
+    "type": "Identifier",
+    "value": "negInfinityStr",
+    "start": 6995,
+    "end": 7009
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7009,
+    "end": 7010
+  },
+  {
+    "type": "String",
+    "value": "\"negative BigInt values are not constrained\"",
+    "start": 7015,
+    "end": 7059
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7062,
+    "end": 7063
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 7063,
+    "end": 7064
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 7065,
+    "end": 7066
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 7096,
+    "end": 7102
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7102,
+    "end": 7103
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 7103,
+    "end": 7112
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7112,
+    "end": 7113
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 7116,
+    "end": 7118
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7118,
+    "end": 7119
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 7119,
+    "end": 7125
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7125,
+    "end": 7126
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase10",
+    "start": 7126,
+    "end": 7144
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7144,
+    "end": 7145
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7145,
+    "end": 7146
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 7149,
+    "end": 7160
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7160,
+    "end": 7161
+  },
+  {
+    "type": "String",
+    "value": "\"giant decimal string values round to infinity\"",
+    "start": 7164,
+    "end": 7211
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7212,
+    "end": 7213
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 7213,
+    "end": 7214
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 7215,
+    "end": 7221
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7221,
+    "end": 7222
+  },
+  {
+    "type": "Identifier",
+    "value": "notSameValue",
+    "start": 7222,
+    "end": 7234
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7234,
+    "end": 7235
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 7238,
+    "end": 7240
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7240,
+    "end": 7241
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 7241,
+    "end": 7247
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7247,
+    "end": 7248
+  },
+  {
+    "type": "Identifier",
+    "value": "almostTooBigBase10",
+    "start": 7248,
+    "end": 7266
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7266,
+    "end": 7267
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7267,
+    "end": 7268
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 7271,
+    "end": 7282
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7282,
+    "end": 7283
+  },
+  {
+    "type": "String",
+    "value": "\"big decimal string values do not round to infinity\"",
+    "start": 7286,
+    "end": 7338
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7339,
+    "end": 7340
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 7340,
+    "end": 7341
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 7371,
+    "end": 7377
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7377,
+    "end": 7378
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 7378,
+    "end": 7387
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7387,
+    "end": 7388
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 7391,
+    "end": 7393
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7393,
+    "end": 7394
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 7394,
+    "end": 7400
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7400,
+    "end": 7401
+  },
+  {
+    "type": "String",
+    "value": "\"-\"",
+    "start": 7401,
+    "end": 7404
+  },
+  {
+    "type": "Punctuator",
+    "value": "+",
+    "start": 7405,
+    "end": 7406
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase10",
+    "start": 7407,
+    "end": 7425
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7425,
+    "end": 7426
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7426,
+    "end": 7427
+  },
+  {
+    "type": "Identifier",
+    "value": "negInfinityStr",
+    "start": 7430,
+    "end": 7444
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7444,
+    "end": 7445
+  },
+  {
+    "type": "String",
+    "value": "\"giant negative decimal string values round to negative infinity\"",
+    "start": 7448,
+    "end": 7513
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7514,
+    "end": 7515
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 7515,
+    "end": 7516
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 7517,
+    "end": 7523
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7523,
+    "end": 7524
+  },
+  {
+    "type": "Identifier",
+    "value": "notSameValue",
+    "start": 7524,
+    "end": 7536
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7536,
+    "end": 7537
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 7540,
+    "end": 7542
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7542,
+    "end": 7543
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 7543,
+    "end": 7549
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7549,
+    "end": 7550
+  },
+  {
+    "type": "String",
+    "value": "\"-\"",
+    "start": 7550,
+    "end": 7553
+  },
+  {
+    "type": "Punctuator",
+    "value": "+",
+    "start": 7554,
+    "end": 7555
+  },
+  {
+    "type": "Identifier",
+    "value": "almostTooBigBase10",
+    "start": 7556,
+    "end": 7574
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7574,
+    "end": 7575
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7575,
+    "end": 7576
+  },
+  {
+    "type": "Identifier",
+    "value": "negInfinityStr",
+    "start": 7579,
+    "end": 7593
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7593,
+    "end": 7594
+  },
+  {
+    "type": "String",
+    "value": "\"big negative decimal string values do not round to negative infinity\"",
+    "start": 7597,
+    "end": 7667
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7668,
+    "end": 7669
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 7669,
+    "end": 7670
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 7793,
+    "end": 7799
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7799,
+    "end": 7800
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 7800,
+    "end": 7809
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7809,
+    "end": 7810
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 7813,
+    "end": 7815
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7815,
+    "end": 7816
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 7816,
+    "end": 7822
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7822,
+    "end": 7823
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase16",
+    "start": 7823,
+    "end": 7841
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7841,
+    "end": 7842
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7842,
+    "end": 7843
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 7846,
+    "end": 7857
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7857,
+    "end": 7858
+  },
+  {
+    "type": "String",
+    "value": "\"giant hexadecimal string values round to infinity\"",
+    "start": 7861,
+    "end": 7912
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7913,
+    "end": 7914
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 7914,
+    "end": 7915
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 7916,
+    "end": 7922
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7922,
+    "end": 7923
+  },
+  {
+    "type": "Identifier",
+    "value": "notSameValue",
+    "start": 7923,
+    "end": 7935
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7935,
+    "end": 7936
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 7939,
+    "end": 7941
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 7941,
+    "end": 7942
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 7942,
+    "end": 7948
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 7948,
+    "end": 7949
+  },
+  {
+    "type": "Identifier",
+    "value": "almostTooBigBase16",
+    "start": 7949,
+    "end": 7967
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 7967,
+    "end": 7968
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7968,
+    "end": 7969
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 7972,
+    "end": 7983
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 7983,
+    "end": 7984
+  },
+  {
+    "type": "String",
+    "value": "\"big hexadecimal string values do not round to infinity\"",
+    "start": 7987,
+    "end": 8043
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 8044,
+    "end": 8045
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 8045,
+    "end": 8046
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 8066,
+    "end": 8072
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 8072,
+    "end": 8073
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 8073,
+    "end": 8082
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 8082,
+    "end": 8083
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 8086,
+    "end": 8088
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 8088,
+    "end": 8089
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 8089,
+    "end": 8095
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 8095,
+    "end": 8096
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase2",
+    "start": 8096,
+    "end": 8113
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 8113,
+    "end": 8114
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 8114,
+    "end": 8115
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 8118,
+    "end": 8129
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 8129,
+    "end": 8130
+  },
+  {
+    "type": "String",
+    "value": "\"giant binary string values round to infinity\"",
+    "start": 8133,
+    "end": 8179
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 8180,
+    "end": 8181
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 8181,
+    "end": 8182
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 8183,
+    "end": 8189
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 8189,
+    "end": 8190
+  },
+  {
+    "type": "Identifier",
+    "value": "notSameValue",
+    "start": 8190,
+    "end": 8202
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 8202,
+    "end": 8203
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 8206,
+    "end": 8208
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 8208,
+    "end": 8209
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 8209,
+    "end": 8215
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 8215,
+    "end": 8216
+  },
+  {
+    "type": "Identifier",
+    "value": "almostTooBigBase2",
+    "start": 8216,
+    "end": 8233
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 8233,
+    "end": 8234
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 8234,
+    "end": 8235
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 8238,
+    "end": 8249
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 8249,
+    "end": 8250
+  },
+  {
+    "type": "String",
+    "value": "\"big binary string values do not round to infinity\"",
+    "start": 8253,
+    "end": 8304
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 8305,
+    "end": 8306
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 8306,
+    "end": 8307
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 8326,
+    "end": 8332
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 8332,
+    "end": 8333
+  },
+  {
+    "type": "Identifier",
+    "value": "sameValue",
+    "start": 8333,
+    "end": 8342
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 8342,
+    "end": 8343
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 8346,
+    "end": 8348
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 8348,
+    "end": 8349
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 8349,
+    "end": 8355
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 8355,
+    "end": 8356
+  },
+  {
+    "type": "Identifier",
+    "value": "barelyTooBigBase8",
+    "start": 8356,
+    "end": 8373
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 8373,
+    "end": 8374
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 8374,
+    "end": 8375
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 8378,
+    "end": 8389
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 8389,
+    "end": 8390
+  },
+  {
+    "type": "String",
+    "value": "\"giant octal string values round to infinity\"",
+    "start": 8393,
+    "end": 8438
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 8439,
+    "end": 8440
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 8440,
+    "end": 8441
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 8442,
+    "end": 8448
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 8448,
+    "end": 8449
+  },
+  {
+    "type": "Identifier",
+    "value": "notSameValue",
+    "start": 8449,
+    "end": 8461
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 8461,
+    "end": 8462
+  },
+  {
+    "type": "Identifier",
+    "value": "nf",
+    "start": 8465,
+    "end": 8467
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 8467,
+    "end": 8468
+  },
+  {
+    "type": "Identifier",
+    "value": "format",
+    "start": 8468,
+    "end": 8474
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 8474,
+    "end": 8475
+  },
+  {
+    "type": "Identifier",
+    "value": "almostTooBigBase8",
+    "start": 8475,
+    "end": 8492
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 8492,
+    "end": 8493
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 8493,
+    "end": 8494
+  },
+  {
+    "type": "Identifier",
+    "value": "infinityStr",
+    "start": 8497,
+    "end": 8508
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 8508,
+    "end": 8509
+  },
+  {
+    "type": "String",
+    "value": "\"big octal string values do not round to infinity\"",
+    "start": 8512,
+    "end": 8562
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 8563,
+    "end": 8564
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 8564,
+    "end": 8565
+  }
+]

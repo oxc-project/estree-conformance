@@ -1,0 +1,237 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "var",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "calls",
+            "start": 491,
+            "end": 496
+          },
+          "init": {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 499,
+            "end": 500
+          },
+          "start": 491,
+          "end": 500
+        }
+      ],
+      "start": 487,
+      "end": 501
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "Object",
+            "start": 503,
+            "end": 509
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "groupBy",
+            "start": 510,
+            "end": 517
+          },
+          "optional": false,
+          "computed": false,
+          "start": 503,
+          "end": 517
+        },
+        "arguments": [
+          {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1",
+                "start": 519,
+                "end": 520
+              },
+              {
+                "type": "Literal",
+                "value": 2,
+                "raw": "2",
+                "start": 522,
+                "end": 523
+              }
+            ],
+            "start": 518,
+            "end": 524
+          },
+          {
+            "type": "FunctionExpression",
+            "id": null,
+            "generator": false,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "UpdateExpression",
+                    "operator": "++",
+                    "prefix": false,
+                    "argument": {
+                      "type": "Identifier",
+                      "name": "calls",
+                      "start": 542,
+                      "end": 547
+                    },
+                    "start": 542,
+                    "end": 549
+                  },
+                  "start": 542,
+                  "end": 550
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 553,
+                        "end": 559
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 560,
+                        "end": 569
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 553,
+                      "end": 569
+                    },
+                    "arguments": [
+                      {
+                        "type": "ThisExpression",
+                        "start": 570,
+                        "end": 574
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "undefined",
+                        "start": 576,
+                        "end": 585
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "this value",
+                        "raw": "\"this value\"",
+                        "start": 587,
+                        "end": 599
+                      }
+                    ],
+                    "optional": false,
+                    "start": 553,
+                    "end": 600
+                  },
+                  "start": 553,
+                  "end": 601
+                },
+                {
+                  "type": "ReturnStatement",
+                  "argument": {
+                    "type": "Literal",
+                    "value": null,
+                    "raw": "null",
+                    "start": 611,
+                    "end": 615
+                  },
+                  "start": 604,
+                  "end": 616
+                }
+              ],
+              "start": 538,
+              "end": 618
+            },
+            "expression": false,
+            "start": 526,
+            "end": 618
+          }
+        ],
+        "optional": false,
+        "start": 503,
+        "end": 619
+      },
+      "start": 503,
+      "end": 620
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 622,
+            "end": 628
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 629,
+            "end": 638
+          },
+          "optional": false,
+          "computed": false,
+          "start": 622,
+          "end": 638
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "calls",
+            "start": 639,
+            "end": 644
+          },
+          {
+            "type": "Literal",
+            "value": 2,
+            "raw": "2",
+            "start": 646,
+            "end": 647
+          },
+          {
+            "type": "Literal",
+            "value": "called for both elements",
+            "raw": "\"called for both elements\"",
+            "start": 649,
+            "end": 675
+          }
+        ],
+        "optional": false,
+        "start": 622,
+        "end": 676
+      },
+      "start": 622,
+      "end": 677
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 678
+}

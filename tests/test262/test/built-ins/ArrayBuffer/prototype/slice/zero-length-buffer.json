@@ -1,0 +1,490 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "arrayBuffer",
+            "start": 237,
+            "end": 248
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "Identifier",
+              "name": "ArrayBuffer",
+              "start": 255,
+              "end": 266
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 0,
+                "raw": "0",
+                "start": 267,
+                "end": 268
+              }
+            ],
+            "start": 251,
+            "end": 269
+          },
+          "start": 237,
+          "end": 269
+        }
+      ],
+      "start": 231,
+      "end": 270
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 272,
+            "end": 278
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "notSameValue",
+            "start": 279,
+            "end": 291
+          },
+          "optional": false,
+          "computed": false,
+          "start": 272,
+          "end": 291
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "arrayBuffer",
+                "start": 295,
+                "end": 306
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "slice",
+                "start": 307,
+                "end": 312
+              },
+              "optional": false,
+              "computed": false,
+              "start": 295,
+              "end": 312
+            },
+            "arguments": [],
+            "optional": false,
+            "start": 295,
+            "end": 314
+          },
+          {
+            "type": "Identifier",
+            "name": "arrayBuffer",
+            "start": 318,
+            "end": 329
+          },
+          {
+            "type": "Literal",
+            "value": "slice on empty ArrayBuffer creates new object",
+            "raw": "\"slice on empty ArrayBuffer creates new object\"",
+            "start": 333,
+            "end": 380
+          }
+        ],
+        "optional": false,
+        "start": 272,
+        "end": 383
+      },
+      "start": 272,
+      "end": 384
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "let",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "result",
+            "start": 390,
+            "end": 396
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "arrayBuffer",
+                "start": 399,
+                "end": 410
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "slice",
+                "start": 411,
+                "end": 416
+              },
+              "optional": false,
+              "computed": false,
+              "start": 399,
+              "end": 416
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 0,
+                "raw": "0",
+                "start": 417,
+                "end": 418
+              }
+            ],
+            "optional": false,
+            "start": 399,
+            "end": 419
+          },
+          "start": 390,
+          "end": 419
+        }
+      ],
+      "start": 386,
+      "end": 420
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 421,
+            "end": 427
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 428,
+            "end": 437
+          },
+          "optional": false,
+          "computed": false,
+          "start": 421,
+          "end": 437
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "result",
+              "start": 438,
+              "end": 444
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "byteLength",
+              "start": 445,
+              "end": 455
+            },
+            "optional": false,
+            "computed": false,
+            "start": 438,
+            "end": 455
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 457,
+            "end": 458
+          },
+          {
+            "type": "Literal",
+            "value": "slice(0) on empty ArrayBuffer",
+            "raw": "\"slice(0) on empty ArrayBuffer\"",
+            "start": 460,
+            "end": 491
+          }
+        ],
+        "optional": false,
+        "start": 421,
+        "end": 492
+      },
+      "start": 421,
+      "end": 493
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "AssignmentExpression",
+        "operator": "=",
+        "left": {
+          "type": "Identifier",
+          "name": "result",
+          "start": 495,
+          "end": 501
+        },
+        "right": {
+          "type": "CallExpression",
+          "callee": {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "arrayBuffer",
+              "start": 504,
+              "end": 515
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "slice",
+              "start": 516,
+              "end": 521
+            },
+            "optional": false,
+            "computed": false,
+            "start": 504,
+            "end": 521
+          },
+          "arguments": [
+            {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "start": 522,
+              "end": 523
+            },
+            {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "start": 525,
+              "end": 526
+            }
+          ],
+          "optional": false,
+          "start": 504,
+          "end": 527
+        },
+        "start": 495,
+        "end": 527
+      },
+      "start": 495,
+      "end": 528
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 529,
+            "end": 535
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 536,
+            "end": 545
+          },
+          "optional": false,
+          "computed": false,
+          "start": 529,
+          "end": 545
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "result",
+              "start": 546,
+              "end": 552
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "byteLength",
+              "start": 553,
+              "end": 563
+            },
+            "optional": false,
+            "computed": false,
+            "start": 546,
+            "end": 563
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 565,
+            "end": 566
+          },
+          {
+            "type": "Literal",
+            "value": "slice(0, 0) on empty ArrayBuffer",
+            "raw": "\"slice(0, 0) on empty ArrayBuffer\"",
+            "start": 568,
+            "end": 602
+          }
+        ],
+        "optional": false,
+        "start": 529,
+        "end": 603
+      },
+      "start": 529,
+      "end": 604
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "AssignmentExpression",
+        "operator": "=",
+        "left": {
+          "type": "Identifier",
+          "name": "result",
+          "start": 606,
+          "end": 612
+        },
+        "right": {
+          "type": "CallExpression",
+          "callee": {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "arrayBuffer",
+              "start": 615,
+              "end": 626
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "slice",
+              "start": 627,
+              "end": 632
+            },
+            "optional": false,
+            "computed": false,
+            "start": 615,
+            "end": 632
+          },
+          "arguments": [
+            {
+              "type": "UnaryExpression",
+              "operator": "-",
+              "argument": {
+                "type": "Literal",
+                "value": 100,
+                "raw": "100",
+                "start": 634,
+                "end": 637
+              },
+              "prefix": true,
+              "start": 633,
+              "end": 637
+            },
+            {
+              "type": "Literal",
+              "value": 100,
+              "raw": "100",
+              "start": 639,
+              "end": 642
+            }
+          ],
+          "optional": false,
+          "start": 615,
+          "end": 643
+        },
+        "start": 606,
+        "end": 643
+      },
+      "start": 606,
+      "end": 644
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 645,
+            "end": 651
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 652,
+            "end": 661
+          },
+          "optional": false,
+          "computed": false,
+          "start": 645,
+          "end": 661
+        },
+        "arguments": [
+          {
+            "type": "MemberExpression",
+            "object": {
+              "type": "Identifier",
+              "name": "result",
+              "start": 662,
+              "end": 668
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "byteLength",
+              "start": 669,
+              "end": 679
+            },
+            "optional": false,
+            "computed": false,
+            "start": 662,
+            "end": 679
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 681,
+            "end": 682
+          },
+          {
+            "type": "Literal",
+            "value": "slice(-100, 100) on empty ArrayBuffer",
+            "raw": "\"slice(-100, 100) on empty ArrayBuffer\"",
+            "start": 684,
+            "end": 723
+          }
+        ],
+        "optional": false,
+        "start": 645,
+        "end": 724
+      },
+      "start": 645,
+      "end": 725
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 726
+}

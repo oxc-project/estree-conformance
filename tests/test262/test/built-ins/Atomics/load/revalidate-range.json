@@ -1,0 +1,220 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "testWithTypedArrayConstructors",
+          "start": 360,
+          "end": 390
+        },
+        "arguments": [
+          {
+            "type": "FunctionExpression",
+            "id": null,
+            "generator": false,
+            "async": false,
+            "params": [
+              {
+                "type": "Identifier",
+                "name": "TA",
+                "start": 400,
+                "end": 402
+              }
+            ],
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "Identifier",
+                      "name": "testAtomicsIndexRevalidation",
+                      "start": 408,
+                      "end": 436
+                    },
+                    "arguments": [
+                      {
+                        "type": "Identifier",
+                        "name": "TA",
+                        "start": 437,
+                        "end": 439
+                      },
+                      {
+                        "type": "FunctionExpression",
+                        "id": null,
+                        "generator": false,
+                        "async": false,
+                        "params": [
+                          {
+                            "type": "Identifier",
+                            "name": "view",
+                            "start": 450,
+                            "end": 454
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "makeIndex",
+                            "start": 456,
+                            "end": 465
+                          }
+                        ],
+                        "body": {
+                          "type": "BlockStatement",
+                          "body": [
+                            {
+                              "type": "ExpressionStatement",
+                              "expression": {
+                                "type": "CallExpression",
+                                "callee": {
+                                  "type": "MemberExpression",
+                                  "object": {
+                                    "type": "Identifier",
+                                    "name": "Atomics",
+                                    "start": 473,
+                                    "end": 480
+                                  },
+                                  "property": {
+                                    "type": "Identifier",
+                                    "name": "load",
+                                    "start": 481,
+                                    "end": 485
+                                  },
+                                  "optional": false,
+                                  "computed": false,
+                                  "start": 473,
+                                  "end": 485
+                                },
+                                "arguments": [
+                                  {
+                                    "type": "Identifier",
+                                    "name": "view",
+                                    "start": 486,
+                                    "end": 490
+                                  },
+                                  {
+                                    "type": "ObjectExpression",
+                                    "properties": [
+                                      {
+                                        "type": "Property",
+                                        "kind": "init",
+                                        "key": {
+                                          "type": "Identifier",
+                                          "name": "valueOf",
+                                          "start": 494,
+                                          "end": 501
+                                        },
+                                        "value": {
+                                          "type": "Identifier",
+                                          "name": "makeIndex",
+                                          "start": 503,
+                                          "end": 512
+                                        },
+                                        "method": false,
+                                        "shorthand": false,
+                                        "computed": false,
+                                        "start": 494,
+                                        "end": 512
+                                      }
+                                    ],
+                                    "start": 492,
+                                    "end": 514
+                                  }
+                                ],
+                                "optional": false,
+                                "start": 473,
+                                "end": 515
+                              },
+                              "start": 473,
+                              "end": 516
+                            }
+                          ],
+                          "start": 467,
+                          "end": 520
+                        },
+                        "expression": false,
+                        "start": 441,
+                        "end": 520
+                      }
+                    ],
+                    "optional": false,
+                    "start": 408,
+                    "end": 521
+                  },
+                  "start": 408,
+                  "end": 522
+                }
+              ],
+              "start": 404,
+              "end": 524
+            },
+            "expression": false,
+            "start": 391,
+            "end": 524
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "nonClampedIntArrayConstructors",
+                "start": 526,
+                "end": 556
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "concat",
+                "start": 557,
+                "end": 563
+              },
+              "optional": false,
+              "computed": false,
+              "start": 526,
+              "end": 563
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "bigIntArrayConstructors",
+                "start": 564,
+                "end": 587
+              }
+            ],
+            "optional": false,
+            "start": 526,
+            "end": 588
+          },
+          {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": "passthrough",
+                "raw": "\"passthrough\"",
+                "start": 591,
+                "end": 604
+              }
+            ],
+            "start": 590,
+            "end": 605
+          }
+        ],
+        "optional": false,
+        "start": 360,
+        "end": 606
+      },
+      "start": 360,
+      "end": 607
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 608
+}
